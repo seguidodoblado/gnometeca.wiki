@@ -1,0 +1,72 @@
+# Technical Specifications
+
+## Identification sources
+
+| Source | Coverage | Network | Cover comparison |
+|---|---|---|---|
+| **Your collection** | Comics you've already indexed | No, local | Yes (perceptual hash) |
+| **Grand Comics Database (GCD)** | Spanish-language editions (imported dump) | No, local after import | No (the dump doesn't include covers) |
+| **Universo Marvel** | 31 publishers of Spanish Marvel editions | Yes, one page per record fetched | Yes |
+| **Tebeosfera** | All comics published in Spain, any publisher | Yes, one page per record fetched | Yes |
+| **ComicVine** | Any edition, better for American ones | Yes, official API | Yes |
+| **Barcode** (`zbarimg`) | Exact match in GCD | No, local | Not applicable |
+
+### Result ordering
+
+While typing the title: your collection first, then Tebeosfera, Universo Marvel and GCD. With a cover open: your
+collection and an exact barcode match first, then the rest ranked by cover similarity.
+
+### Cover comparison
+
+256-bit perceptual hash (dHash), tolerant to scale, compression and margins. GCD can't be compared visually
+because its downloadable dump doesn't include images (only text and barcode data).
+
+## Universo Marvel
+
+[fichas.universomarvel.com](https://fichas.universomarvel.com/) has no API or public dump. The app downloads one
+index page per publisher (31 spaced-out requests) to build `universomarvel.db`, then one record per issue only
+when chosen, with a pause between requests and identifying itself as `comic-identify`. The database stores the
+original compressed HTML, so improving the parser doesn't require re-fetching anything from the site.
+
+## Tebeosfera
+
+[Tebeosfera](https://www.tebeosfera.com/) also has no API or dump; its `robots.txt` allows its public sitemaps,
+which is where the index comes from (~44,000 collections, ~490,000 issues, `tebeosfera.db`). Each record is
+fetched only when an issue is chosen, with a 1.5 s pause, a compressed page and the `comic-identify`
+identification.
+
+## Grand Comics Database (GCD)
+
+An official SQLite dump is imported (manual download from comics.org, free account) to build a local index of
+Spanish-language editions (`gcd_es.db`, ~40 MB) with stories and credits. comics.org's own website sits behind
+Cloudflare: automated requests can't reach its pages or its image CDN, which is why GCD record browsing happens
+inside a real WebKit panel (like a browser), never by scraping.
+
+## ComicVine
+
+Free public API, rate-limited per key. Used on demand ("Search on ComicVine" button or Enter), never
+automatically.
+
+## Embedded web panel (WebKitGTK)
+
+GCD and Universo Marvel records are shown in a real `WebKit.WebView`. Relevant details:
+
+- **User-Agent**: WebKit's default one (a non-existent "Safari Version/60.5", a known old bug in that library).
+  Spoofing it as Chrome was tried, but that made Cloudflare block GCD's "I'm not a robot" check (a real WebKit
+  claiming to be Chrome is more suspicious). It was reverted.
+- **Cookies**: not persisted to disk. GCD needs `cf_clearance` (its Cloudflare anti-bot cookie) to avoid getting
+  stuck on "One moment…"; Universo Marvel needs its own to remember cookie consent within the same session;
+  Tebeosfera has all its cookies blocked.
+- **Content filtering**: on Tebeosfera, third-party tracking and ads are blocked (Google Tag Manager, Analytics,
+  Ads, Ahrefs, Tailwind CDN) along with its own ad images; on GCD only Cloudflare Insights traffic measurement is
+  blocked. Rules live in `webfilter.py`.
+- **Known limitation**: this WebKitGTK version doesn't support awaiting JavaScript Promises, and GCD's images
+  can't be read via `fetch()` or `<canvas>` (blocked by Cloudflare/CORS), so "Use this record" on GCD doesn't
+  compare covers (Universo Marvel and Tebeosfera do).
+
+## Metadata format
+
+`ComicInfo.xml`, compatible with Kavita, Komga and ComicTagger. Supports CBZ, RAR (v4 and v5, requiring the `rar`
+program to write) and 7-Zip.
+
+See also: [Troubleshooting](01-7-troubleshooting), [Glossary](01-8-glossary).

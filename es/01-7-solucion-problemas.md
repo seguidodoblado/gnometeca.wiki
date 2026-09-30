@@ -1,0 +1,65 @@
+# Solución de problemas
+
+## Después de instalar una nueva versión, «no funciona» el cambio publicado
+
+Comic Identify es de **instancia única** y no se reinicia solo al instalar un `.deb` nuevo. Si la aplicación ya
+estaba abierta antes de instalar, sigue ejecutando el código anterior en memoria hasta que se cierra del todo y se
+vuelve a abrir. Antes de asumir que hay un fallo: **cierra la aplicación por completo y vuelve a abrirla** tras
+instalar.
+
+## GCD se queda en «Un momento…» o no pasa la comprobación de Cloudflare
+
+El panel necesita la cookie `cf_clearance` para superar la comprobación anti-robots de Cloudflare de comics.org.
+Si el panel no la recibe (por ejemplo, bloqueo de cookies de terceros a nivel de sistema), la ficha no cargará.
+Esta cookie solo vive en memoria mientras la aplicación está abierta.
+
+## Universo Marvel muestra el aviso de consentimiento de cookies en cada ficha
+
+Puede ocurrir a usuarios de la Unión Europea; la web necesita su propia cookie de sesión para recordar que ya se
+aceptó. Es un problema conocido y no crítico de la web (a veces vuelve a salir más de una vez por sesión); no
+afecta a la identificación ni a los metadatos.
+
+## Un logotipo de editorial no aparece o aparece el de otra editorial
+
+- Comprueba que el archivo está en `~/.local/share/comic-identify/logos` con el nombre exacto que indica la ayuda
+  de la etiqueta (para las 8 editoriales con logotipo automático: Forum, Panini, Vértice, Planeta DeAgostini, ECC,
+  Zinco, Norma, Bruguera).
+- Para el resto de editoriales, el nombre del archivo debe compartir todas las palabras con el nombre de la
+  editorial (en cualquier sentido); si el archivo no aparece, revisa que no haya erratas en el nombre (por
+  ejemplo, un punto de más antes de la extensión).
+- Si acabas de instalar una nueva versión y el cambio no se refleja, revisa primero la sección de arriba.
+
+## «Usar esta ficha» no compara la portada en GCD
+
+Es una limitación conocida y permanente: el CDN de imágenes de comics.org (`files1.comics.org`) está detrás de
+Cloudflare y bloquea tanto `fetch()` como la lectura por `<canvas>` de una imagen ya cargada (CORS). Universo
+Marvel y Tebeosfera sí comparan portada porque no tienen esa protección.
+
+## Los candidatos de GCD no comparan portada
+
+El volcado descargable de GCD no incluye imágenes, solo texto y código de barras: es una limitación del propio
+volcado, no de la aplicación. Solo el índice de tu colección, Universo Marvel, Tebeosfera y ComicVine comparan
+imagen.
+
+## El índice de GCD parece antiguo tras actualizar
+
+Si la aplicación avisa de que el índice de GCD es antiguo tras actualizar de versión, vuelve a importar el
+volcado con **Importar volcado de GCD…**.
+
+## Escribir metadatos en RAR no funciona
+
+Hace falta el programa `rar` (no es software libre, no se instala automáticamente). Sin él, se puede leer RAR
+(con `unrar` o `7z`) pero no escribir metadatos en él.
+
+## Otras limitaciones conocidas
+
+- Los créditos y géneros de GCD dependen de lo que hayan anotado sus colaboradores (no todos los números los
+  tienen). Las sinopsis de GCD casi siempre están en inglés (solo ~7 % de las historias las tiene).
+- El umbral de coincidencia de portadas está calibrado con portadas sintéticas; puede necesitar ajuste con
+  portadas reales.
+- La lectura de código de barras depende de `zbarimg` y de que el código sea legible en la imagen.
+- ComicVine limita las peticiones por clave; cada identificación consume unas pocas.
+- La lista de series de Mi colección supone que una carpeta es una serie: en carpetas con varias series mezcladas
+  no se calculan huecos correctamente.
+
+Ver también: [Especificaciones técnicas](01-3-especificaciones-tecnicas), [Glosario](01-8-glosario).

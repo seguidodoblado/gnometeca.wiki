@@ -1,0 +1,37 @@
+# Version History
+
+This is a summary of the main milestones. Full, version-by-version detail is in
+[`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
+
+## Current version: 0.41.0 (2026-09-29)
+
+## Main milestones
+
+- **0.20.x–0.21.0** — Verified backups with restore.
+- **0.22.0–0.24.0** — Full Universo Marvel integration (first publishers).
+- **0.26.0** — Light/dark theme and publisher logos.
+- **0.26.1–0.26.3** — Right-panel refinements.
+- **0.27.0** — GCD credits, genre and characters flowing into metadata.
+- **0.28.0** — "Use this record" in the panel, alternative candidates for numberless series, "Buy → All",
+  `BlackAndWhite` field.
+- **0.29.0** — Translation/Edition credits into the GCstar comment; `BlackAndWhite` → "Color"/"B&W" tags in
+  GCstar.
+- **0.30.0** — **Tebeosfera** as a source for every publisher (index built from its public sitemaps); new result
+  ordering (My Collection, Tebeosfera, Universo Marvel, GCD).
+- **0.31.0** — Universo Marvel expanded to its full 31 publishers (previously only Forum/Planeta, Panini and
+  Vértice).
+- **0.32.0** — Universo Marvel and Tebeosfera credits in Settings/About.
+- **0.33.0** — Lighter Tebeosfera records (third-party and ad blocking).
+- **0.34.0** — Reverted 0.33.0's on-disk cookie persistence (it kept tracking cookies); no persistent cookies
+  except GCD's `cf_clearance`.
+- **0.35.0** — Fixed publisher logo matching for Tebeosfera's partial publisher names.
+- **0.36.0** — "Use this record" also on GCD (instant resolution, local index).
+- **0.37.0** — "Delete data" button on ComicInfo.xml; Editorial Ivrea added to shopping sites; Zona Negativa
+  removed from search sources.
+- **0.38.0** — Fixed a visual bug in the "Delete data" button (it widened the window).
+- **0.39.0** — Changed (later reverted) the panel's User-Agent to avoid Universo Marvel consent notices.
+- **0.40.0** — Actual fix for the Universo Marvel consent notice: stopped blocking its cookies.
+- **0.41.0** — Full revert of the User-Agent change (it broke GCD's Cloudflare check); fixed a logo cross-match
+  between publishers sharing a word ("Planeta").
+
+See also: [Troubleshooting](01-7-troubleshooting).

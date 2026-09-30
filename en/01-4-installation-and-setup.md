@@ -1,0 +1,71 @@
+# Installation & Setup
+
+## DEB package (recommended)
+
+Download the `.deb` from the [latest release](https://github.com/seguidodoblado/comic-identify/releases) and
+install it:
+
+```bash
+sudo apt install ./comic-identify_<version>-1_all.deb
+```
+
+`apt` installs by default:
+
+- `unrar` or `p7zip-full` — reading RAR and 7-Zip.
+- `gir1.2-webkit-6.0` — GCD and Universo Marvel records in the panel.
+- `gir1.2-vte-3.91` — AI assistant.
+- (suggested) `rar` — writing metadata into RAR archives (non-free software, not installed automatically).
+
+## Development environment
+
+System dependencies (Debian/Ubuntu/Mint):
+
+```bash
+sudo apt install python3-gi gir1.2-gtk-4.0 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 gir1.2-vte-3.91
+```
+
+Virtual environment and install:
+
+```bash
+python3 -m venv --system-site-packages .venv
+source .venv/bin/activate
+pip install -e '.[dev]'
+comic-identify [cover.jpg | comic.cbz]
+```
+
+## Identification sources by title
+
+At least one of these two is needed (or both) in the **Settings** tab; identifying by cover against your own
+collection needs neither:
+
+- **GCD** (recommended for Spanish-language editions): download the SQLite dump from
+  <https://www.comics.org/download/> (free account, ~1.8 GB compressed, ~6.7 GB uncompressed) and import it with
+  **Import GCD dump…**. Builds a ~40 MB index in `gcd_es.db`; the dump isn't needed afterward. If you're updating
+  from an older version of Comic Identify, re-import it if the app warns that the index is outdated.
+- **ComicVine**: free key at <https://comicvine.gamespot.com/api/>, stored in
+  `~/.config/comic-identify/config.json` (permissions 600).
+
+## Optional indexes (Universo Marvel and Tebeosfera)
+
+In **Settings**:
+
+- "Download the Universo Marvel index" — 31 spaced-out requests, nearly a minute.
+- "Download the Tebeosfera index" — ~13 requests, ~20 seconds, ~13 MB.
+
+Neither is required: identification still works with GCD, ComicVine and your own collection without them.
+
+## Building the DEB package from source
+
+```bash
+./build-deb.sh
+sudo apt install ../comic-identify_<version>-1_all.deb
+```
+
+## Checks (for contributing)
+
+```bash
+pytest
+ruff check .
+```
+
+See also: [Usage Guide](01-5-usage-guide), [File Structure](01-6-file-structure).

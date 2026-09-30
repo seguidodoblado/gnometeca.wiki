@@ -1,0 +1,36 @@
+# Historial de versiones
+
+Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
+[`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) del repositorio.
+
+## Versión actual: 0.41.0 (2026-09-29)
+
+## Hitos principales
+
+- **0.20.x–0.21.0** — Copias de seguridad verificadas con restauración.
+- **0.22.0–0.24.0** — Integración completa de Universo Marvel (primeras editoriales).
+- **0.26.0** — Tema claro/oscuro y logotipos de editorial.
+- **0.26.1–0.26.3** — Ajustes del panel derecho.
+- **0.27.0** — Créditos, género y personajes de GCD volcados a los metadatos.
+- **0.28.0** — «Usar esta ficha» en el panel, candidatos alternativos para series sin número, «Comprar → Todas»,
+  campo `BlackAndWhite`.
+- **0.29.0** — Traducción/Edición al comentario de GCstar; `BlackAndWhite` → etiquetas «Color»/«B&N» en GCstar.
+- **0.30.0** — **Tebeosfera** como fuente para todas las editoriales (índice desde sus sitemaps públicos); nuevo
+  orden de resultados (Mi colección, Tebeosfera, Universo Marvel, GCD).
+- **0.31.0** — Universo Marvel ampliado a sus 31 editoriales (antes solo Forum/Planeta, Panini y Vértice).
+- **0.32.0** — Créditos de Universo Marvel y Tebeosfera en Ajustes/Acerca de.
+- **0.33.0** — Fichas de Tebeosfera más ligeras (bloqueo de terceros y anuncios propios).
+- **0.34.0** — Revertido el guardado de cookies en disco de la 0.33.0 (dejaba cookies de seguimiento); sin
+  cookies persistentes salvo `cf_clearance` de GCD.
+- **0.35.0** — Arreglo de coincidencia de logotipos de editorial para Tebeosfera (nombres parciales).
+- **0.36.0** — «Usar esta ficha» también en GCD (resolución instantánea, índice local).
+- **0.37.0** — Botón «Eliminar datos» en ComicInfo.xml; Editorial Ivrea entre las webs de compra; eliminada Zona
+  Negativa de las búsquedas.
+- **0.38.0** — Corrección de un fallo visual del botón «Eliminar datos» (ensanchaba la ventana).
+- **0.39.0** — Cambio (luego revertido) del User-Agent del panel para evitar avisos de consentimiento de Universo
+  Marvel.
+- **0.40.0** — Corrección real del aviso de consentimiento de Universo Marvel: dejar de bloquearle las cookies.
+- **0.41.0** — Reversión completa del cambio de User-Agent (rompía la comprobación de Cloudflare de GCD);
+  corrección de un cruce de logotipos entre editoriales con una palabra en común («Planeta»).
+
+Ver también: [Solución de problemas](01-7-solucion-problemas).
