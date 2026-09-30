@@ -58,4 +58,4 @@ Universo Marvel o de Tebeosfera.
 real; Comic Identify lo supera navegando dentro de un panel WebKit real, nunca automatizando peticiones a esas
 páginas.
 
-Ver también: [Especificaciones técnicas](01-3-especificaciones-tecnicas).
+Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas).

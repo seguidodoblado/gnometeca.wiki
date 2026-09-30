@@ -45,4 +45,4 @@ seguridad y restauración, y el botón **Acerca de…** con los créditos de cad
 «Claro» y «Oscuro» cambian al tema GTK hermano del que tenga el sistema, conservando el acento de color. Cambiar
 el tema reinicia la aplicación (conservando el cómic abierto, lo escrito en los campos y la pestaña activa).
 
-Ver también: [Guía de uso](01-5-guia-uso).
+Ver también: [Guía de uso](es-01-5-guia-uso).

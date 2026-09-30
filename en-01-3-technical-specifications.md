@@ -69,4 +69,4 @@ GCD and Universo Marvel records are shown in a real `WebKit.WebView`. Relevant d
 `ComicInfo.xml`, compatible with Kavita, Komga and ComicTagger. Supports CBZ, RAR (v4 and v5, requiring the `rar`
 program to write) and 7-Zip.
 
-See also: [Troubleshooting](01-7-troubleshooting), [Glossary](01-8-glossary).
+See also: [Troubleshooting](en-01-7-troubleshooting), [Glossary](en-01-8-glossary).

@@ -30,23 +30,23 @@ personal, sin servidor ni cuenta: todo vive en tu equipo.
 
 ## 📘 Documentación
 
-1. [Descripción del producto](es/01-1-descripcion-producto)
-2. [Interfaz de usuario](es/01-2-interfaz-usuario)
-3. [Especificaciones técnicas](es/01-3-especificaciones-tecnicas)
-4. [Instalación y configuración](es/01-4-instalacion-configuracion)
-5. [Guía de uso](es/01-5-guia-uso)
-6. [Estructura de archivos](es/01-6-estructura-archivos)
-7. [Solución de problemas](es/01-7-solucion-problemas)
-8. [Glosario](es/01-8-glosario)
-9. [Historial de versiones](es/01-9-historial-versiones)
+1. [Descripción del producto](es-01-1-descripcion-producto)
+2. [Interfaz de usuario](es-01-2-interfaz-usuario)
+3. [Especificaciones técnicas](es-01-3-especificaciones-tecnicas)
+4. [Instalación y configuración](es-01-4-instalacion-configuracion)
+5. [Guía de uso](es-01-5-guia-uso)
+6. [Estructura de archivos](es-01-6-estructura-archivos)
+7. [Solución de problemas](es-01-7-solucion-problemas)
+8. [Glosario](es-01-8-glosario)
+9. [Historial de versiones](es-01-9-historial-versiones)
 
 ---
 
 ## 🛠️ Primeros pasos
 
-1. **Instalación**: consulta [Instalación y configuración](es/01-4-instalacion-configuracion).
-2. **Uso básico**: consulta la [Guía de uso](es/01-5-guia-uso).
-3. **Detalle técnico**: consulta las [Especificaciones técnicas](es/01-3-especificaciones-tecnicas) para las
+1. **Instalación**: consulta [Instalación y configuración](es-01-4-instalacion-configuracion).
+2. **Uso básico**: consulta la [Guía de uso](es-01-5-guia-uso).
+3. **Detalle técnico**: consulta las [Especificaciones técnicas](es-01-3-especificaciones-tecnicas) para las
    fuentes de identificación y cómo funcionan.
 
 ---
@@ -66,15 +66,15 @@ Este proyecto se distribuye bajo la GNU General Public License, versión 3 (`LIC
 
 ## ❓ ¿Necesitas ayuda?
 
-1. Consulta [Solución de problemas](es/01-7-solucion-problemas).
-2. Revisa el [Glosario](es/01-8-glosario) para los términos técnicos.
+1. Consulta [Solución de problemas](es-01-7-solucion-problemas).
+2. Revisa el [Glosario](es-01-8-glosario) para los términos técnicos.
 3. Abre un issue en el repositorio si no encuentras respuesta.
 
 ---
 
 ## 📅 Historial de versiones
 
-Consulta [Historial de versiones](es/01-9-historial-versiones) o el `CHANGELOG.md` completo del repositorio.
+Consulta [Historial de versiones](es-01-9-historial-versiones) o el `CHANGELOG.md` completo del repositorio.
 
 ---
 

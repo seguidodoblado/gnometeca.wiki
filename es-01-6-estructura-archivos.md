@@ -51,4 +51,4 @@ src/comic_identify/
 └── settings.py            # Ajustes persistentes
 ```
 
-Ver también: [Especificaciones técnicas](01-3-especificaciones-tecnicas).
+Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas).

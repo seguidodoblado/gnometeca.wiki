@@ -62,4 +62,4 @@ Hace falta el programa `rar` (no es software libre, no se instala automáticamen
 - La lista de series de Mi colección supone que una carpeta es una serie: en carpetas con varias series mezcladas
   no se calculan huecos correctamente.
 
-Ver también: [Especificaciones técnicas](01-3-especificaciones-tecnicas), [Glosario](01-8-glosario).
+Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas), [Glosario](es-01-8-glosario).

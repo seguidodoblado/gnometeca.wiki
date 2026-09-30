@@ -37,4 +37,4 @@ GCstar, todo con posibilidad de deshacer.
   cuando el usuario elige un resultado, con pausas entre peticiones.
 - No gestiona pagos ni enlaces de afiliado en las webs de compra que abre.
 
-Ver también: [Especificaciones técnicas](01-3-especificaciones-tecnicas), [Glosario](01-8-glosario).
+Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas), [Glosario](es-01-8-glosario).

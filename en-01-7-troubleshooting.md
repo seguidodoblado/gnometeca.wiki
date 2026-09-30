@@ -57,4 +57,4 @@ It requires the `rar` program (non-free software, not installed automatically). 
 - The My Collection series list assumes one folder equals one series: folders with several series mixed together
   won't compute gaps correctly.
 
-See also: [Technical Specifications](01-3-technical-specifications), [Glossary](01-8-glossary).
+See also: [Technical Specifications](en-01-3-technical-specifications), [Glossary](en-01-8-glossary).

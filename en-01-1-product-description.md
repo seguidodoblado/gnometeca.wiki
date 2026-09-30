@@ -36,4 +36,4 @@ undo support.
   the user picks a result, with pauses between requests.
 - It doesn't handle payments or affiliate links on the shopping websites it opens.
 
-See also: [Technical Specifications](01-3-technical-specifications), [Glossary](01-8-glossary).
+See also: [Technical Specifications](en-01-3-technical-specifications), [Glossary](en-01-8-glossary).

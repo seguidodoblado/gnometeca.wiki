@@ -41,4 +41,4 @@ with each source's credits.
 "Light" and "Dark" switch to the sibling GTK theme of whichever the system has, keeping the accent color.
 Switching the theme restarts the application (keeping the open comic, the fields' contents and the active tab).
 
-See also: [Usage Guide](01-5-usage-guide).
+See also: [Usage Guide](en-01-5-usage-guide).

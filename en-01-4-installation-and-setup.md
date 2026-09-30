@@ -68,4 +68,4 @@ pytest
 ruff check .
 ```
 
-See also: [Usage Guide](01-5-usage-guide), [File Structure](01-6-file-structure).
+See also: [Usage Guide](en-01-5-usage-guide), [File Structure](en-01-6-file-structure).

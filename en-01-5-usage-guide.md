@@ -69,4 +69,4 @@ comic-identify --version
 comic-identify buscar "title" [number]
 ```
 
-See also: [User Interface](01-2-user-interface), [Troubleshooting](01-7-troubleshooting).
+See also: [User Interface](en-01-2-user-interface), [Troubleshooting](en-01-7-troubleshooting).

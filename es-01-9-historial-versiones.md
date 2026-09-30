@@ -33,4 +33,4 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 - **0.41.0** — Reversión completa del cambio de User-Agent (rompía la comprobación de Cloudflare de GCD);
   corrección de un cruce de logotipos entre editoriales con una palabra en común («Planeta»).
 
-Ver también: [Solución de problemas](01-7-solucion-problemas).
+Ver también: [Solución de problemas](es-01-7-solucion-problemas).

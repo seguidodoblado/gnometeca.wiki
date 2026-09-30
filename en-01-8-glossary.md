@@ -55,4 +55,4 @@ Tebeosfera.
 : A protection system used by some websites (like comics.org) requiring proof that the visitor is a real browser;
 Comic Identify satisfies it by browsing inside a real WebKit panel, never by automating requests to those pages.
 
-See also: [Technical Specifications](01-3-technical-specifications).
+See also: [Technical Specifications](en-01-3-technical-specifications).

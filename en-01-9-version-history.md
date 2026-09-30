@@ -34,4 +34,4 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 - **0.41.0** — Full revert of the User-Agent change (it broke GCD's Cloudflare check); fixed a logo cross-match
   between publishers sharing a word ("Planeta").
 
-See also: [Troubleshooting](01-7-troubleshooting).
+See also: [Troubleshooting](en-01-7-troubleshooting).

@@ -30,23 +30,23 @@ no account: everything lives on the user's machine.
 
 ## 📘 Documentation
 
-1. [Product Description](en/01-1-product-description)
-2. [User Interface](en/01-2-user-interface)
-3. [Technical Specifications](en/01-3-technical-specifications)
-4. [Installation & Setup](en/01-4-installation-and-setup)
-5. [Usage Guide](en/01-5-usage-guide)
-6. [File Structure](en/01-6-file-structure)
-7. [Troubleshooting](en/01-7-troubleshooting)
-8. [Glossary](en/01-8-glossary)
-9. [Version History](en/01-9-version-history)
+1. [Product Description](en-01-1-product-description)
+2. [User Interface](en-01-2-user-interface)
+3. [Technical Specifications](en-01-3-technical-specifications)
+4. [Installation & Setup](en-01-4-installation-and-setup)
+5. [Usage Guide](en-01-5-usage-guide)
+6. [File Structure](en-01-6-file-structure)
+7. [Troubleshooting](en-01-7-troubleshooting)
+8. [Glossary](en-01-8-glossary)
+9. [Version History](en-01-9-version-history)
 
 ---
 
 ## 🛠️ Getting started
 
-1. **Installation**: see [Installation & Setup](en/01-4-installation-and-setup).
-2. **Basic usage**: see the [Usage Guide](en/01-5-usage-guide).
-3. **Technical detail**: see [Technical Specifications](en/01-3-technical-specifications) for the identification
+1. **Installation**: see [Installation & Setup](en-01-4-installation-and-setup).
+2. **Basic usage**: see the [Usage Guide](en-01-5-usage-guide).
+3. **Technical detail**: see [Technical Specifications](en-01-3-technical-specifications) for the identification
    sources and how they work.
 
 ---
@@ -66,15 +66,15 @@ This project is distributed under the GNU General Public License, version 3 (`LI
 
 ## ❓ Need help?
 
-1. Check [Troubleshooting](en/01-7-troubleshooting).
-2. Review the [Glossary](en/01-8-glossary) for technical terms.
+1. Check [Troubleshooting](en-01-7-troubleshooting).
+2. Review the [Glossary](en-01-8-glossary) for technical terms.
 3. Open an issue in the repository if you can't find an answer.
 
 ---
 
 ## 📅 Version history
 
-See [Version History](en/01-9-version-history) or the full `CHANGELOG.md` in the repository.
+See [Version History](en-01-9-version-history) or the full `CHANGELOG.md` in the repository.
 
 ---
 

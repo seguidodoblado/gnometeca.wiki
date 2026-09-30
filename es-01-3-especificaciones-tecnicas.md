@@ -69,4 +69,4 @@ Las fichas de GCD y Universo Marvel se muestran en un `WebKit.WebView` real. Det
 `ComicInfo.xml`, compatible con Kavita, Komga y ComicTagger. Soporta CBZ, RAR (4 y 5, con el programa `rar` para
 escribir) y 7-Zip.
 
-Ver también: [Solución de problemas](01-7-solucion-problemas), [Glosario](01-8-glosario).
+Ver también: [Solución de problemas](es-01-7-solucion-problemas), [Glosario](es-01-8-glosario).
