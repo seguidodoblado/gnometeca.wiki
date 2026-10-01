@@ -36,19 +36,47 @@ and the comics themselves are **not** part of the backup.
 
 ```
 src/comic_identify/
-├── gui.py              # GTK4 interface, panels, dialogs
-├── identify.py         # Identification logic and candidates
-├── metadata.py         # ComicInfo.xml reading/writing
-├── gcd.py               # Grand Comics Database index and access
-├── universomarvel.py    # Universo Marvel client and index
-├── umficha.py           # Universo Marvel record parser
-├── tebeosfera.py         # Tebeosfera client and index
-├── tbficha.py            # Tebeosfera record parser
-├── sources.py            # Search websites and stores
-├── logos.py              # Publisher logo resolution
-├── webfilter.py           # WebKit panel content-blocking rules
-├── backup.py              # Backups and restore
-└── settings.py            # Persistent settings
+│
+│   # ── Entry points and version
+├── __init__.py        # Package version
+├── __main__.py        # Entry point (python -m comic_identify)
+├── cli.py             # Command-line commands (search the local index)
+├── gui.py             # GTK4 interface, panels, dialogs
+│
+│   # ── Identification
+├── identify.py        # Identification logic and candidates
+├── barcode.py         # Cover barcode reading (zbarimg)
+├── covers.py          # Cover extraction from CBZ/CBR
+├── hashing.py         # Perceptual cover hashing and comparison
+├── library.py         # Local index of the collection's covers
+├── collection.py      # Collection series and their gaps
+│
+│   # ── Data sources
+├── gcd.py             # Grand Comics Database index and access
+├── universomarvel.py  # Universo Marvel client and index
+├── umficha.py         # Universo Marvel record parser
+├── tebeosfera.py      # Tebeosfera client and index
+├── tbficha.py         # Tebeosfera record parser
+├── comicvine.py       # Minimal ComicVine API client
+├── originals.py       # Years of the original material (via ComicVine)
+├── sources.py         # Search websites and stores
+├── webfilter.py       # WebKit panel content-blocking rules
+├── logos.py           # Publisher logo resolution
+├── icons.py           # Website icons (favicons)
+│
+│   # ── Metadata, names and export
+├── comicinfo.py       # ComicInfo.xml reading/writing in CBZ/CBR/CB7
+├── metadata.py        # Batch metadata writing, with an undo log
+├── metaform.py        # Metadata form logic (no UI)
+├── naming.py          # Normalized file names from a pattern
+├── renamer.py         # Safe file and folder renaming, with undo
+├── gcstar.py          # Transfer of a comic to a GCstar collection
+│
+│   # ── Application
+├── backup.py          # Backups and restore
+├── settings.py        # Persistent settings (ComicVine key, folders)
+├── theming.py         # Light/dark theme and per-mode icons
+└── assistant.py       # AI assistant in an embedded terminal
 ```
 
 See also: [Technical Specifications](en-01-3-technical-specifications).

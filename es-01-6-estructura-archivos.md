@@ -36,19 +36,47 @@ de deshacer, más un manifiesto con el SHA-256 de cada archivo. Se elige la carp
 
 ```
 src/comic_identify/
-├── gui.py              # Interfaz GTK4, paneles, diálogos
-├── identify.py         # Lógica de identificación y candidatos
-├── metadata.py         # Lectura/escritura de ComicInfo.xml
-├── gcd.py               # Índice y acceso a Grand Comics Database
-├── universomarvel.py    # Cliente e índice de Universo Marvel
-├── umficha.py           # Parser de fichas de Universo Marvel
-├── tebeosfera.py         # Cliente e índice de Tebeosfera
-├── tbficha.py            # Parser de fichas de Tebeosfera
-├── sources.py            # Webs de búsqueda y tiendas
-├── logos.py              # Resolución de logotipos de editorial
-├── webfilter.py           # Reglas de bloqueo de contenido del panel WebKit
-├── backup.py              # Copias de seguridad y restauración
-└── settings.py            # Ajustes persistentes
+│
+│   # ── Arranque y versión
+├── __init__.py        # Versión del paquete
+├── __main__.py        # Punto de entrada (python -m comic_identify)
+├── cli.py             # Órdenes de línea de comandos (buscar en el índice local)
+├── gui.py             # Interfaz GTK4, paneles, diálogos
+│
+│   # ── Identificación
+├── identify.py        # Lógica de identificación y candidatos
+├── barcode.py         # Lectura del código de barras de la portada (zbarimg)
+├── covers.py          # Extracción de la portada de CBZ/CBR
+├── hashing.py         # Hash perceptual de portadas y comparación
+├── library.py         # Índice local de portadas de la colección
+├── collection.py      # Series de la colección y sus huecos
+│
+│   # ── Fuentes de datos
+├── gcd.py             # Índice y acceso a Grand Comics Database
+├── universomarvel.py  # Cliente e índice de Universo Marvel
+├── umficha.py         # Parser de fichas de Universo Marvel
+├── tebeosfera.py      # Cliente e índice de Tebeosfera
+├── tbficha.py         # Parser de fichas de Tebeosfera
+├── comicvine.py       # Cliente mínimo de la API de ComicVine
+├── originals.py       # Años del material original (vía ComicVine)
+├── sources.py         # Webs de búsqueda y tiendas
+├── webfilter.py       # Reglas de bloqueo de contenido del panel WebKit
+├── logos.py           # Resolución de logotipos de editorial
+├── icons.py           # Iconos (favicon) de las webs
+│
+│   # ── Metadatos, nombres y exportación
+├── comicinfo.py       # Lectura/escritura de ComicInfo.xml en CBZ/CBR/CB7
+├── metadata.py        # Escritura de metadatos en lote, con registro para deshacer
+├── metaform.py        # Lógica del formulario de metadatos (sin interfaz)
+├── naming.py          # Nombres normalizados de archivo según un patrón
+├── renamer.py         # Renombrado seguro de archivos y carpetas, con deshacer
+├── gcstar.py          # Transferencia de un cómic a una colección de GCstar
+│
+│   # ── Aplicación
+├── backup.py          # Copias de seguridad y restauración
+├── settings.py        # Ajustes persistentes (clave de ComicVine, carpetas)
+├── theming.py         # Tema claro/oscuro e iconos de cada modo
+└── assistant.py       # Asistente de IA en un terminal embebido
 ```
 
 Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas).
