@@ -1,7 +1,7 @@
 # 🌐 Language
 
-- 🇪🇸 [Español](Inicio)
-- 🇺🇸 [English](Start)
+- 🇪🇸 [Español](es-Home)
+- 🇺🇸 [English](en-Home)
 
 ---
 
@@ -9,8 +9,8 @@
 
 ### Documentación
 
-- [Inicio](Inicio)
-- [Descripción del producto](Descripción_del_producto)
+- [Inicio](es-Home)
+- [Descripción del producto](es-01-1-descripcion-producto)
 - [Interfaz de usuario](es-01-2-interfaz-usuario)
 - [Especificaciones técnicas](es-01-3-especificaciones-tecnicas)
 - [Instalación y configuración](es-01-4-instalacion-configuracion)
@@ -26,7 +26,7 @@
 
 ### Documentation
 
-- [Home](Start)
+- [Home](en-Home)
 - [Product Description](en-01-1-product-description)
 - [User Interface](en-01-2-user-interface)
 - [Technical Specifications](en-01-3-technical-specifications)
