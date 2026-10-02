@@ -32,6 +32,19 @@ Cada copia es un `.zip` con los índices (colección, GCD, Universo Marvel, Tebe
 de deshacer, más un manifiesto con el SHA-256 de cada archivo. Se elige la carpeta destino en **Ajustes**. El
 `.gcs` de GCstar y los propios cómics **no** forman parte de la copia.
 
+## Archivos instalados por el paquete
+
+| Ruta | Contenido |
+|---|---|
+| `/usr/bin/comic-identify` | Lanzador: fija `PYTHONPATH` y ejecuta `python3 -m comic_identify` |
+| `/usr/share/comic-identify/` | Código de la aplicación (`comic_identify/`) y su icono |
+| `/usr/share/applications/comic-identify.desktop` | Entrada del menú de aplicaciones |
+| `/usr/share/icons/hicolor/scalable/apps/comic-identify.svg` | Icono |
+| `/usr/share/man/man1/comic-identify.1.gz` y `/usr/share/man/es/man1/comic-identify.1.gz` | Página de manual, en inglés y en español |
+| `/usr/share/doc/comic-identify/` | `copyright` y `changelog.Debian.gz` |
+
+Hasta la 0.41.1 la aplicación se instalaba en `/opt/comic-identify`.
+
 ## Código fuente (repositorio)
 
 ```

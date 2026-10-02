@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.41.1 (2026-10-01)
+## Current version: 0.41.2 (2026-10-02)
 
 ## Main milestones
 
@@ -33,5 +33,9 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 - **0.40.0** — Actual fix for the Universo Marvel consent notice: stopped blocking its cookies.
 - **0.41.0** — Full revert of the User-Agent change (it broke GCD's Cloudflare check); fixed a logo cross-match
   between publishers sharing a word ("Planeta").
+- **0.41.1** — Simplified README, now with an English version; the `.deb` takes its version from `debian/changelog`.
+- **0.41.2** — The first request to Universo Marvel and Tebeosfera no longer waits needlessly on a freshly booted
+  machine. Packaging: the `.deb` passes lintian with no tags, installs in `/usr/share/comic-identify` (it used to be
+  `/opt/comic-identify`) and ships a manual page; the repository now has continuous integration.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

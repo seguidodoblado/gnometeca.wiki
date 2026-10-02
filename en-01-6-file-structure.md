@@ -32,6 +32,19 @@ Each backup is a `.zip` with the indexes (collection, GCD, Universo Marvel, Tebe
 plus a manifest with each file's SHA-256. The destination folder is chosen in **Settings**. GCstar's `.gcs` file
 and the comics themselves are **not** part of the backup.
 
+## Files installed by the package
+
+| Path | Content |
+|---|---|
+| `/usr/bin/comic-identify` | Launcher: sets `PYTHONPATH` and runs `python3 -m comic_identify` |
+| `/usr/share/comic-identify/` | Application code (`comic_identify/`) and its icon |
+| `/usr/share/applications/comic-identify.desktop` | Application menu entry |
+| `/usr/share/icons/hicolor/scalable/apps/comic-identify.svg` | Icon |
+| `/usr/share/man/man1/comic-identify.1.gz` and `/usr/share/man/es/man1/comic-identify.1.gz` | Manual page, in English and Spanish |
+| `/usr/share/doc/comic-identify/` | `copyright` and `changelog.Debian.gz` |
+
+Up to 0.41.1 the application was installed in `/opt/comic-identify`.
+
 ## Source code (repository)
 
 ```

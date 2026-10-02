@@ -16,6 +16,11 @@ sudo apt install ./comic-identify_<version>-1_all.deb
 - `gir1.2-vte-3.91` — AI assistant.
 - (suggested) `rar` — writing metadata into RAR archives (non-free software, not installed automatically).
 
+The application is placed in `/usr/share/comic-identify`, with the `comic-identify` command and a manual page in
+English and Spanish (`man comic-identify`); see [File Structure](en-01-6-file-structure) for the details. If you are
+upgrading from an earlier version, **close the application first** (on other desktops too): an open instance keeps
+running the old version, and new launches only signal it instead of opening another window.
+
 ## Development environment
 
 System dependencies (Debian/Ubuntu/Mint):
@@ -67,5 +72,8 @@ sudo apt install ../comic-identify_<version>-1_all.deb
 pytest
 ruff check .
 ```
+
+GitHub CI runs those two checks and also builds the `.deb` and runs lintian on it, which fails on errors. To repeat it
+locally: `./build-deb.sh && lintian ../comic-identify_<version>_all.deb`.
 
 See also: [Usage Guide](en-01-5-usage-guide), [File Structure](en-01-6-file-structure).
