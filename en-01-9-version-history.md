@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.41.3 (2026-10-02)
+## Current version: 0.42.0 (2026-10-02)
 
 ## Main milestones
 
@@ -39,5 +39,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   `/opt/comic-identify`) and ships a manual page; the repository now has continuous integration.
 - **0.41.3** — Automatic release deployment: when a tag is pushed, a workflow builds the `.deb`, runs lintian on it and
   leaves the release as a draft to review and publish.
+- **0.42.0** — Third "System" button in Settings, next to Light and Dark, that follows the desktop's light/dark
+  theme instead of pinning a chosen one.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

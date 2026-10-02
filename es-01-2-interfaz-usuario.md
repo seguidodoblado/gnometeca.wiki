@@ -36,13 +36,17 @@ Marca los archivos aislados que parecen de otra serie.
 
 ## Pestaña Ajustes
 
-Tema claro/oscuro, clave de ComicVine, volcado de GCD, índices de Universo Marvel y Tebeosfera, comando y mensaje
-del asistente de IA, deshacer de renombrados/metadatos/transferencias a GCstar, ruta del `.gcs`, copias de
+Tema claro/oscuro/sistema, clave de ComicVine, volcado de GCD, índices de Universo Marvel y Tebeosfera, comando y
+mensaje del asistente de IA, deshacer de renombrados/metadatos/transferencias a GCstar, ruta del `.gcs`, copias de
 seguridad y restauración, y el botón **Acerca de…** con los créditos de cada fuente.
 
-## Temas claro y oscuro
+## Temas claro, oscuro y del sistema
 
-«Claro» y «Oscuro» cambian al tema GTK hermano del que tenga el sistema, conservando el acento de color. Cambiar
-el tema reinicia la aplicación (conservando el cómic abierto, lo escrito en los campos y la pestaña activa).
+Tres botones: «Claro», «Oscuro» y «Sistema». «Claro» y «Oscuro» cambian al tema GTK hermano del que tenga el
+sistema, conservando el acento de color. «Sistema» (el tercer botón, con icono de apariencia del escritorio) deja
+de fijar un modo propio y sigue el claro/oscuro que tenga el escritorio en cada momento, como antes de elegir
+«Claro» u «Oscuro» por primera vez. El ajuste elegido se recuerda al reiniciar («Tema actual: claro/oscuro
+(elegido/el del sistema)»), y cambiarlo reinicia la aplicación (conservando el cómic abierto, lo escrito en los
+campos y la pestaña activa).
 
 Ver también: [Guía de uso](es-01-5-guia-uso).

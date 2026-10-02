@@ -32,13 +32,17 @@ isolated files that seem to belong to a different series.
 
 ## Settings tab
 
-Light/dark theme, ComicVine key, GCD dump, Universo Marvel and Tebeosfera indexes, AI assistant command and
+Light/dark/system theme, ComicVine key, GCD dump, Universo Marvel and Tebeosfera indexes, AI assistant command and
 message, undo for renames/metadata/GCstar transfers, `.gcs` path, backups and restore, and the **About…** button
 with each source's credits.
 
-## Light and dark themes
+## Light, dark and system themes
 
-"Light" and "Dark" switch to the sibling GTK theme of whichever the system has, keeping the accent color.
-Switching the theme restarts the application (keeping the open comic, the fields' contents and the active tab).
+Three buttons: "Light", "Dark" and "System". "Light" and "Dark" switch to the sibling GTK theme of whichever the
+system has, keeping the accent color. "System" (the third button, with a desktop-appearance icon) stops pinning a
+theme of its own and follows whichever light/dark mode the desktop has at any moment, like before choosing
+"Light" or "Dark" for the first time. The chosen setting is remembered on restart ("Current theme: light/dark
+(chosen/the system's)"), and switching it restarts the application (keeping the open comic, the fields' contents
+and the active tab).
 
 See also: [Usage Guide](en-01-5-usage-guide).
