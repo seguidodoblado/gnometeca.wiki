@@ -29,7 +29,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 - **0.38.0** — Corrección de un fallo visual del botón «Eliminar datos» (ensanchaba la ventana).
 - **0.39.0** — Cambio (luego revertido) del User-Agent del panel para evitar avisos de consentimiento de Universo
   Marvel.
-- **0.40.0** — Corrección real del aviso de consentimiento de Universo Marvel: dejar de bloquearle las cookies.
+- **0.40.0** — Nuevo intento de evitar el aviso de consentimiento de Universo Marvel: dejar de bloquearle las cookies (el aviso sigue pudiendo salir; es un problema conocido).
 - **0.41.0** — Reversión completa del cambio de User-Agent (rompía la comprobación de Cloudflare de GCD);
   corrección de un cruce de logotipos entre editoriales con una palabra en común («Planeta»).
 - **0.41.1** — README simplificado y con versión en inglés; el `.deb` toma su versión de `debian/changelog`.

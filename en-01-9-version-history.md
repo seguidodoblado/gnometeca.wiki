@@ -30,7 +30,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   removed from search sources.
 - **0.38.0** — Fixed a visual bug in the "Delete data" button (it widened the window).
 - **0.39.0** — Changed (later reverted) the panel's User-Agent to avoid Universo Marvel consent notices.
-- **0.40.0** — Actual fix for the Universo Marvel consent notice: stopped blocking its cookies.
+- **0.40.0** — Another attempt to avoid the Universo Marvel consent notice: stopped blocking its cookies (the notice can still appear; it is a known issue).
 - **0.41.0** — Full revert of the User-Agent change (it broke GCD's Cloudflare check); fixed a logo cross-match
   between publishers sharing a word ("Planeta").
 - **0.41.1** — Simplified README, now with an English version; the `.deb` takes its version from `debian/changelog`.
