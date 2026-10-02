@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.42.0 (2026-10-02)
+## Current version: 0.43.0 (2026-10-03)
 
 ## Main milestones
 
@@ -41,5 +41,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   leaves the release as a draft to review and publish.
 - **0.42.0** — Third "System" button in Settings, next to Light and Dark, that follows the desktop's light/dark
   theme instead of pinning a chosen one.
+- **0.43.0** — "Use this record" on GCD queries comics.org's public API as a last resort when the number isn't in
+  the imported local index (it doesn't bring the cover).
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

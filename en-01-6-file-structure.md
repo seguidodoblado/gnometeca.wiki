@@ -66,6 +66,7 @@ src/comic_identify/
 │
 │   # ── Data sources
 ├── gcd.py             # Grand Comics Database index and access
+├── gcd_api.py         # comics.org public API: last resort for "Use this record"
 ├── universomarvel.py  # Universo Marvel client and index
 ├── umficha.py         # Universo Marvel record parser
 ├── tebeosfera.py      # Tebeosfera client and index

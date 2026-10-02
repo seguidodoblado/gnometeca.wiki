@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 0.42.0 (2026-10-02)
+## Versión actual: 0.43.0 (2026-10-03)
 
 ## Hitos principales
 
@@ -40,5 +40,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   lintian y deja la release en borrador para revisarla y publicarla.
 - **0.42.0** — Tercer botón «Sistema» en Ajustes, junto a Claro y Oscuro, que sigue el tema claro/oscuro del
   escritorio en vez de fijar uno elegido.
+- **0.43.0** — «Usar esta ficha» en GCD consulta la API pública de comics.org como último recurso cuando el número no
+  está en el índice local importado (no trae la portada).
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

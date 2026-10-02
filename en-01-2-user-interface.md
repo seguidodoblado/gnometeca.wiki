@@ -22,7 +22,8 @@ Clicking a suggestion opens a panel on the right:
 - **ComicVine**: the app's own record view (no WebKit), with a large cover, title, publisher and date.
 
 Navigating inside the GCD, Universo Marvel or Tebeosfera panel to another issue's page shows a **Use this record**
-button, which makes it the chosen result. "Open in browser" is in the panel header. The panel adapts to screen
+button, which makes it the chosen result; on GCD, if that number isn't in the local index, its public API is
+queried (no cover). "Open in browser" is in the panel header. The panel adapts to screen
 width (420 px minimum) and the window never grows past the screen size nor resizes while maximized.
 
 ## My Collection tab

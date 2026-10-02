@@ -42,6 +42,12 @@ local de ediciones en español (`gcd_es.db`, ~40 MB) con historias y créditos. 
 detrás de Cloudflare: las peticiones automáticas no pueden acceder a sus páginas ni a su CDN de imágenes, por eso
 la navegación de fichas de GCD se hace dentro de un panel WebKit real (como un navegador), nunca por scraping.
 
+Como último recurso, si con «Usar esta ficha» el número de la ficha abierta no está en el índice local (es nuevo o de un
+país que no se importa), se consulta la **API pública** de comics.org (`/api/`, no está detrás de Cloudflare): ficha,
+serie y editorial, tres peticiones con pausa de 2 s e identificación `comic-identify`. Da los mismos metadatos que el
+índice local, pero no la portada (su CDN sigue bloqueado), y no sustituye la búsqueda por texto: la API no permite
+buscar, solo consultar un número o una serie por su id.
+
 ## ComicVine
 
 API pública gratuita, con límite de peticiones por clave. Se usa bajo demanda (botón «Buscar en ComicVine» o

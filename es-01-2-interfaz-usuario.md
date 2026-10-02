@@ -25,7 +25,8 @@ Al hacer clic en una sugerencia se abre un panel a la derecha:
 - **ComicVine**: una ficha propia de la aplicación (sin WebKit), con la portada grande, título, editorial y fecha.
 
 Al navegar dentro del panel de GCD, Universo Marvel o Tebeosfera hasta la ficha de otro ejemplar aparece el botón
-**Usar esta ficha**, que lo convierte en el resultado elegido. «Abrir en el navegador» está en la cabecera del
+**Usar esta ficha**, que lo convierte en el resultado elegido; en GCD, si ese número no está en el índice local, se
+consulta su API pública (sin portada). «Abrir en el navegador» está en la cabecera del
 panel. El panel se adapta al ancho de la pantalla (mínimo 420 px) y la ventana no crece más que la pantalla ni
 cambia de tamaño si está maximizada.
 

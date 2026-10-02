@@ -33,6 +33,12 @@ This is a known, permanent limitation: comics.org's image CDN (`files1.comics.or
 blocks both `fetch()` and reading an already-loaded image via `<canvas>` (CORS). Universo Marvel and Tebeosfera do
 compare covers because they don't have that protection.
 
+## "Use this record" on GCD says "Could not query GCD's public API"
+
+This happens when the record's number isn't in your local index and the fallback query to comics.org's public API
+fails (no connection, service down, or a number the API doesn't have). Try again later; if the number is Spanish,
+re-import the GCD dump in Settings to get it into the local index.
+
 ## GCD candidates don't compare covers
 
 GCD's downloadable dump doesn't include images, only text and barcode data: this is a limitation of the dump

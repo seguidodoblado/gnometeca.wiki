@@ -42,6 +42,12 @@ Spanish-language editions (`gcd_es.db`, ~40 MB) with stories and credits. comics
 Cloudflare: automated requests can't reach its pages or its image CDN, which is why GCD record browsing happens
 inside a real WebKit panel (like a browser), never by scraping.
 
+As a last resort, if the opened record's number isn't in the local index when using "Use this record" (it's new, or
+from a country that isn't imported), comics.org's **public API** (`/api/`, not behind Cloudflare) is queried: record,
+series and publisher, three requests with a 2 s pause and the `comic-identify` identification. It gives the same
+metadata as the local index but not the cover (its CDN is still blocked), and it doesn't replace text search: the API
+can't search, only look up an issue or series by its id.
+
 ## ComicVine
 
 Free public API, rate-limited per key. Used on demand ("Search on ComicVine" button or Enter), never

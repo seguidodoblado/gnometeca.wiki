@@ -66,6 +66,7 @@ src/comic_identify/
 │
 │   # ── Fuentes de datos
 ├── gcd.py             # Índice y acceso a Grand Comics Database
+├── gcd_api.py         # API pública de comics.org: último recurso en «Usar esta ficha»
 ├── universomarvel.py  # Cliente e índice de Universo Marvel
 ├── umficha.py         # Parser de fichas de Universo Marvel
 ├── tebeosfera.py      # Cliente e índice de Tebeosfera

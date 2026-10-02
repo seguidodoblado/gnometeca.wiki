@@ -35,6 +35,12 @@ Es una limitación conocida y permanente: el CDN de imágenes de comics.org (`fi
 Cloudflare y bloquea tanto `fetch()` como la lectura por `<canvas>` de una imagen ya cargada (CORS). Universo
 Marvel y Tebeosfera sí comparan portada porque no tienen esa protección.
 
+## «Usar esta ficha» en GCD dice «No se pudo consultar la API pública de GCD»
+
+Pasa cuando el número de la ficha no está en tu índice local y la consulta de respaldo a la API pública de comics.org
+falla (sin conexión, servicio caído o un número que la API no tiene). Reinténtalo más tarde; si el número es de España,
+vuelve a importar el volcado de GCD en Ajustes para tenerlo en el índice local.
+
 ## Los candidatos de GCD no comparan portada
 
 El volcado descargable de GCD no incluye imágenes, solo texto y código de barras: es una limitación del propio
