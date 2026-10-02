@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 0.41.2 (2026-10-02)
+## Versión actual: 0.41.3 (2026-10-02)
 
 ## Hitos principales
 
@@ -36,5 +36,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 - **0.41.2** — La primera petición a Universo Marvel y a Tebeosfera ya no espera de más en un equipo recién arrancado.
   Empaquetado: el `.deb` pasa lintian sin etiquetas, se instala en `/usr/share/comic-identify` (antes
   `/opt/comic-identify`) e incluye página de manual; el repositorio estrena integración continua.
+- **0.41.3** — Despliegue automático de la release: al subir una etiqueta, un workflow construye el `.deb`, le pasa
+  lintian y deja la release en borrador para revisarla y publicarla.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).
