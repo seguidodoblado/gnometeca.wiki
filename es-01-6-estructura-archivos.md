@@ -37,7 +37,7 @@ de deshacer, más un manifiesto con el SHA-256 de cada archivo. Se elige la carp
 | Ruta | Contenido |
 |---|---|
 | `/usr/bin/comic-identify` | Lanzador: fija `PYTHONPATH` y ejecuta `python3 -m comic_identify` |
-| `/usr/share/comic-identify/` | Código de la aplicación (`comic_identify/`) y su icono |
+| `/usr/share/comic-identify/` | Código de la aplicación (`comic_identify/`, con las traducciones compiladas) y su icono |
 | `/usr/share/applications/comic-identify.desktop` | Entrada del menú de aplicaciones |
 | `/usr/share/icons/hicolor/scalable/apps/comic-identify.svg` | Icono |
 | `/usr/share/man/man1/comic-identify.1.gz` y `/usr/share/man/es/man1/comic-identify.1.gz` | Página de manual, en inglés y en español |
@@ -87,6 +87,11 @@ src/comic_identify/
 ├── settings.py        # Ajustes persistentes (clave de ComicVine, carpetas)
 ├── assistant.py       # Asistente de IA en un terminal embebido
 │
+│   # ── Idioma (paquete i18n/)
+├── i18n/
+│   ├── __init__.py    # Traducciones con gettext: _(), ngettext() e install()
+│   └── en/LC_MESSAGES/comic-identify.mo   # Catálogo inglés compilado (no se versiona)
+│
 │   # ── Interfaz gráfica (paquete ui/)
 └── ui/
     ├── __init__.py    # Paquete de la interfaz
@@ -95,6 +100,18 @@ src/comic_identify/
     ├── icons.py       # Iconos (favicon) de las webs
     ├── logos.py       # Resolución de logotipos de editorial
     └── webfilter.py   # Reglas de bloqueo de contenido del panel WebKit
+```
+
+En la raíz del repositorio, además del código:
+
+```
+po/
+├── comic-identify.pot # Plantilla con todos los textos traducibles
+├── en.po              # Traducción al inglés
+└── README.md          # Cómo extraer, traducir y compilar
+i18n-extract.sh        # Regenera la plantilla y actualiza los .po
+i18n-compile.sh        # Compila los .po en los .mo de src/comic_identify/i18n/
+tests/test_i18n.py     # Pruebas del idioma y de la coherencia del catálogo
 ```
 
 Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas).

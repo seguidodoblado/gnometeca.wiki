@@ -1,6 +1,6 @@
 # Comic Identify
 
-Aplicación de escritorio (GTK 4 + PyGObject, interfaz en español) para identificar y catalogar una colección de
+Aplicación de escritorio (GTK 4 + PyGObject, interfaz en español e inglés) para identificar y catalogar una colección de
 cómics digitales (CBR, CBZ y CB7), con metadatos `ComicInfo.xml` y transferencia a GCstar.
 
 ---

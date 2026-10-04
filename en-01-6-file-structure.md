@@ -37,7 +37,7 @@ and the comics themselves are **not** part of the backup.
 | Path | Content |
 |---|---|
 | `/usr/bin/comic-identify` | Launcher: sets `PYTHONPATH` and runs `python3 -m comic_identify` |
-| `/usr/share/comic-identify/` | Application code (`comic_identify/`) and its icon |
+| `/usr/share/comic-identify/` | Application code (`comic_identify/`, with the compiled translations) and its icon |
 | `/usr/share/applications/comic-identify.desktop` | Application menu entry |
 | `/usr/share/icons/hicolor/scalable/apps/comic-identify.svg` | Icon |
 | `/usr/share/man/man1/comic-identify.1.gz` and `/usr/share/man/es/man1/comic-identify.1.gz` | Manual page, in English and Spanish |
@@ -87,6 +87,11 @@ src/comic_identify/
 ├── settings.py        # Persistent settings (ComicVine key, folders)
 ├── assistant.py       # AI assistant in an embedded terminal
 │
+│   # ── Language (i18n/ package)
+├── i18n/
+│   ├── __init__.py    # gettext translations: _(), ngettext() and install()
+│   └── en/LC_MESSAGES/comic-identify.mo   # Compiled English catalog (not versioned)
+│
 │   # ── Graphical interface (ui/ package)
 └── ui/
     ├── __init__.py    # Interface package
@@ -95,6 +100,18 @@ src/comic_identify/
     ├── icons.py       # Website icons (favicons)
     ├── logos.py       # Publisher logo resolution
     └── webfilter.py   # WebKit panel content-blocking rules
+```
+
+At the repository root, besides the code:
+
+```
+po/
+├── comic-identify.pot # Template with every translatable text
+├── en.po              # English translation
+└── README.md          # How to extract, translate and compile
+i18n-extract.sh        # Regenerates the template and updates the .po files
+i18n-compile.sh        # Compiles the .po files into the .mo files in src/comic_identify/i18n/
+tests/test_i18n.py     # Tests for the language and catalog consistency
 ```
 
 See also: [Technical Specifications](en-01-3-technical-specifications).

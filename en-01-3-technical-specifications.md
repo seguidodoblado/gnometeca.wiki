@@ -75,4 +75,15 @@ GCD and Universo Marvel records are shown in a real `WebKit.WebView`. Relevant d
 `ComicInfo.xml`, compatible with Kavita, Komga and ComicTagger. Supports CBZ, RAR (v4 and v5, requiring the `rar`
 program to write) and 7-Zip.
 
+## Interface language
+
+The interface is available in Spanish and English through `gettext`: Spanish is the source language of the texts and
+English is read from the `po/en.po` catalog (compiled to `.mo` when building the package and in CI, and not
+versioned). The language comes from the system or the `$LANGUAGE` variable; any other language falls back to Spanish.
+There is no selector in Settings.
+
+Data and keys are not translated: `ComicInfo.xml` fields, naming-pattern variables, source and store names, and
+anything written into the user's files (so a comic ends up the same whatever the language). To add or fix a
+translation, see the repository's `po/README.md`.
+
 See also: [Troubleshooting](en-01-7-troubleshooting), [Glossary](en-01-8-glossary).

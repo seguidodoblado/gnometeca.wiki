@@ -75,4 +75,14 @@ Las fichas de GCD y Universo Marvel se muestran en un `WebKit.WebView` real. Det
 `ComicInfo.xml`, compatible con Kavita, Komga y ComicTagger. Soporta CBZ, RAR (4 y 5, con el programa `rar` para
 escribir) y 7-Zip.
 
+## Idioma de la interfaz
+
+La interfaz está en español y en inglés, con `gettext`: el español es el idioma fuente de los textos y el inglés se
+lee del catálogo `po/en.po` (compilado a `.mo` al construir el paquete y en el CI, no se versiona). El idioma se toma
+del sistema o de la variable `$LANGUAGE`; cualquier otro idioma cae en español. No hay selector en Ajustes.
+
+No se traduce lo que es dato o clave: los campos de `ComicInfo.xml`, las variables del patrón de nombres, los nombres
+de fuentes y tiendas y lo que se escribe en los archivos del usuario (así un mismo cómic queda igual con cualquier
+idioma). Para añadir o corregir una traducción, ver `po/README.md` del repositorio.
+
 Ver también: [Solución de problemas](es-01-7-solucion-problemas), [Glosario](es-01-8-glosario).

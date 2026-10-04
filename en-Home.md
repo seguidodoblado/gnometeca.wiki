@@ -1,6 +1,6 @@
 # Comic Identify
 
-Desktop application (GTK 4 + PyGObject, Spanish-language interface) to identify and catalog a digital comic
+Desktop application (GTK 4 + PyGObject, interface in Spanish and English) to identify and catalog a digital comic
 collection (CBR, CBZ and CB7), with `ComicInfo.xml` metadata and transfer to GCstar.
 
 ---
