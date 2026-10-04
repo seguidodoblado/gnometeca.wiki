@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.43.1 (2026-10-04)
+## Current version: 0.44.0 (2026-10-04)
 
 ## Main milestones
 
@@ -43,5 +43,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   theme instead of pinning a chosen one.
 - **0.43.0** — "Use this record" on GCD queries comics.org's public API as a last resort when the number isn't in
   the imported local index (it doesn't bring the cover).
+- **0.44.0** — Interface in Spanish and English, with a language selector in Settings (System, Español, English).
+  The release deployment only happens if CI passes on the tagged commit.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

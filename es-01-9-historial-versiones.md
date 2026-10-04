@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 0.43.1 (2026-10-04)
+## Versión actual: 0.44.0 (2026-10-04)
 
 ## Hitos principales
 
@@ -42,5 +42,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   escritorio en vez de fijar uno elegido.
 - **0.43.0** — «Usar esta ficha» en GCD consulta la API pública de comics.org como último recurso cuando el número no
   está en el índice local importado (no trae la portada).
+- **0.44.0** — Interfaz en español e inglés, con un selector de idioma en Ajustes (Sistema, Español, English). El
+  despliegue de la release solo se hace si el CI del commit etiquetado pasa.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).
