@@ -78,8 +78,9 @@ escribir) y 7-Zip.
 ## Idioma de la interfaz
 
 La interfaz está en español y en inglés, con `gettext`: el español es el idioma fuente de los textos y el inglés se
-lee del catálogo `po/en.po` (compilado a `.mo` al construir el paquete y en el CI, no se versiona). El idioma se toma
-del sistema o de la variable `$LANGUAGE`; cualquier otro idioma cae en español. No hay selector en Ajustes.
+lee del catálogo `po/en.po` (compilado a `.mo` al construir el paquete y en el CI, no se versiona). El idioma se elige en
+**Ajustes** (Sistema, Español o English; guarda la elección y reinicia la aplicación conservando el cómic abierto). Con
+«Sistema» se toma el del escritorio o la variable `$LANGUAGE`; cualquier otro idioma cae en español.
 
 No se traduce lo que es dato o clave: los campos de `ComicInfo.xml`, las variables del patrón de nombres, los nombres
 de fuentes y tiendas y lo que se escribe en los archivos del usuario (así un mismo cómic queda igual con cualquier

@@ -79,8 +79,9 @@ program to write) and 7-Zip.
 
 The interface is available in Spanish and English through `gettext`: Spanish is the source language of the texts and
 English is read from the `po/en.po` catalog (compiled to `.mo` when building the package and in CI, and not
-versioned). The language comes from the system or the `$LANGUAGE` variable; any other language falls back to Spanish.
-There is no selector in Settings.
+versioned). The language is chosen in **Settings** (System, Español or English; the choice is saved and the application restarts
+keeping the open comic). With "System" it comes from the desktop or the `$LANGUAGE` variable; any other language
+falls back to Spanish.
 
 Data and keys are not translated: `ComicInfo.xml` fields, naming-pattern variables, source and store names, and
 anything written into the user's files (so a comic ends up the same whatever the language). To add or fix a
