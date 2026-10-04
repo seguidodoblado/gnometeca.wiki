@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.44.0 (2026-10-04)
+## Current version: 0.44.1 (2026-10-04)
 
 ## Main milestones
 
@@ -45,5 +45,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   the imported local index (it doesn't bring the cover).
 - **0.44.0** — Interface in Spanish and English, with a language selector in Settings (System, Español, English).
   The release deployment only happens if CI passes on the tagged commit.
+- **0.44.1** — "About" with GTK's standard GPL-3.0-or-later license and translator credits, the package declares
+  GPL-3+ and system icons on the tabs.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

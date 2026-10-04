@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 0.44.0 (2026-10-04)
+## Versión actual: 0.44.1 (2026-10-04)
 
 ## Hitos principales
 
@@ -44,5 +44,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   está en el índice local importado (no trae la portada).
 - **0.44.0** — Interfaz en español e inglés, con un selector de idioma en Ajustes (Sistema, Español, English). El
   despliegue de la release solo se hace si el CI del commit etiquetado pasa.
+- **0.44.1** — «Acerca de» con la licencia GPL-3.0 o posterior estándar de GTK y créditos de traducción, el paquete
+  declara GPL-3+ e iconos del sistema en las pestañas.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).
