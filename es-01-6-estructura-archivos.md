@@ -54,7 +54,6 @@ src/comic_identify/
 ├── __init__.py        # Versión del paquete
 ├── __main__.py        # Punto de entrada (python -m comic_identify)
 ├── cli.py             # Órdenes de línea de comandos (buscar en el índice local)
-├── gui.py             # Interfaz GTK4, paneles, diálogos
 │
 │   # ── Identificación
 ├── identify.py        # Lógica de identificación y candidatos
@@ -74,9 +73,6 @@ src/comic_identify/
 ├── comicvine.py       # Cliente mínimo de la API de ComicVine
 ├── originals.py       # Años del material original (vía ComicVine)
 ├── sources.py         # Webs de búsqueda y tiendas
-├── webfilter.py       # Reglas de bloqueo de contenido del panel WebKit
-├── logos.py           # Resolución de logotipos de editorial
-├── icons.py           # Iconos (favicon) de las webs
 │
 │   # ── Metadatos, nombres y exportación
 ├── comicinfo.py       # Lectura/escritura de ComicInfo.xml en CBZ/CBR/CB7
@@ -89,8 +85,16 @@ src/comic_identify/
 │   # ── Aplicación
 ├── backup.py          # Copias de seguridad y restauración
 ├── settings.py        # Ajustes persistentes (clave de ComicVine, carpetas)
-├── theming.py         # Tema claro/oscuro e iconos de cada modo
-└── assistant.py       # Asistente de IA en un terminal embebido
+├── assistant.py       # Asistente de IA en un terminal embebido
+│
+│   # ── Interfaz gráfica (paquete ui/)
+└── ui/
+    ├── __init__.py    # Paquete de la interfaz
+    ├── gui.py         # Interfaz GTK4, paneles, diálogos
+    ├── theming.py     # Tema claro/oscuro e iconos de cada modo
+    ├── icons.py       # Iconos (favicon) de las webs
+    ├── logos.py       # Resolución de logotipos de editorial
+    └── webfilter.py   # Reglas de bloqueo de contenido del panel WebKit
 ```
 
 Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas).

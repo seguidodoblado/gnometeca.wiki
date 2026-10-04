@@ -54,7 +54,6 @@ src/comic_identify/
 ├── __init__.py        # Package version
 ├── __main__.py        # Entry point (python -m comic_identify)
 ├── cli.py             # Command-line commands (search the local index)
-├── gui.py             # GTK4 interface, panels, dialogs
 │
 │   # ── Identification
 ├── identify.py        # Identification logic and candidates
@@ -74,9 +73,6 @@ src/comic_identify/
 ├── comicvine.py       # Minimal ComicVine API client
 ├── originals.py       # Years of the original material (via ComicVine)
 ├── sources.py         # Search websites and stores
-├── webfilter.py       # WebKit panel content-blocking rules
-├── logos.py           # Publisher logo resolution
-├── icons.py           # Website icons (favicons)
 │
 │   # ── Metadata, names and export
 ├── comicinfo.py       # ComicInfo.xml reading/writing in CBZ/CBR/CB7
@@ -89,8 +85,16 @@ src/comic_identify/
 │   # ── Application
 ├── backup.py          # Backups and restore
 ├── settings.py        # Persistent settings (ComicVine key, folders)
-├── theming.py         # Light/dark theme and per-mode icons
-└── assistant.py       # AI assistant in an embedded terminal
+├── assistant.py       # AI assistant in an embedded terminal
+│
+│   # ── Graphical interface (ui/ package)
+└── ui/
+    ├── __init__.py    # Interface package
+    ├── gui.py         # GTK4 interface, panels, dialogs
+    ├── theming.py     # Light/dark theme and per-mode icons
+    ├── icons.py       # Website icons (favicons)
+    ├── logos.py       # Publisher logo resolution
+    └── webfilter.py   # WebKit panel content-blocking rules
 ```
 
 See also: [Technical Specifications](en-01-3-technical-specifications).

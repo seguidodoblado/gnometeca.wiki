@@ -65,7 +65,7 @@ GCD and Universo Marvel records are shown in a real `WebKit.WebView`. Relevant d
   Tebeosfera has all its cookies blocked.
 - **Content filtering**: on Tebeosfera, third-party tracking and ads are blocked (Google Tag Manager, Analytics,
   Ads, Ahrefs, Tailwind CDN) along with its own ad images; on GCD only Cloudflare Insights traffic measurement is
-  blocked. Rules live in `webfilter.py`.
+  blocked. Rules live in `ui/webfilter.py`.
 - **Known limitation**: this WebKitGTK version doesn't support awaiting JavaScript Promises, and GCD's images
   can't be read via `fetch()` or `<canvas>` (blocked by Cloudflare/CORS), so "Use this record" on GCD doesn't
   compare covers (Universo Marvel and Tebeosfera do).

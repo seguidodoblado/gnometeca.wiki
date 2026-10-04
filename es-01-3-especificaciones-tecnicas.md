@@ -65,7 +65,7 @@ Las fichas de GCD y Universo Marvel se muestran en un `WebKit.WebView` real. Det
   de la misma sesión; a Tebeosfera se le bloquean todas.
 - **Filtrado de contenido**: en Tebeosfera se bloquean medición y publicidad de terceros (Google Tag Manager,
   Analytics, Ads, Ahrefs, Tailwind CDN) y las imágenes de anuncios propios; en GCD solo se bloquea la medición de
-  visitas de Cloudflare Insights. Reglas en `webfilter.py`.
+  visitas de Cloudflare Insights. Reglas en `ui/webfilter.py`.
 - **Limitación conocida**: esta versión de WebKitGTK no soporta await de Promesas JavaScript, y las imágenes de
   GCD no se pueden leer por `fetch()` ni por `<canvas>` (bloqueadas por Cloudflare/CORS), por lo que «Usar esta
   ficha» en GCD no compara portada (sí lo hacen Universo Marvel y Tebeosfera).
