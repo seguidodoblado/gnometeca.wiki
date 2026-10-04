@@ -77,8 +77,9 @@ ruff check .
 El CI de GitHub compila las traducciones, ejecuta esas dos comprobaciones y, además, construye el `.deb` y le pasa lintian, que falla ante errores.
 Para repetirlo en local: `./build-deb.sh && lintian ../comic-identify_<versión>_all.deb`.
 
-Al subir una etiqueta `vX.Y.Z`, el workflow CD comprueba que coincide con `debian/changelog`, construye el `.deb`, le pasa
-lintian y crea la release en borrador, con el `.deb`, las notas y su SHA-256, para que la revises y la publiques desde GitHub.
-Antes de nada ejecuta el CI sobre ese mismo commit: si los tests, ruff o lintian fallan, no se crea el borrador.
+Al subir una etiqueta `vX.Y.Z`, el workflow CD ejecuta el CI sobre ese mismo commit (tests, ruff, construcción del `.deb`
+y lintian). Si pasa, comprueba que la etiqueta coincide con `debian/changelog` y crea la release en borrador con ese mismo
+`.deb` (no lo vuelve a construir), las notas y su SHA-256, para que la revises y la publiques desde GitHub. Si algo
+falla, no se crea el borrador.
 
 Ver también: [Guía de uso](es-01-5-guia-uso), [Estructura de archivos](es-01-6-estructura-archivos).

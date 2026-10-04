@@ -77,8 +77,9 @@ ruff check .
 GitHub CI compiles the translations, runs those two checks and also builds the `.deb` and runs lintian on it, which fails on errors. To repeat it
 locally: `./build-deb.sh && lintian ../comic-identify_<version>_all.deb`.
 
-When a `vX.Y.Z` tag is pushed, the CD workflow checks that it matches `debian/changelog`, builds the `.deb`, runs lintian on
-it and creates the release as a draft, with the `.deb`, the notes and its SHA-256, for you to review and publish from GitHub.
-It first runs CI on that same commit: if tests, ruff or lintian fail, no draft is created.
+When a `vX.Y.Z` tag is pushed, the CD workflow runs CI on that same commit (tests, ruff, `.deb` build and lintian). If it
+passes, it checks that the tag matches `debian/changelog` and creates the release as a draft with that same `.deb`
+(it doesn't build it again), the notes and its SHA-256, for you to review and publish from GitHub. If anything fails,
+no draft is created.
 
 See also: [Usage Guide](en-01-5-usage-guide), [File Structure](en-01-6-file-structure).
