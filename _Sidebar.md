@@ -1,4 +1,4 @@
-# 🌐 Language
+## 🌐 Language
 
 - 🇪🇸 [Español](es-Home)
 - 🇺🇸 [English](en-Home)
