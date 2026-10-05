@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.44.1 (2026-10-04)
+## Current version: 0.44.2 (2026-10-05)
 
 ## Main milestones
 
@@ -47,5 +47,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   The release deployment only happens if CI passes on the tagged commit.
 - **0.44.1** — "About" with GTK's standard GPL-3.0-or-later license and translator credits, the package declares
   GPL-3+ and system icons on the tabs.
+- **0.44.2** — Real application ID (`io.github.seguidodoblado.ComicIdentify`, instead of the example one) and a
+  release deployment that publishes the same `.deb` that CI built and checked.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).
