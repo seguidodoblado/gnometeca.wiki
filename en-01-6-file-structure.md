@@ -51,7 +51,7 @@ Up to 0.41.1 the application was installed in `/opt/comic-identify`.
 src/comic_identify/
 │
 │   # ── Entry points and version
-├── __init__.py        # Package version
+├── __init__.py        # Package version and GTK input method (IBus → "simple")
 ├── __main__.py        # Entry point (python -m comic_identify)
 ├── cli.py             # Command-line commands (search the local index)
 │
@@ -86,6 +86,10 @@ src/comic_identify/
 ├── backup.py          # Backups and restore
 ├── settings.py        # Persistent settings (ComicVine key, folders)
 ├── assistant.py       # AI assistant in an embedded terminal
+│
+│   # ── Resources
+├── assets/
+│   └── comic-identify.svg   # Application icon
 │
 │   # ── Language (i18n/ package)
 ├── i18n/
