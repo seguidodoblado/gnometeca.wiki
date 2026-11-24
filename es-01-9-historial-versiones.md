@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 0.44.2 (2026-10-05)
+## Versión actual: 0.44.3 (2026-11-24)
 
 ## Hitos principales
 
@@ -48,5 +48,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   declara GPL-3+ e iconos del sistema en las pestañas.
 - **0.44.2** — Identificador de aplicación real (`io.github.seguidodoblado.ComicIdentify`, en lugar del de ejemplo)
   y despliegue de la release que publica el mismo `.deb` que construyó y comprobó el CI.
+- **0.44.3** — Corrige las tildes flotantes con IBus 1.5.29 y GTK 4 (#24): con `GTK_IM_MODULE=ibus` se usa el método
+  de entrada integrado de GTK.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

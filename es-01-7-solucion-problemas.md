@@ -7,6 +7,10 @@ estaba abierta antes de instalar, sigue ejecutando el código anterior en memori
 vuelve a abrir. Antes de asumir que hay un fallo: **cierra la aplicación por completo y vuelve a abrirla** tras
 instalar.
 
+## La tilde se queda flotando al escribir (IBus)
+
+Con IBus 1.5.29 y GTK 4 la tecla muerta no se confirmaba y la tilde quedaba como pre-edición en los campos de texto. Desde la 0.44.3, si la sesión usa `GTK_IM_MODULE=ibus`, la aplicación usa el método de entrada integrado de GTK (`simple`), que compone bien las teclas muertas. Dentro de la aplicación no funcionan los motores de IBus que componen caracteres (japonés, chino, coreano…).
+
 ## GCD se queda en «Un momento…» o no pasa la comprobación de Cloudflare
 
 El panel necesita la cookie `cf_clearance` para superar la comprobación anti-robots de Cloudflare de comics.org.

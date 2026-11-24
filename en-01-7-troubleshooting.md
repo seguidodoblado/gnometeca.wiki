@@ -6,6 +6,10 @@ Comic Identify is a **single-instance** application and doesn't restart itself w
 the app was already open before installing, it keeps running the old code in memory until it's fully closed and
 reopened. Before assuming there's a bug: **close the application completely and reopen it** after installing.
 
+## The accent stays floating while typing (IBus)
+
+With IBus 1.5.29 and GTK 4 the dead key was not committed and the accent stayed as pre-edit text in the text fields. Since 0.44.3, if the session uses `GTK_IM_MODULE=ibus`, the application uses GTK's built-in input method (`simple`), which composes dead keys correctly. Inside the application, IBus engines that compose characters (Japanese, Chinese, Korean…) do not work.
+
 ## GCD gets stuck on "One moment…" or won't pass the Cloudflare check
 
 The panel needs the `cf_clearance` cookie to pass comics.org's Cloudflare anti-bot check. If the panel doesn't get

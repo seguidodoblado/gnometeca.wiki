@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.44.2 (2026-10-05)
+## Current version: 0.44.3 (2026-11-24)
 
 ## Main milestones
 
@@ -49,5 +49,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   GPL-3+ and system icons on the tabs.
 - **0.44.2** — Real application ID (`io.github.seguidodoblado.ComicIdentify`, instead of the example one) and a
   release deployment that publishes the same `.deb` that CI built and checked.
+- **0.44.3** — Fixes floating dead keys (accents) with IBus 1.5.29 and GTK 4 (#24): with `GTK_IM_MODULE=ibus`, GTK's
+  built-in input method is used.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).
