@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.44.3 (2026-11-24)
+## Current version: 0.45.0 (2026-11-25)
 
 ## Main milestones
 

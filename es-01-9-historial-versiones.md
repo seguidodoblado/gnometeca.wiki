@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 0.44.3 (2026-11-24)
+## Versión actual: 0.45.0 (2026-11-25)
 
 ## Hitos principales
 
