@@ -51,5 +51,8 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   release deployment that publishes the same `.deb` that CI built and checked.
 - **0.44.3** — Fixes floating dead keys (accents) with IBus 1.5.29 and GTK 4 (#24): with `GTK_IM_MODULE=ibus`, GTK's
   built-in input method is used.
+- **0.45.0** — The interface (`gui.py`, 3,495 lines) is split into one module per screen inside `ui/` (#20), with no
+  behaviour change. Fixes the GCstar transfer, which got stuck without a message when the cover already existed, and the
+  Universo Marvel price with two currencies (`395 ptas. - 2,37 €`), which ended up in Format.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

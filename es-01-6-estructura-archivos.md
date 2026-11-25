@@ -99,7 +99,21 @@ src/comic_identify/
 │   # ── Interfaz gráfica (paquete ui/)
 └── ui/
     ├── __init__.py    # Paquete de la interfaz
-    ├── gui.py         # Interfaz GTK4, paneles, diálogos
+    ├── gui.py         # Punto de entrada de la interfaz (run_gui)
+    ├── window.py      # Ventana principal (Window, ensamblada con los mixins) y la aplicación GTK
+    ├── constants.py   # Constantes de la interfaz y CSS
+    ├── widgets.py     # Carga de GTK, iconos, botones y cuadro de notas
+    ├── identify.py    # Pestaña «Identificar»: portada, búsqueda y candidatos
+    ├── results.py     # Filas de resultados y logotipos de editorial
+    ├── preview.py     # Panel derecho: ficha web o nativa de la fuente elegida
+    ├── viewer.py      # Visor de páginas del cómic abierto
+    ├── metadata.py    # Diálogo de metadatos (ComicInfo.xml) de archivos y carpetas
+    ├── normalizers.py # Normalizar nombres de archivos y carpetas
+    ├── gcstar.py      # Diálogo de transferencia a GCstar
+    ├── assistant.py   # Asistente de IA (terminal embebido)
+    ├── library.py     # Pestaña «Mi colección»
+    ├── settings.py    # Pestaña «Ajustes»: claves, fuentes, tema, idioma, «Acerca de»
+    ├── backup.py      # Copias de seguridad y restauración (diálogos)
     ├── theming.py     # Tema claro/oscuro e iconos de cada modo
     ├── icons.py       # Iconos (favicon) de las webs
     ├── logos.py       # Resolución de logotipos de editorial

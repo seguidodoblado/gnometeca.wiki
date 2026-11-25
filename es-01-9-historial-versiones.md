@@ -50,5 +50,8 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   y despliegue de la release que publica el mismo `.deb` que construyó y comprobó el CI.
 - **0.44.3** — Corrige las tildes flotantes con IBus 1.5.29 y GTK 4 (#24): con `GTK_IM_MODULE=ibus` se usa el método
   de entrada integrado de GTK.
+- **0.45.0** — La interfaz (`gui.py`, 3.495 líneas) se reparte en un módulo por pantalla dentro de `ui/` (#20), sin cambios de
+  comportamiento. Corrige la transferencia a GCstar, que se quedaba bloqueada sin mensaje si la portada ya existía, y el
+  precio con dos monedas de Universo Marvel (`395 ptas. - 2,37 €`), que acababa en Formato.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).
