@@ -78,4 +78,4 @@ Consulta [Historial de versiones](es-01-9-historial-versiones) o el `CHANGELOG.m
 
 ---
 
-**Última actualización**: 2026-09-30
+**Última actualización**: 2026-11-26

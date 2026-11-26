@@ -130,6 +130,8 @@ po/
 i18n-extract.sh        # Regenera la plantilla y actualiza los .po
 i18n-compile.sh        # Compila los .po en los .mo de src/comic_identify/i18n/
 tests/test_i18n.py     # Pruebas del idioma y de la coherencia del catálogo
+tests/test_gui.py      # Lanza las pruebas de la interfaz en un entorno aislado
+tests/gui/             # Flujos sobre la ventana real (test_flows.py)
 ```
 
 Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas).

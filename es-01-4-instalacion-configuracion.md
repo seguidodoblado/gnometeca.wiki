@@ -74,11 +74,19 @@ pytest
 ruff check .
 ```
 
-El CI de GitHub compila las traducciones, ejecuta esas dos comprobaciones y, además, construye el `.deb` y le pasa lintian, que falla ante errores.
+`pytest` incluye las pruebas de la interfaz. Se ejecutan en otro proceso, con un servidor X virtual, un bus D-Bus y un
+`HOME` temporales, así que no abren ventanas en tu escritorio ni tocan tus datos. Necesitan PyGObject con GTK 4,
+`xvfb-run` y `dbus-run-session` (paquetes `xvfb`, `xauth` y `dbus-daemon`); si falta algo, se omiten. Para ejecutar solo
+estas, `pytest tests/test_gui.py`; con `COMIC_IDENTIFY_REQUIRE_GUI=1`, lo que falte es un fallo y no una omisión. Cubren
+abrir un cómic, los metadatos, la transferencia a GCstar, ajustes, copia de seguridad, indexación y «Acerca de», pero no
+el aspecto ni el ratón y el teclado.
+
+El CI de GitHub compila las traducciones, ejecuta `ruff` y `pytest`, pasa las pruebas de la interfaz en un job aparte (con
+el Python del sistema, que es el que ve PyGObject) y construye el `.deb` y le pasa lintian, que falla ante errores.
 Para repetirlo en local: `./build-deb.sh && lintian ../comic-identify_<versión>_all.deb`.
 
-Al subir una etiqueta `vX.Y.Z`, el workflow CD ejecuta el CI sobre ese mismo commit (tests, ruff, construcción del `.deb`
-y lintian). Si pasa, comprueba que la etiqueta coincide con `debian/changelog` y crea la release en borrador con ese mismo
+Al subir una etiqueta `vX.Y.Z`, el workflow CD ejecuta el CI sobre ese mismo commit (tests, interfaz, ruff,
+construcción del `.deb` y lintian). Si pasa, comprueba que la etiqueta coincide con `debian/changelog` y crea la release en borrador con ese mismo
 `.deb` (no lo vuelve a construir), las notas y su SHA-256, para que la revises y la publiques desde GitHub. Si algo
 falla, no se crea el borrador.
 

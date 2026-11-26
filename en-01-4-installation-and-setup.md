@@ -74,10 +74,18 @@ pytest
 ruff check .
 ```
 
-GitHub CI compiles the translations, runs those two checks and also builds the `.deb` and runs lintian on it, which fails on errors. To repeat it
+`pytest` includes the interface tests. They run in a separate process, with a virtual X server, a D-Bus bus and a
+temporary `HOME`, so they don't open windows on your desktop or touch your data. They need PyGObject with GTK 4,
+`xvfb-run` and `dbus-run-session` (packages `xvfb`, `xauth` and `dbus-daemon`); if anything is missing, they are skipped.
+To run only these, use `pytest tests/test_gui.py`; with `COMIC_IDENTIFY_REQUIRE_GUI=1`, a missing requirement is a
+failure instead of a skip. They cover opening a comic, metadata, the GCstar transfer, settings, backup, indexing and
+"About", but not the appearance or mouse and keyboard input.
+
+GitHub CI compiles the translations, runs `ruff` and `pytest`, runs the interface tests in a separate job (with the system
+Python, which is the one that sees PyGObject) and builds the `.deb` and runs lintian on it, which fails on errors. To repeat it
 locally: `./build-deb.sh && lintian ../comic-identify_<version>_all.deb`.
 
-When a `vX.Y.Z` tag is pushed, the CD workflow runs CI on that same commit (tests, ruff, `.deb` build and lintian). If it
+When a `vX.Y.Z` tag is pushed, the CD workflow runs CI on that same commit (tests, interface, ruff, `.deb` build and lintian). If it
 passes, it checks that the tag matches `debian/changelog` and creates the release as a draft with that same `.deb`
 (it doesn't build it again), the notes and its SHA-256, for you to review and publish from GitHub. If anything fails,
 no draft is created.

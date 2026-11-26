@@ -78,4 +78,4 @@ See [Version History](en-01-9-version-history) or the full `CHANGELOG.md` in the
 
 ---
 
-**Last updated**: 2026-09-30
+**Last updated**: 2026-11-26
