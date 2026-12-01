@@ -24,7 +24,11 @@ no account: everything lives on the user's machine.
   collection.
 - **Verified backups** (SHA-256) of indexes and settings, with restore.
 - **Search and buy**: shortcuts to comic websites and stores.
-- **Optional AI assistant** for comics no source recognizes.
+- **Native panels**: Universo Marvel, Tebeosfera and GCD collections and records, plus your series and file for
+  "My Collection" results.
+- **Characters**: pages from Universo Marvel, Wikipedia, your *Official Handbook* and your TSR role-playing books,
+  with search.
+- **Optional AI assistant** (OpenCode) for comics no source recognizes.
 
 ---
 
@@ -78,4 +82,4 @@ See [Version History](en-01-9-version-history) or the full `CHANGELOG.md` in the
 
 ---
 
-**Last updated**: 2026-11-26
+**Last updated**: 2026-12-01

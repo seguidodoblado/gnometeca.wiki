@@ -53,19 +53,48 @@ buscar, solo consultar un número o una serie por su id.
 API pública gratuita, con límite de peticiones por clave. Se usa bajo demanda (botón «Buscar en ComicVine» o
 Enter), nunca de forma automática.
 
+## Wikipedia
+
+Solo al pulsar un personaje: una consulta a la API oficial de la Wikipedia en español. De cada artículo se muestran
+los datos y la imagen de su ficha lateral, la introducción y las secciones, con el enlace y su licencia (CC BY-SA
+4.0). Solo se abre directamente si el artículo trata claramente de ese nombre; si no, se ofrece elegir.
+
+## Tu Official Handbook y tus libros del juego de rol
+
+La aplicación no trae nada de ellos ni modifica tus archivos. Todo se lee en tu equipo:
+
+- **Handbook** (CBZ/CBR que añadas): el índice se crea leyendo con `tesseract` el nombre que encabeza cada página
+  de datos. La ficha en tablas se lee de la página, que queda debajo para comprobarla. En español, apartados,
+  etiquetas y valores comunes salen de un glosario propio, y altura y peso en el sistema métrico.
+- **Gamer's Handbook of the Marvel Universe de TSR** (PDF): el índice sale de la hoja «Contents» de cada libro
+  (unos segundos por libro; necesita `poppler-utils` y `tesseract`). De cada ficha se leen las siete
+  características, salud, karma, datos y textos. Las sumas de salud y karma se comprueban y se avisa si no cuadran;
+  una cifra mal leída solo se corrige si la suma pide la que corresponde al rango leído, y se marca. Lo que no se
+  lee se marca con «?». En las fichas de grupo que no se pueden separar con seguridad se enseñan solo las páginas.
+
+La lectura es por OCR y puede fallar: las páginas son la referencia y **Editar** permite corregir. Las correcciones
+se guardan aparte y mandan sobre lo leído y lo traducido. «Traducir con Uatu» solo envía al modelo, cuando se pulsa,
+los datos y textos pendientes de ese personaje (no las páginas), en una sesión aparte y sin personalidad.
+
+## Asistente de IA (Agent Client Protocol)
+
+La aplicación arranca `opencode acp` y habla con él por JSON-RPC; no hay terminal ni otro agente. Los permisos, las
+herramientas y el proveedor los decide la configuración de OpenCode: la aplicación no aprueba, rechaza ni filtra
+nada. La portada no se envía hasta que el modelo previsto está puesto.
+
 ## Panel web embebido (WebKitGTK)
 
-Las fichas de GCD y Universo Marvel se muestran en un `WebKit.WebView` real. Detalles relevantes:
+Las webs de las fuentes se pueden ver en un `WebKit.WebView` real (las fichas se muestran por defecto en el panel
+propio). Detalles relevantes:
 
 - **User-Agent**: el de fábrica de WebKit (un «Safari Version/60.5» inexistente, fallo conocido de la librería).
   Se probó a cambiarlo por uno de Chrome, pero eso hacía que Cloudflare bloqueara la comprobación «no soy un
   robot» de GCD (un WebKit real que dice ser Chrome resulta más sospechoso). Se revirtió.
 - **Cookies**: no se guardan en disco. GCD necesita `cf_clearance` (su cookie anti-robots de Cloudflare) para no
-  quedarse en «Un momento…»; Universo Marvel necesita las suyas para recordar el consentimiento de cookies dentro
-  de la misma sesión; a Tebeosfera se le bloquean todas.
-- **Filtrado de contenido**: en Tebeosfera se bloquean medición y publicidad de terceros (Google Tag Manager,
-  Analytics, Ads, Ahrefs, Tailwind CDN) y las imágenes de anuncios propios; en GCD solo se bloquea la medición de
-  visitas de Cloudflare Insights. Reglas en `ui/webfilter.py`.
+  quedarse en «Un momento…»; Tebeosfera y Universo Marvel se consultan sin cookies.
+- **Filtrado de contenido**: en Tebeosfera y Universo Marvel se bloquean la medición y la publicidad (en Universo
+  Marvel, Google AdSense y su aviso de consentimiento); en GCD solo la medición de visitas de Cloudflare Insights.
+  Reglas en `ui/webfilter.py`.
 - **Limitación conocida**: esta versión de WebKitGTK no soporta await de Promesas JavaScript, y las imágenes de
   GCD no se pueden leer por `fetch()` ni por `<canvas>` (bloqueadas por Cloudflare/CORS), por lo que «Usar esta
   ficha» en GCD no compara portada (sí lo hacen Universo Marvel y Tebeosfera).

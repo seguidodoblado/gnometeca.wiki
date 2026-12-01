@@ -12,8 +12,9 @@ sudo apt install ./comic-identify_<version>-1_all.deb
 `apt` installs by default:
 
 - `unrar` or `p7zip-full` — reading RAR and 7-Zip.
-- `gir1.2-webkit-6.0` — GCD and Universo Marvel records in the panel.
-- `gir1.2-vte-3.91` — AI assistant.
+- `gir1.2-webkit-6.0` — seeing the sources' websites in the panel.
+- `tesseract-ocr` — reading your Official Handbook and role-playing books.
+- `poppler-utils` — opening the role-playing books (PDF).
 - (suggested) `rar` — writing metadata into RAR archives (non-free software, not installed automatically).
 
 The application is placed in `/usr/share/comic-identify`, with the `comic-identify` command and a manual page in
@@ -26,7 +27,7 @@ running the old version, and new launches only signal it instead of opening anot
 System dependencies (Debian/Ubuntu/Mint):
 
 ```bash
-sudo apt install python3-gi gir1.2-gtk-4.0 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 gir1.2-vte-3.91
+sudo apt install python3-gi gir1.2-gtk-4.0 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 python3-gi-cairo python3-cairo tesseract-ocr poppler-utils
 ```
 
 Virtual environment and install:
@@ -58,6 +59,17 @@ In **Settings**:
 - "Download the Tebeosfera index" — ~13 requests, ~20 seconds, ~13 MB.
 
 Neither is required: identification still works with GCD, ComicVine and your own collection without them.
+
+## AI assistant (optional)
+
+It needs [OpenCode](https://opencode.ai) installed, with the `opencode` command available, and a model provider set
+up in it. In **Settings → Assistant**, **Test** checks that it answers and how many models it offers, without sending
+any message. The package doesn't install it.
+
+## Your character books (optional)
+
+In **Settings → Data sources**, add your *Official Handbook* volumes and your TSR Marvel role-playing PDFs. The app
+builds a local index of each one; the files are neither copied nor modified.
 
 ## Building the DEB package from source
 

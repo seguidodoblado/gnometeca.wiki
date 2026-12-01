@@ -33,12 +33,24 @@ compresión y márgenes.
 ejemplar concreto.
 
 **Usar esta ficha**
-: Botón del panel derecho que aparece al navegar hasta la ficha de un ejemplar; la convierte en el resultado
-elegido para la identificación.
+: Botón del panel derecho, en la ficha de un número; la convierte en el resultado elegido para la identificación.
+
+**ACP (Agent Client Protocol)**
+: Protocolo con el que la aplicación conversa con OpenCode desde su propio panel.
+
+**FASERIP**
+: Las siete características del juego de rol de Marvel de TSR: Fighting, Agility, Strength, Endurance, Reason,
+Intuition y Psyche.
+
+**OCR**
+: Lectura del texto de una imagen (aquí, con `tesseract`), usada en tu Handbook y tus libros del juego de rol.
+
+**Ficha en uso**
+: La ficha elegida, de la que «Catalogar» toma los datos.
 
 **Índice**
 : Base de datos local (SQLite) que permite buscar sin conexión y sin límites: de tu colección, de GCD, de
-Universo Marvel o de Tebeosfera.
+Universo Marvel o de Tebeosfera. Los de tus libros de personajes son archivos JSON.
 
 **Volcado (dump)**
 : Copia completa descargable de la base de datos de GCD, en SQLite, que se importa una vez para generar el

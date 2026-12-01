@@ -11,8 +11,9 @@ sudo apt install ./comic-identify_<versión>-1_all.deb
 `apt` instala por defecto:
 
 - `unrar` o `p7zip-full` — leer RAR y 7-Zip.
-- `gir1.2-webkit-6.0` — fichas de GCD y Universo Marvel en el panel.
-- `gir1.2-vte-3.91` — asistente de IA.
+- `gir1.2-webkit-6.0` — ver las webs de las fuentes en el panel.
+- `tesseract-ocr` — leer tu Official Handbook y tus libros del juego de rol.
+- `poppler-utils` — abrir los libros del juego de rol (PDF).
 - (sugerido) `rar` — escribir metadatos en RAR (no es software libre, no se instala solo).
 
 La aplicación queda en `/usr/share/comic-identify`, con el comando `comic-identify` y una página de manual en español e
@@ -25,7 +26,7 @@ ejecutando la versión vieja, y los arranques nuevos solo la avisan a ella en lu
 Dependencias del sistema (Debian/Ubuntu/Mint):
 
 ```bash
-sudo apt install python3-gi gir1.2-gtk-4.0 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 gir1.2-vte-3.91
+sudo apt install python3-gi gir1.2-gtk-4.0 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 python3-gi-cairo python3-cairo tesseract-ocr poppler-utils
 ```
 
 Entorno virtual e instalación:
@@ -58,6 +59,17 @@ En **Ajustes**:
 - «Descargar el índice de Tebeosfera» — ~13 peticiones, ~20 segundos, ~13 MB.
 
 Ninguno es obligatorio: sin ellos, la identificación sigue funcionando con GCD, ComicVine y tu colección.
+
+## Asistente de IA (opcional)
+
+Hace falta [OpenCode](https://opencode.ai) instalado, con la orden `opencode` accesible, y un proveedor de modelos
+configurado en él. En **Ajustes → Asistente**, **Probar** comprueba que responde y cuántos modelos ofrece, sin
+enviar ningún mensaje. El paquete no lo instala.
+
+## Tus libros de personajes (opcional)
+
+En **Ajustes → Fuentes de datos**, añade tus volúmenes del *Official Handbook* y tus PDF del juego de rol de Marvel
+de TSR. La aplicación crea un índice local de cada uno; los archivos no se copian ni se modifican.
 
 ## Construir el paquete DEB desde el código
 

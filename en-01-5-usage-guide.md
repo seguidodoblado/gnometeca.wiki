@@ -7,20 +7,21 @@
    down.
 3. The candidate list appears as you type (your collection, Tebeosfera, Universo Marvel, GCD); press **Search on
    ComicVine** (or Enter) to add its results.
-4. Click a suggestion to open its record in the right panel and confirm it's the right issue (by cover similarity
-   when applicable).
-5. If, while browsing inside the panel (GCD, Universo Marvel or Tebeosfera), you reach the actual record you were
-   looking for, use **Use this record** to make it the chosen result.
+4. Click a suggestion to open its record in the right panel and compare it with your comic.
+5. In a collection, pick the issue and press **Use this record**: it is marked as "✓ Record in use".
 
 ## Writing metadata
+
+The commands in this section and the next two are in the **Catalog** menu.
 
 - **File metadata…**: writes the `ComicInfo.xml` of the open comic, pre-filled from what the file already has,
   the GCD series, the chosen Universo Marvel/Tebeosfera record and the folder name. Whatever the file already has
   is never overwritten.
 - **Folder metadata…**: the same, for every file in a folder (without per-issue data like the month or edition
   credits).
-- **Delete data** (red button next to the ComicInfo.xml label): removes the entire `ComicInfo.xml` from the open
-  file, only enabled if it already has one. It's just another metadata write: logged and undoable the same way
+- The window is organized in tabs; fields about to be written are marked as new or changed.
+- **Delete data** (trash icon next to the ComicInfo.xml label, only if the file has one): removes it entirely, after
+  confirmation. It's just another metadata write: logged and undoable the same way
   from Settings.
 - Every write is verified on a copy before replacing the original, and can be undone in batches from **Settings**.
 
@@ -48,18 +49,32 @@ website, ISBN, page count and file path, plus cost and ISBN from the chosen Univ
 It also copies the front and back cover if the comic is under a folder configured in My Collection. It refuses to
 write if it detects GCstar is open, and can be undone in batches.
 
-## Searching other sites and shopping
+## Search elsewhere
 
-- **Search other sites**: grouped shortcuts (General, Marvel, DC); **All** opens every one at once, each in its
-  own browser tab.
-- **Buy**: searches for the issue across stores and second-hand sites; **All** does the same across every store.
-  No affiliate links: it's your own browser loading the search.
+The button has two tabs and a shared checkbox to add publisher and year:
+
+- **Information**: grouped shortcuts (General, Marvel, DC); **All** opens every one at once, each in its own browser
+  tab.
+- **Buy**: searches for the issue across stores and second-hand sites; **All** does the same across every store. No
+  affiliate links: it's your own browser loading the search.
+
+## Looking up characters
+
+1. Click a name in a record, or **Characters** to search by typing.
+2. Switch sources with the bar icons. Handbook and Role-playing game only open by themselves when the name matches;
+   otherwise you pick the entry and it is remembered.
+3. With the app in Spanish you can press **Translate with Uatu** (or whatever you named it) and switch back with the
+   flags.
+4. Compare with the pages and fix what's needed with **Edit**; your corrections can be removed.
 
 ## AI assistant
 
-For comics no source recognizes, **Ask AI** opens an embedded terminal with your own AI CLI (Claude Code by
-default, configurable) and a message asking it to identify the cover; it can search the web and query the local
-index. Requires `gir1.2-vte-3.91`; the first time, you need to manually trust the working folder.
+For comics no source recognizes, **Ask Uatu** opens the conversation panel with your OpenCode and sends it the
+message (editable in Settings) and the cover; it can search the web if your configuration allows it. In Settings you
+can give it another name, an image as icon, a personality and a panel background.
+
+The arrow next to it offers **asking in Claude** or **in ChatGPT** if you have their desktop apps: a chat opens with
+the message written and the cover is copied for you to paste. The app doesn't paste, send or read anything.
 
 ## Text commands
 

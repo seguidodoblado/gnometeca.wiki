@@ -24,7 +24,11 @@ personal, sin servidor ni cuenta: todo vive en tu equipo.
 - **Transferencia a GCstar**: añade el cómic catalogado, con portada, sin tocar el resto de tu colección `.gcs`.
 - **Copias de seguridad** verificadas (SHA-256) de índices y ajustes, con restauración.
 - **Buscar y comprar**: accesos directos a webs de cómic y tiendas.
-- **Asistente de IA opcional** para los cómics que ninguna fuente reconoce.
+- **Paneles propios**: las colecciones y fichas de Universo Marvel, Tebeosfera y GCD, y tu serie y tu archivo en los
+  resultados de «Mi colección».
+- **Personajes**: fichas de Universo Marvel, Wikipedia, tu *Official Handbook* y tus libros del juego de rol de TSR,
+  con buscador.
+- **Asistente de IA opcional** (OpenCode) para los cómics que ninguna fuente reconoce.
 
 ---
 
@@ -78,4 +82,4 @@ Consulta [Historial de versiones](es-01-9-historial-versiones) o el `CHANGELOG.m
 
 ---
 
-**Última actualización**: 2026-11-26
+**Última actualización**: 2026-12-01

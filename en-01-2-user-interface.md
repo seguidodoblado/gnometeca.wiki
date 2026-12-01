@@ -3,28 +3,58 @@
 ## Main panel (identification)
 
 - **Open…**, paste (Ctrl+V) or drag a CBR/CBZ/CB7 or a loose image. The file's first image is used as the cover.
-- **Pages**: arrows under the cover (first, previous, next, last) to look at other pages, e.g. the back cover.
+- **Pages**: under the cover, a discreet line to go to the previous or next page (e.g. the back cover) and an icon
+  to extract the cover as an image next to the file.
 - **Zoom**: double-clicking the visible page opens a large window, navigable with the keyboard (← → Home End Esc)
   and with "Actual size".
-- **ComicInfo.xml**: below the arrows, the metadata of the open file, updated live as you write or undo metadata.
-- **Extract cover…**: saves the first page as an image next to the file.
-- Title + issue number field, publisher/distributor and year to narrow the search.
-- Candidate list, each with its source's color and icon (GCD in purple, Universo Marvel in red, Tebeosfera in
-  orange, ComicVine in green) and, when the publisher is one of the known ones, its logo.
+- **GCstar icon** under the cover and in "My Collection" results: the comic is already in your GCstar collection.
+- **ComicInfo.xml**: a table-like record, with summary and notes in their own tab. The trash icon ("Delete data")
+  asks for confirmation.
+- Title + issue number field; publisher and year unfold with **Filters**. **Clear** is in the top bar.
+- **Catalog** gathers normalizing, writing metadata and "Transfer to GCstar…". **Search elsewhere** gathers other
+  websites and stores, in the "Information" and "Buy" tabs. **Characters** opens the character search.
+- Two-line candidate list, each with its source's color and icon (GCD in purple, Universo Marvel in red, Tebeosfera
+  in orange, ComicVine in green) and, when the publisher is one of the known ones, its logo.
 
 ## Right panel (record)
 
 Clicking a suggestion opens a panel on the right:
 
-- **GCD**: the actual comics.org page inside a WebKit `WebView` (if `gir1.2-webkit-6.0` is installed; otherwise it
-  opens in the browser). With an issue number it opens the issue; without one, the series' cover gallery.
-- **Universo Marvel** and **Tebeosfera**: their series or issue page, also embedded.
-- **ComicVine**: the app's own record view (no WebKit), with a large cover, title, publisher and date.
+- **Universo Marvel**, **Tebeosfera** and **GCD**: a native panel. For a collection, its issues; for an issue, its
+  record in tables, with cover and data (on GCD, a button shows the cover on comics.org). You can go back to the
+  collection and move to the previous or next issue. On Universo Marvel, US originals are grouped by series.
+- **ComicVine**: the app's own record view, with a large cover, title, publisher and date.
+- **"✓ Record in use"**: marks the record "Catalog" will use; **Complete metadata…** opens the metadata window from
+  it, so you can fill it in by switching between sources. Nothing is written without confirmation.
+- **My Collection**: "Your series" (a grid with the issues you have, the missing and the repeated ones, as of the
+  last indexing) and "This file" (format, pages, size, fields missing from `ComicInfo.xml` and whether it's in
+  GCstar), with buttons to open the folder or that comic.
 
-Navigating inside the GCD, Universo Marvel or Tebeosfera panel to another issue's page shows a **Use this record**
-button, which makes it the chosen result; on GCD, if that number isn't in the local index, its public API is
-queried (no cover). "Open in browser" is in the panel header. The panel adapts to screen
-width (420 px minimum) and the window never grows past the screen size nor resizes while maximized.
+**Open in browser** is an icon in the header and shows the source's website. If reading a record fails, you can retry
+or see the website in the panel (needs `gir1.2-webkit-6.0`). Browsing the website in the panel to another issue
+shows **Use this record**; on GCD, if that number isn't in the local index, its public API is queried (no cover).
+The panel adapts to screen width (420 px minimum) and the window never grows past the screen size nor resizes while
+maximized.
+
+## Character pages
+
+Character names in records are clickable. The page has an icon bar to go back and to switch between available
+sources:
+
+- **Universo Marvel** and **Wikipedia**: name, picture, data table and sections.
+- **Official Handbook** (yours): the character plate, the data pages and, below, the record in tables; flags to
+  switch between translation and original, and **Edit**.
+- **Role-playing game** (your TSR books): the pages on top, then a star chart of the seven abilities, tables with
+  rank names, the Health and Karma check and the text sections.
+
+**Characters** opens a search that looks, offline, in the saved Universo Marvel character index, your Handbook and
+your role-playing books, with icons showing where each one is. It works with no comic open.
+
+## Assistant panel
+
+The conversation with OpenCode, inside the window: formatted reply as it arrives, tools it uses, permissions it asks
+for, **Stop**, follow-up questions and a model picker. You can go back to the record without closing the
+conversation.
 
 ## My Collection tab
 
@@ -33,9 +63,10 @@ isolated files that seem to belong to a different series.
 
 ## Settings tab
 
-Light/dark/system theme, ComicVine key, GCD dump, Universo Marvel and Tebeosfera indexes, AI assistant command and
-message, undo for renames/metadata/GCstar transfers, `.gcs` path, backups and restore, and the **About…** button
-with each source's credits.
+A sidebar with six sections: **General** (theme and language), **Data sources** (ComicVine, GCD, Universo
+Marvel and Tebeosfera indexes, your Handbook, your role-playing books and Wikipedia), **Assistant** (name, icon,
+personality, panel background, message, models and the **Test** button), **Collection** (GCstar and undo),
+**Backups** and **Credits** (with "About…"). The full explanation of each box is behind its ⓘ button.
 
 ## Light, dark and system themes
 

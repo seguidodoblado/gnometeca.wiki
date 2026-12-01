@@ -9,6 +9,10 @@
 | `~/.local/share/comic-identify/universomarvel.db` | Universo Marvel index and saved records |
 | `~/.local/share/comic-identify/tebeosfera.db` | Tebeosfera index and saved records |
 | `~/.local/share/comic-identify/library.db` | Your collection's index (My Collection) |
+| `~/.local/share/comic-identify/handbook.json` | Index of your Official Handbook and chosen entries |
+| `~/.local/share/comic-identify/handbook-es.json` | Translations and corrections of those entries |
+| `~/.local/share/comic-identify/rpg.json` | Index of your role-playing books |
+| `~/.local/share/comic-identify/rpg-es.json` | Translations and corrections of those entries |
 | `~/.local/share/comic-identify/renames.log` | Rename log (for undo) |
 | `~/.local/share/comic-identify/metadata.log` | Metadata write log (for undo) |
 | `~/.local/share/comic-identify/gcstar.log` | GCstar transfer log (for undo) |
@@ -28,7 +32,7 @@ Tebeosfera, before a record is fetched, only gives the publisher fragment from i
 
 ## Backups
 
-Each backup is a `.zip` with the indexes (collection, GCD, Universo Marvel, Tebeosfera), settings and undo logs,
+Each backup is a `.zip` with the indexes (collection, GCD, Universo Marvel, Tebeosfera, Handbook and role-playing, with their translations and corrections; not the books), settings and undo logs,
 plus a manifest with each file's SHA-256. The destination folder is chosen in **Settings**. GCstar's `.gcs` file
 and the comics themselves are **not** part of the backup.
 
@@ -72,6 +76,16 @@ src/comic_identify/
 ├── tbficha.py         # Tebeosfera record parser
 ├── comicvine.py       # Minimal ComicVine API client
 ├── originals.py       # Years of the original material (via ComicVine)
+├── wikipedia.py       # Characters on Spanish Wikipedia (its official API)
+├── wikiarticle.py     # Parts of a Wikipedia article shown in the panel
+├── personajes.py      # Universo Marvel character pages: index and links
+├── charsearch.py      # Character search over what you already have, offline
+├── catalogview.py     # What the catalog panel shows (no UI)
+├── handbook.py        # Your Official Handbook as a character source
+├── glossary.py        # Handbook sections and values already in Spanish
+├── rpg.py             # Your TSR Gamer's Handbooks as a character source
+├── rpgindex.py        # Reads the "Contents" page of a Gamer's Handbook
+├── rpgrecord.py       # Text of a TSR entry: abilities, data and texts
 ├── sources.py         # Search websites and stores
 │
 │   # ── Metadata, names and export
@@ -81,15 +95,21 @@ src/comic_identify/
 ├── naming.py          # Normalized file names from a pattern
 ├── renamer.py         # Safe file and folder renaming, with undo
 ├── gcstar.py          # Transfer of a comic to a GCstar collection
+├── tools.py           # External programs (unrar, rar, 7z) that cannot prompt
 │
 │   # ── Application
 ├── backup.py          # Backups and restore
 ├── settings.py        # Persistent settings (ComicVine key, folders)
-├── assistant.py       # AI assistant in an embedded terminal
+├── assistant.py       # AI assistant: your OpenCode, in the application panel
+├── acp.py             # Agent Client Protocol client (JSON-RPC)
+├── translate.py       # Translating a record with the assistant, separate session
+├── chatmarkup.py      # Reply Markdown as Pango markup
+├── chatapps.py        # Asking in the Claude and ChatGPT desktop apps
 │
 │   # ── Resources
 ├── assets/
-│   └── comic-identify.svg   # Application icon
+│   ├── comic-identify.svg   # Application icon
+│   └── icons/               # Own symbolic icons (GCstar, Handbook, role-playing, Uatu)
 │
 │   # ── Language (i18n/ package)
 ├── i18n/
@@ -110,7 +130,16 @@ src/comic_identify/
     ├── metadata.py    # Metadata (ComicInfo.xml) dialog for files and folders
     ├── normalizers.py # Normalise file and folder names
     ├── gcstar.py      # GCstar transfer dialog
-    ├── assistant.py   # AI assistant (embedded terminal)
+    ├── assistant.py   # AI assistant (conversation with OpenCode)
+    ├── catalog.py     # Native panel for Universo Marvel, Tebeosfera and GCD
+    ├── localpanel.py  # "My Collection" panel: your series and that file
+    ├── charpanel.py   # Character search
+    ├── handbook.py    # Your Official Handbook: Settings and its tab
+    ├── rpgpanel.py    # TSR books: Settings and "Role-playing game" tab
+    ├── rpgrecordview.py # Role-playing record: tables, translation and corrections
+    ├── rpgchart.py    # Star chart of the abilities
+    ├── uatu.py        # Conversation panel with the assistant
+    ├── chatapps.py    # "Ask in chat" menu and copy bar
     ├── library.py     # "My collection" tab
     ├── settings.py    # "Settings" tab: keys, sources, theme, language, "About"
     ├── backup.py      # Backups and restore (dialogs)

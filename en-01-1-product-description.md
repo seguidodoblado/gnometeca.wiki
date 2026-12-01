@@ -14,6 +14,7 @@ Anyone with a collection of digitized comics (scanned or legally downloaded) who
 - Write correct `ComicInfo.xml` metadata for readers like Kavita, Komga or ComicTagger.
 - Keep a [GCstar](https://www.gcstar.org/) collection organized.
 - Find gaps in their collections (missing issues).
+- Look up who the characters in a comic are, in their own handbooks too.
 
 ## Problem it solves
 
@@ -30,6 +31,7 @@ undo support.
 
 ## What it does NOT do
 
+- It includes no book or any of its content: the *Official Handbook* and role-playing manuals are the user's own.
 - It doesn't read the comic or replace a reader app (Komga, Kavita, etc.).
 - It doesn't use OCR on the cover: that was dropped because it doesn't read comic logos well.
 - It doesn't mass-scrape third-party websites: Universo Marvel and Tebeosfera are fetched page by page, only when

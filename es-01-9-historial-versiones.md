@@ -5,6 +5,12 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 
 ## Versión actual: 0.45.0 (2026-11-25)
 
+## En desarrollo (sin publicar)
+
+Paneles propios para Universo Marvel, Tebeosfera, GCD y tus archivos; fichas de personajes (Universo Marvel,
+Wikipedia, tu Official Handbook y tus libros del juego de rol de TSR) con buscador; asistente en un panel propio,
+solo con OpenCode; y Ajustes y la pestaña «Identificar» reorganizados.
+
 ## Hitos principales
 
 - **0.20.x–0.21.0** — Copias de seguridad verificadas con restauración.

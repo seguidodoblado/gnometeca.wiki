@@ -61,6 +61,23 @@ volcado con **Importar volcado de GCD…**.
 Hace falta el programa `rar` (no es software libre, no se instala automáticamente). Sin él, se puede leer RAR
 (con `unrar` o `7z`) pero no escribir metadatos en él.
 
+## El asistente no responde o no encuentra OpenCode
+
+Pulsa **Probar** en Ajustes → Asistente. Comprueba que la orden `opencode` está instalada y accesible para la
+aplicación y que tiene un proveedor configurado. Los errores de un proveedor (por ejemplo, de su búsqueda web) vienen
+de OpenCode y se resuelven en su configuración.
+
+## No sale la pestaña «Juego de rol» o falla al añadir un libro
+
+Hacen falta `poppler-utils` y `tesseract-ocr`. Si un personaje no se abre solo, puede que su nombre se leyera con
+alguna errata: elígelo en la lista y se recordará. Si añadiste un libro con una versión de desarrollo anterior,
+quítalo y vuelve a añadirlo para rehacer su índice.
+
+## Una ficha de personaje muestra «?», «Revisar» o datos erróneos
+
+La lectura es por OCR. «?» es un dato que no se pudo leer y «Revisar», una suma que no cuadra. Compara con las
+páginas y usa **Editar**.
+
 ## Otras limitaciones conocidas
 
 - Los créditos y géneros de GCD dependen de lo que hayan anotado sus colaboradores (no todos los números los

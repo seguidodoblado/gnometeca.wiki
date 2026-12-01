@@ -53,19 +53,48 @@ can't search, only look up an issue or series by its id.
 Free public API, rate-limited per key. Used on demand ("Search on ComicVine" button or Enter), never
 automatically.
 
+## Wikipedia
+
+Only when you click a character: a query to Spanish Wikipedia's official API. For each article the panel shows the
+infobox data and picture, the introduction and the sections, with the link and its license (CC BY-SA 4.0). It opens
+directly only if the article is clearly about that name; otherwise you pick one.
+
+## Your Official Handbook and role-playing books
+
+The app ships nothing from them and doesn't modify your files. Everything is read on your computer:
+
+- **Handbook** (CBZ/CBR files you add): the index is built by reading with `tesseract` the name heading each data
+  page. The table record is read from the page, which stays below so you can check it. In Spanish, sections, labels
+  and common values come from a built-in glossary, with height and weight in metric units.
+- **TSR's Gamer's Handbook of the Marvel Universe** (PDF): the index comes from each book's "Contents" pages (a few
+  seconds per book; needs `poppler-utils` and `tesseract`). For each entry the seven abilities, Health, Karma, data
+  and texts are read. Health and Karma sums are checked, with a warning when they don't add up; a misread digit is
+  only fixed when the sum asks for the one matching the rank that was read, and it is marked. Unread values show as
+  "?". Group entries that can't be split reliably show only their pages.
+
+Reading is done by OCR and can be wrong: the pages are the reference and **Edit** lets you correct it. Corrections
+are stored separately and override both what was read and what was translated. "Translate" sends the model, only when
+pressed, that character's pending data and texts (not the pages), in a separate session with no personality.
+
+## AI assistant (Agent Client Protocol)
+
+The app starts `opencode acp` and talks to it over JSON-RPC; there is no terminal and no other agent. Permissions,
+tools and provider are decided by OpenCode's configuration: the app approves, rejects and filters nothing. The cover
+isn't sent until the intended model is set.
+
 ## Embedded web panel (WebKitGTK)
 
-GCD and Universo Marvel records are shown in a real `WebKit.WebView`. Relevant details:
+The sources' websites can be seen in a real `WebKit.WebView` (records are shown in the native panel by default).
+Relevant details:
 
 - **User-Agent**: WebKit's default one (a non-existent "Safari Version/60.5", a known old bug in that library).
   Spoofing it as Chrome was tried, but that made Cloudflare block GCD's "I'm not a robot" check (a real WebKit
   claiming to be Chrome is more suspicious). It was reverted.
 - **Cookies**: not persisted to disk. GCD needs `cf_clearance` (its Cloudflare anti-bot cookie) to avoid getting
-  stuck on "One moment…"; Universo Marvel needs its own to remember cookie consent within the same session;
-  Tebeosfera has all its cookies blocked.
-- **Content filtering**: on Tebeosfera, third-party tracking and ads are blocked (Google Tag Manager, Analytics,
-  Ads, Ahrefs, Tailwind CDN) along with its own ad images; on GCD only Cloudflare Insights traffic measurement is
-  blocked. Rules live in `ui/webfilter.py`.
+  stuck on "One moment…"; Tebeosfera and Universo Marvel are browsed without cookies.
+- **Content filtering**: on Tebeosfera and Universo Marvel, measurement and advertising are blocked (on Universo
+  Marvel, Google AdSense and its consent notice); on GCD only Cloudflare Insights traffic measurement. Rules live in
+  `ui/webfilter.py`.
 - **Known limitation**: this WebKitGTK version doesn't support awaiting JavaScript Promises, and GCD's images
   can't be read via `fetch()` or `<canvas>` (blocked by Cloudflare/CORS), so "Use this record" on GCD doesn't
   compare covers (Universo Marvel and Tebeosfera do).

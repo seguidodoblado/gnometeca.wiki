@@ -9,6 +9,10 @@
 | `~/.local/share/comic-identify/universomarvel.db` | Índice y fichas guardadas de Universo Marvel |
 | `~/.local/share/comic-identify/tebeosfera.db` | Índice y fichas guardadas de Tebeosfera |
 | `~/.local/share/comic-identify/library.db` | Índice de tu colección (Mi colección) |
+| `~/.local/share/comic-identify/handbook.json` | Índice de tu Official Handbook y fichas elegidas |
+| `~/.local/share/comic-identify/handbook-es.json` | Traducciones y correcciones de esas fichas |
+| `~/.local/share/comic-identify/rpg.json` | Índice de tus libros del juego de rol |
+| `~/.local/share/comic-identify/rpg-es.json` | Traducciones y correcciones de esas fichas |
 | `~/.local/share/comic-identify/renames.log` | Registro de renombrados (para deshacer) |
 | `~/.local/share/comic-identify/metadata.log` | Registro de escrituras de metadatos (para deshacer) |
 | `~/.local/share/comic-identify/gcstar.log` | Registro de transferencias a GCstar (para deshacer) |
@@ -28,7 +32,7 @@ de palabras (ya que Tebeosfera, antes de consultar una ficha, solo da el trozo d
 
 ## Copias de seguridad
 
-Cada copia es un `.zip` con los índices (colección, GCD, Universo Marvel, Tebeosfera), los ajustes y los registros
+Cada copia es un `.zip` con los índices (colección, GCD, Universo Marvel, Tebeosfera, Handbook y juego de rol, con sus traducciones y correcciones; no los libros), los ajustes y los registros
 de deshacer, más un manifiesto con el SHA-256 de cada archivo. Se elige la carpeta destino en **Ajustes**. El
 `.gcs` de GCstar y los propios cómics **no** forman parte de la copia.
 
@@ -72,6 +76,16 @@ src/comic_identify/
 ├── tbficha.py         # Parser de fichas de Tebeosfera
 ├── comicvine.py       # Cliente mínimo de la API de ComicVine
 ├── originals.py       # Años del material original (vía ComicVine)
+├── wikipedia.py       # Personajes en la Wikipedia en español (su API oficial)
+├── wikiarticle.py     # Partes de un artículo de Wikipedia que enseña el panel
+├── personajes.py      # Fichas de personajes de Universo Marvel: índice y enlaces
+├── charsearch.py      # Buscador de personajes en lo que ya tienes, sin red
+├── catalogview.py     # Qué enseña el panel de los catálogos (sin interfaz)
+├── handbook.py        # Tu Official Handbook como fuente de personajes
+├── glossary.py        # Apartados y valores del Handbook ya en español
+├── rpg.py             # Tus Gamer's Handbook de TSR como fuente de personajes
+├── rpgindex.py        # Lee la hoja «Contents» de un Gamer's Handbook
+├── rpgrecord.py       # Texto de una ficha de TSR: características, datos y textos
 ├── sources.py         # Webs de búsqueda y tiendas
 │
 │   # ── Metadatos, nombres y exportación
@@ -81,15 +95,21 @@ src/comic_identify/
 ├── naming.py          # Nombres normalizados de archivo según un patrón
 ├── renamer.py         # Renombrado seguro de archivos y carpetas, con deshacer
 ├── gcstar.py          # Transferencia de un cómic a una colección de GCstar
+├── tools.py           # Programas externos (unrar, rar, 7z) sin que pregunten nada
 │
 │   # ── Aplicación
 ├── backup.py          # Copias de seguridad y restauración
 ├── settings.py        # Ajustes persistentes (clave de ComicVine, carpetas)
-├── assistant.py       # Asistente de IA en un terminal embebido
+├── assistant.py       # Asistente de IA: tu OpenCode, en el panel de la aplicación
+├── acp.py             # Cliente de Agent Client Protocol (JSON-RPC)
+├── translate.py       # Traducir una ficha con el asistente, en sesión aparte
+├── chatmarkup.py      # Markdown de las respuestas, en marcado de Pango
+├── chatapps.py        # Preguntar en las aplicaciones de Claude y ChatGPT
 │
 │   # ── Recursos
 ├── assets/
-│   └── comic-identify.svg   # Icono de la aplicación
+│   ├── comic-identify.svg   # Icono de la aplicación
+│   └── icons/               # Iconos simbólicos propios (GCstar, Handbook, juego de rol, Uatu)
 │
 │   # ── Idioma (paquete i18n/)
 ├── i18n/
@@ -110,7 +130,16 @@ src/comic_identify/
     ├── metadata.py    # Diálogo de metadatos (ComicInfo.xml) de archivos y carpetas
     ├── normalizers.py # Normalizar nombres de archivos y carpetas
     ├── gcstar.py      # Diálogo de transferencia a GCstar
-    ├── assistant.py   # Asistente de IA (terminal embebido)
+    ├── assistant.py   # Asistente de IA (conversación con OpenCode)
+    ├── catalog.py     # Panel propio de Universo Marvel, Tebeosfera y GCD
+    ├── localpanel.py  # Panel de «Mi colección»: tu serie y ese archivo
+    ├── charpanel.py   # Buscador de personajes
+    ├── handbook.py    # Tu Official Handbook: Ajustes y su pestaña
+    ├── rpgpanel.py    # Libros de TSR: Ajustes y pestaña «Juego de rol»
+    ├── rpgrecordview.py # Ficha del juego de rol: tablas, traducción y correcciones
+    ├── rpgchart.py    # Gráfico de estrella de las características
+    ├── uatu.py        # Panel de conversación con el asistente
+    ├── chatapps.py    # Menú «Preguntar en el chat» y barra de copia
     ├── library.py     # Pestaña «Mi colección»
     ├── settings.py    # Pestaña «Ajustes»: claves, fuentes, tema, idioma, «Acerca de»
     ├── backup.py      # Copias de seguridad y restauración (diálogos)

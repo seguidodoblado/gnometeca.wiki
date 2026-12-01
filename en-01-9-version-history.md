@@ -5,6 +5,12 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 
 ## Current version: 0.45.0 (2026-11-25)
 
+## In development (unreleased)
+
+Native panels for Universo Marvel, Tebeosfera, GCD and your files; character pages (Universo Marvel, Wikipedia, your
+Official Handbook and your TSR role-playing books) with search; the assistant in its own panel, OpenCode only; and a
+reorganized Settings and "Identify" tab.
+
 ## Main milestones
 
 - **0.20.x–0.21.0** — Verified backups with restore.

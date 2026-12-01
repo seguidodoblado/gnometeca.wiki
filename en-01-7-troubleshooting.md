@@ -57,6 +57,23 @@ If the app warns that the GCD index is outdated after an update, re-import the d
 It requires the `rar` program (non-free software, not installed automatically). Without it, RAR can still be read
 (with `unrar` or `7z`) but not written to.
 
+## The assistant doesn't answer or can't find OpenCode
+
+Press **Test** in Settings → Assistant. Check that the `opencode` command is installed and reachable by the app and
+has a provider set up. Provider errors (for instance, from its web search) come from OpenCode and are solved in its
+configuration.
+
+## The "Role-playing game" tab doesn't show up, or adding a book fails
+
+`poppler-utils` and `tesseract-ocr` are required. If a character doesn't open by itself, its name may have been read
+with a typo: pick it from the list and it will be remembered. If you added a book with an earlier development
+version, remove it and add it again to rebuild its index.
+
+## A character page shows "?", asks for review or has wrong data
+
+Reading is done by OCR. "?" is a value that couldn't be read, and a review warning means a sum doesn't add up.
+Compare with the pages and use **Edit**.
+
 ## Other known limitations
 
 - GCD credits and genres depend on what its contributors have annotated (not every issue has them). GCD synopses

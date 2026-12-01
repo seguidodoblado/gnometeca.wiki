@@ -6,20 +6,21 @@
 2. Escribe el **título** (y, si lo sabes, el número, la editorial/distribuidor y el año) para acotar.
 3. La lista de candidatos aparece mientras escribes (tu colección, Tebeosfera, Universo Marvel, GCD); pulsa
    **Buscar en ComicVine** (o Enter) para añadir sus resultados.
-4. Haz clic en una sugerencia para abrir su ficha en el panel derecho y comprobar que es el ejemplar correcto (por
-   parecido de portada si aplica).
-5. Si navegas dentro del panel (GCD, Universo Marvel o Tebeosfera) hasta la ficha real que buscabas, usa **Usar
-   esta ficha** para que sea el resultado elegido.
+4. Haz clic en una sugerencia para abrir su ficha en el panel derecho y comparar con tu cómic.
+5. En una colección, elige el número y pulsa **Usar esta ficha**: queda marcada como «✓ Ficha en uso».
 
 ## Escribir metadatos
+
+Las órdenes de esta sección y de las dos siguientes están en el menú **Catalogar**.
 
 - **Metadatos archivo…**: escribe el `ComicInfo.xml` del cómic abierto, precargado con lo que ya tiene el
   archivo, la serie de GCD, la ficha de Universo Marvel/Tebeosfera elegida y el nombre de la carpeta. Lo que el
   archivo ya tiene no se sobrescribe.
 - **Metadatos carpeta…**: igual, para todos los archivos de una carpeta (sin datos por ejemplar como mes o
   créditos de la edición).
-- **Eliminar datos** (botón rojo junto a la etiqueta ComicInfo.xml): quita el `ComicInfo.xml` entero del archivo
-  abierto, solo activo si ya tiene uno. Es una escritura de metadatos más: se anota en el registro y se deshace
+- La ventana se organiza en pestañas; los campos que se van a escribir se marcan como nuevos o como cambios.
+- **Eliminar datos** (papelera junto al rótulo ComicInfo.xml, solo si el archivo lo tiene): lo quita entero, previa
+  confirmación. Es una escritura de metadatos más: se anota en el registro y se deshace
   igual desde Ajustes.
 - Todas las escrituras se verifican en una copia antes de sustituir el original y se pueden deshacer por lotes
   desde **Ajustes**.
@@ -48,19 +49,33 @@ ISBN, páginas y ruta del archivo, más coste e ISBN de la ficha de Universo Mar
 también la portada y contraportada si el cómic está bajo una carpeta configurada en Mi colección. Se niega a
 escribir si detecta GCstar abierto, y se puede deshacer por lotes.
 
-## Buscar en otras webs y comprar
+## Buscar fuera
 
-- **Buscar en otras webs**: accesos directos agrupados (Generalistas, Marvel, DC); **Todas** las abre todas a la
-  vez, cada una en su pestaña del navegador.
+El botón **Buscar fuera** tiene dos pestañas y una casilla común para añadir editorial y año:
+
+- **Información**: accesos directos agrupados (Generalistas, Marvel, DC); **Todas** las abre a la vez, cada una en
+  su pestaña del navegador.
 - **Comprar**: busca el ejemplar en tiendas y webs de segunda mano; **Todas** hace lo mismo con todas las tiendas.
   Sin enlaces de afiliado: es tu navegador quien carga la búsqueda.
 
+## Consultar personajes
+
+1. Pulsa un nombre en una ficha, o **Personajes** para buscarlo por escrito.
+2. Cambia de fuente con los iconos de la barra. Handbook y Juego de rol solo se abren solos si el nombre coincide;
+   si no, eliges la ficha y se recuerda.
+3. Con la aplicación en español puedes pulsar **Traducir con Uatu** (o el nombre que le hayas puesto) y alternar con
+   el original mediante las banderas.
+4. Compara con las páginas y corrige lo que haga falta con **Editar**; «Quitar mis correcciones» lo deshace.
+
 ## Asistente de IA
 
-Para los cómics que ninguna fuente reconoce, **Preguntar a la IA** abre un terminal embebido con tu propia CLI de
-IA (Claude Code por defecto, configurable) y un mensaje que le pide identificar la portada; puede buscar en la web
-y en el índice local. Requiere `gir1.2-vte-3.91`; la primera vez hay que confiar en la carpeta de trabajo
-manualmente.
+Para los cómics que ninguna fuente reconoce, **Preguntar a Uatu** abre el panel de conversación con tu OpenCode y
+le envía el mensaje (editable en Ajustes) y la portada; puede buscar en la web si tu configuración se lo permite.
+En Ajustes puedes darle otro nombre, una imagen como icono, una personalidad y un fondo para el panel.
+
+La flecha de al lado ofrece **Preguntar en Claude** o **en ChatGPT** si tienes sus aplicaciones de escritorio: se
+abre un chat con el mensaje escrito y la portada queda copiada para pegarla. La aplicación no pega, envía ni lee
+nada.
 
 ## Órdenes de texto
 

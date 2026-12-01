@@ -32,8 +32,20 @@ compression and margins.
 : A catalog page (GCD, Universo Marvel, Tebeosfera or ComicVine) with the data for a series or a specific issue.
 
 **Use this record**
-: Button in the right panel that appears when browsing to an issue's page; makes it the chosen result for
-identification.
+: Button in the right panel, on an issue's record; makes it the chosen result for identification.
+
+**ACP (Agent Client Protocol)**
+: Protocol the app uses to talk to OpenCode from its own panel.
+
+**FASERIP**
+: The seven abilities of TSR's Marvel role-playing game: Fighting, Agility, Strength, Endurance, Reason, Intuition
+and Psyche.
+
+**OCR**
+: Reading the text in an image (here, with `tesseract`), used on your Handbook and role-playing books.
+
+**Record in use**
+: The chosen record, which "Catalog" takes its data from.
 
 **Index**
 : Local database (SQLite) that allows offline, unlimited searching: of your collection, GCD, Universo Marvel or

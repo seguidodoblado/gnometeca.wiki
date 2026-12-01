@@ -4,31 +4,59 @@
 
 - **Abrir…**, pegar (Ctrl+V) o arrastrar un CBR/CBZ/CB7 o una imagen suelta. Se usa la primera imagen del archivo
   como portada.
-- **Páginas**: flechas bajo la portada (primera, anterior, siguiente, última) para mirar otras páginas, por
-  ejemplo la contraportada.
+- **Páginas**: bajo la portada, una línea discreta para ir a la anterior o la siguiente (por ejemplo, la
+  contraportada) y un icono para extraer la portada como imagen junto al archivo.
 - **Ampliar**: doble clic en la página abre una ventana grande, navegable con teclado (← → Inicio Fin Esc) y con
   «Tamaño real».
-- **ComicInfo.xml**: debajo de las flechas, los metadatos del archivo abierto, actualizados al escribir o deshacer.
-- **Extraer portada…**: guarda la primera página como imagen junto al archivo.
-- Campo de título + número, editorial/distribuidor y año para acotar la búsqueda.
-- Lista de candidatos, cada uno con el color y el icono de su fuente (GCD en morado, Universo Marvel en rojo,
-  Tebeosfera en naranja, ComicVine en verde) y, si la editorial es una de las conocidas, su logotipo.
+- **Icono de GCstar** bajo la portada y en los resultados de «Mi colección»: el cómic ya está en tu colección de
+  GCstar.
+- **ComicInfo.xml**: una ficha en forma de tabla, con el resumen y las notas en su pestaña. El icono de papelera
+  («Eliminar datos») pide confirmación.
+- Campo de título + número; editorial y año se despliegan con **Filtros**. **Limpiar** está en la barra superior.
+- **Catalogar** reúne normalizar, escribir metadatos y «Transferir a GCstar…». **Buscar fuera** reúne otras webs y
+  tiendas, en las pestañas «Información» y «Comprar». **Personajes** abre el buscador de personajes.
+- Lista de candidatos en dos líneas, cada uno con el color y el icono de su fuente (GCD en morado, Universo Marvel
+  en rojo, Tebeosfera en naranja, ComicVine en verde) y, si la editorial es una de las conocidas, su logotipo.
 
 ## Panel derecho (ficha)
 
 Al hacer clic en una sugerencia se abre un panel a la derecha:
 
-- **GCD**: la propia página de comics.org dentro de un `WebView` de WebKit (si está instalado
-  `gir1.2-webkit-6.0`; si no, se abre en el navegador). Con número abre el ejemplar; sin número, la galería de
-  portadas de la serie.
-- **Universo Marvel** y **Tebeosfera**: su página de la serie o del ejemplar, también embebida.
-- **ComicVine**: una ficha propia de la aplicación (sin WebKit), con la portada grande, título, editorial y fecha.
+- **Universo Marvel**, **Tebeosfera** y **GCD**: panel propio. De una colección, sus números; de un número, su ficha
+  en tablas, con la portada y los datos (en GCD, la portada se ve en comics.org con un botón). Se puede volver a la
+  colección y pasar al número anterior o siguiente. En Universo Marvel, los originales USA se agrupan por serie.
+- **ComicVine**: una ficha propia, con la portada grande, título, editorial y fecha.
+- **«✓ Ficha en uso»**: marca la ficha que usará «Catalogar»; **Completar metadatos…** abre desde ella la ventana
+  de metadatos, para completar alternando entre fuentes. No se escribe nada sin confirmarlo.
+- **Mi colección**: «Tu serie» (rejilla con los números que tienes, los que faltan y los repetidos, según la última
+  indexación) y «Este archivo» (formato, páginas, tamaño, campos que le faltan al `ComicInfo.xml` y si está en
+  GCstar), con «Abrir carpeta» y «Abrir este cómic».
 
-Al navegar dentro del panel de GCD, Universo Marvel o Tebeosfera hasta la ficha de otro ejemplar aparece el botón
-**Usar esta ficha**, que lo convierte en el resultado elegido; en GCD, si ese número no está en el índice local, se
-consulta su API pública (sin portada). «Abrir en el navegador» está en la cabecera del
-panel. El panel se adapta al ancho de la pantalla (mínimo 420 px) y la ventana no crece más que la pantalla ni
-cambia de tamaño si está maximizada.
+**Abrir en el navegador** es un icono de la cabecera y enseña la web de la fuente. Si el lector de una ficha falla,
+se puede reintentar o ver la web en el panel (necesita `gir1.2-webkit-6.0`). Al navegar por la web en el panel hasta
+otro ejemplar aparece **Usar esta ficha**; en GCD, si ese número no está en el índice local, se consulta su API
+pública (sin portada). El panel se adapta al ancho de la pantalla (mínimo 420 px) y la ventana no crece más que la
+pantalla ni cambia de tamaño si está maximizada.
+
+## Fichas de personajes
+
+Los nombres de personajes de las fichas son pulsables. La ficha tiene una barra de iconos para volver y para cambiar
+entre las fuentes disponibles:
+
+- **Universo Marvel** y **Wikipedia**: nombre, imagen, datos en tabla y secciones.
+- **Official Handbook** (el tuyo): la lámina, las páginas de datos y, debajo, la ficha en tablas; banderas para
+  alternar traducción y original, y **Editar**.
+- **Juego de rol** (tus libros de TSR): las páginas arriba, y después el gráfico de estrella de las siete
+  características, las tablas con el nombre de cada rango, la comprobación de salud y karma y los textos.
+
+**Personajes** abre un buscador que mira, sin internet, en el índice de personajes de Universo Marvel guardado, tu
+Handbook y tus libros del juego de rol, y marca con iconos dónde está cada uno. Funciona sin ningún cómic abierto.
+
+## Panel del asistente
+
+La conversación con OpenCode, dentro de la ventana: respuesta con formato según llega, herramientas que usa,
+permisos que pida, **Detener**, preguntas de seguimiento y selector de modelo. «Volver a la ficha» regresa a lo que
+había sin cerrar la conversación.
 
 ## Pestaña Mi colección
 
@@ -37,9 +65,10 @@ Marca los archivos aislados que parecen de otra serie.
 
 ## Pestaña Ajustes
 
-Tema claro/oscuro/sistema, clave de ComicVine, volcado de GCD, índices de Universo Marvel y Tebeosfera, comando y
-mensaje del asistente de IA, deshacer de renombrados/metadatos/transferencias a GCstar, ruta del `.gcs`, copias de
-seguridad y restauración, y el botón **Acerca de…** con los créditos de cada fuente.
+Un menú lateral con seis secciones: **General** (tema e idioma), **Fuentes de datos** (ComicVine, GCD,
+índices de Universo Marvel y Tebeosfera, tu Handbook, tus libros del juego de rol y Wikipedia), **Asistente**
+(nombre, icono, personalidad, fondo del panel, mensaje, modelos y el botón **Probar**), **Colección** (GCstar y
+deshacer), **Copias de seguridad** y **Créditos** (con «Acerca de…»). La explicación completa de cada recuadro está tras su botón ⓘ.
 
 ## Temas claro, oscuro y del sistema
 
