@@ -1,20 +1,11 @@
 # Version History
 
 This is a summary of the main milestones. Full, version-by-version detail is in
-[`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) in the repository.
+[`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 0.45.0 (2026-11-25)
-
-## In development (unreleased)
-
-Rename to **Gnometeca** (formerly Comic Identify), with automatic migration of your data; native panels for Universo Marvel, Tebeosfera, GCD and your files; character pages (Universo Marvel, Wikipedia, your
-ComicVine, your Official Handbook and your TSR role-playing books) with search; an entry workshop for the
-role-playing game (manual corrections, forms, pictures, translation, read cache); the assistant in its own panel, OpenCode only; the character's name in Spanish and English corrections from the record itself; panels that widen by dragging; and a
-reorganized Settings and "Identify" tab.
+## Current version: 1.0.0 (2026-12-02)
 
 ## Main milestones
-
-- **Next version** — The application is renamed **Gnometeca** (formerly Comic Identify). Your data moves on its own to the new folder and old backups remain valid.
 
 - **0.20.x–0.21.0** — Verified backups with restore.
 - **0.22.0–0.24.0** — Full Universo Marvel integration (first publishers).
@@ -63,5 +54,11 @@ reorganized Settings and "Identify" tab.
 - **0.45.0** — The interface (`gui.py`, 3,495 lines) is split into one module per screen inside `ui/` (#20), with no
   behaviour change. Fixes the GCstar transfer, which got stuck without a message when the cover already existed, and the
   Universo Marvel price with two currencies (`395 ptas. - 2,37 €`), which ended up in Format.
+- **1.0.0** — The application is renamed **Gnometeca** (formerly Comic Identify), with automatic migration of your data and
+  of old backups. Native panels for Universo Marvel, Tebeosfera, GCD and your files; character pages (Universo Marvel,
+  Wikipedia, ComicVine, your Official Handbook and your TSR role-playing books) with search; an entry workshop for the
+  role-playing game (manual corrections, forms, pictures, translation, read cache); the character's name in Spanish and
+  English corrections from the record itself; panels that widen by dragging; the assistant in its own panel, OpenCode only;
+  and a reorganized Settings and "Identify" tab.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

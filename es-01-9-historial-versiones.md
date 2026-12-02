@@ -1,20 +1,11 @@
 # Historial de versiones
 
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
-[`CHANGELOG.md`](https://github.com/seguidodoblado/comic-identify/blob/main/CHANGELOG.md) del repositorio.
+[`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 0.45.0 (2026-11-25)
-
-## En desarrollo (sin publicar)
-
-Cambio de nombre a **Gnometeca** (antes, Comic Identify), con migración automática de tus datos; paneles propios para Universo Marvel, Tebeosfera, GCD y tus archivos; fichas de personajes (Universo Marvel,
-Wikipedia, ComicVine, tu Official Handbook y tus libros del juego de rol de TSR) con buscador; taller de fichas del
-juego de rol (correcciones a mano, formas, imágenes, traducción, caché de lectura); asistente en un panel propio,
-solo con OpenCode; el nombre del personaje en español y la corrección del inglés desde la ficha; paneles que se ensanchan arrastrando; y Ajustes y la pestaña «Identificar» reorganizados.
+## Versión actual: 1.0.0 (2026-12-02)
 
 ## Hitos principales
-
-- **Próxima versión** — La aplicación pasa a llamarse **Gnometeca** (antes, Comic Identify). Tus datos pasan solos a la carpeta nueva y las copias de seguridad antiguas siguen valiendo.
 
 - **0.20.x–0.21.0** — Copias de seguridad verificadas con restauración.
 - **0.22.0–0.24.0** — Integración completa de Universo Marvel (primeras editoriales).
@@ -62,5 +53,11 @@ solo con OpenCode; el nombre del personaje en español y la corrección del ingl
 - **0.45.0** — La interfaz (`gui.py`, 3.495 líneas) se reparte en un módulo por pantalla dentro de `ui/` (#20), sin cambios de
   comportamiento. Corrige la transferencia a GCstar, que se quedaba bloqueada sin mensaje si la portada ya existía, y el
   precio con dos monedas de Universo Marvel (`395 ptas. - 2,37 €`), que acababa en Formato.
+- **1.0.0** — La aplicación pasa a llamarse **Gnometeca** (antes, Comic Identify), con migración automática de tus datos y de las
+  copias de seguridad antiguas. Paneles propios para Universo Marvel, Tebeosfera, GCD y tus archivos; fichas de personajes
+  (Universo Marvel, Wikipedia, ComicVine, tu Official Handbook y tus libros del juego de rol de TSR) con buscador; taller de
+  fichas del juego de rol (correcciones a mano, formas, imágenes, traducción, caché de lectura); el nombre del personaje en
+  español y la corrección del inglés desde la ficha; paneles que se ensanchan arrastrando; el asistente en un panel propio,
+  solo con OpenCode; y Ajustes y la pestaña «Identificar» reorganizados.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).
