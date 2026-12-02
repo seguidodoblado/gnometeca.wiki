@@ -25,14 +25,14 @@ because its downloadable dump doesn't include images (only text and barcode data
 
 [fichas.universomarvel.com](https://fichas.universomarvel.com/) has no API or public dump. The app downloads one
 index page per publisher (31 spaced-out requests) to build `universomarvel.db`, then one record per issue only
-when chosen, with a pause between requests and identifying itself as `comic-identify`. The database stores the
+when chosen, with a pause between requests and identifying itself as `gnometeca`. The database stores the
 original compressed HTML, so improving the parser doesn't require re-fetching anything from the site.
 
 ## Tebeosfera
 
 [Tebeosfera](https://www.tebeosfera.com/) also has no API or dump; its `robots.txt` allows its public sitemaps,
 which is where the index comes from (~44,000 collections, ~490,000 issues, `tebeosfera.db`). Each record is
-fetched only when an issue is chosen, with a 1.5 s pause, a compressed page and the `comic-identify`
+fetched only when an issue is chosen, with a 1.5 s pause, a compressed page and the `gnometeca`
 identification.
 
 ## Grand Comics Database (GCD)
@@ -44,7 +44,7 @@ inside a real WebKit panel (like a browser), never by scraping.
 
 As a last resort, if the opened record's number isn't in the local index when using "Use this record" (it's new, or
 from a country that isn't imported), comics.org's **public API** (`/api/`, not behind Cloudflare) is queried: record,
-series and publisher, three requests with a 2 s pause and the `comic-identify` identification. It gives the same
+series and publisher, three requests with a 2 s pause and the `gnometeca` identification. It gives the same
 metadata as the local index but not the cover (its CDN is still blocked), and it doesn't replace text search: the API
 can't search, only look up an issue or series by its id.
 

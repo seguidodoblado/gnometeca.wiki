@@ -26,14 +26,14 @@ visualmente porque su volcado descargable no incluye imágenes (solo texto y có
 [fichas.universomarvel.com](https://fichas.universomarvel.com/) no tiene API ni volcado público. La aplicación
 descarga una página de índice por editorial (31 peticiones espaciadas) para construir
 `universomarvel.db`, y después una ficha por ejemplar solo cuando se elige, con pausa entre peticiones e
-identificándose como `comic-identify`. La base guarda el HTML original comprimido, así que releer el formato no
+identificándose como `gnometeca`. La base guarda el HTML original comprimido, así que releer el formato no
 vuelve a pedir nada a la web.
 
 ## Tebeosfera
 
 [Tebeosfera](https://www.tebeosfera.com/) tampoco tiene API ni volcado; su `robots.txt` permite sus sitemaps
 públicos, de donde sale el índice (~44.000 colecciones, ~490.000 números, `tebeosfera.db`). Cada ficha se pide
-solo al elegir un ejemplar, con pausa de 1,5 s, página comprimida e identificación `comic-identify`.
+solo al elegir un ejemplar, con pausa de 1,5 s, página comprimida e identificación `gnometeca`.
 
 ## Grand Comics Database (GCD)
 
@@ -44,7 +44,7 @@ la navegación de fichas de GCD se hace dentro de un panel WebKit real (como un 
 
 Como último recurso, si con «Usar esta ficha» el número de la ficha abierta no está en el índice local (es nuevo o de un
 país que no se importa), se consulta la **API pública** de comics.org (`/api/`, no está detrás de Cloudflare): ficha,
-serie y editorial, tres peticiones con pausa de 2 s e identificación `comic-identify`. Da los mismos metadatos que el
+serie y editorial, tres peticiones con pausa de 2 s e identificación `gnometeca`. Da los mismos metadatos que el
 índice local, pero no la portada (su CDN sigue bloqueado), y no sustituye la búsqueda por texto: la API no permite
 buscar, solo consultar un número o una serie por su id.
 

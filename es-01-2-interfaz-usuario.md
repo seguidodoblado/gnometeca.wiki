@@ -36,7 +36,8 @@ Al hacer clic en una sugerencia se abre un panel a la derecha:
 se puede reintentar o ver la web en el panel (necesita `gir1.2-webkit-6.0`). Al navegar por la web en el panel hasta
 otro ejemplar aparece **Usar esta ficha**; en GCD, si ese número no está en el índice local, se consulta su API
 pública (sin portada). El panel se adapta al ancho de la pantalla (mínimo 420 px) y la ventana no crece más que la
-pantalla ni cambia de tamaño si está maximizada.
+pantalla ni cambia de tamaño si está maximizada. Los divisores de la columna de la portada y del panel se arrastran
+para ensancharlos a costa del centro; el ancho que dejas se recuerda por tipo de panel.
 
 ## Fichas de personajes
 
@@ -50,16 +51,28 @@ entre las fuentes disponibles:
   características (con el color de cada rango), las tablas con el nombre de cada rango, la comprobación de salud y
   karma y los textos. Si el personaje tiene varias formas, un selector las alterna y puedes compararlas. Arriba, tu
   imagen y la miniatura de las páginas, que abre todas en una ventana grande (rueda para moverse, Mayús + rueda
-  para el zoom). **Editar en el taller** abre esa ficha en el taller de fichas.
+  para el zoom); debajo de la imagen, tres iconos pequeños: cambiarla, quitarla y **editar en el taller**, que abre
+  esa ficha en el taller de fichas. «Características» y «Datos personales» se pliegan como el resto de apartados, y lo
+  que abres o cierras se recuerda al redibujar. La frase de las sumas sale en verde si cuadran y en el color de aviso
+  si no. El botón ⓘ de la esquina del gráfico despliega la escala de valores, con los 16 niveles (de Endeble a Class
+  5000) y su color, sin mover la tabla.
 - **ComicVine**: el personaje de ComicVine, en apartados, con la historia; se traduce con tu asistente, solo cuando lo
   pides, y el original está siempre a un clic.
+
+**Editar** sale en las fichas del Handbook y del juego de rol, con el original (🇺🇸) y con la traducción (🇪🇸): con el
+original corriges lo leído del libro, sin pasar por el taller, y se guarda solo lo que cambia; con la traducción
+corriges el español y pones el **nombre en español**, que sale arriba con el del libro debajo. La traducción
+automática parte del inglés ya corregido y tus correcciones en español no se pierden. «Quitar mis correcciones»
+actúa por separado en cada lengua.
 
 La barra de fuentes va centrada: primero las webs (Universo Marvel, Wikipedia, ComicVine) y, tras una línea, tus libros
 (Handbook y juego de rol).
 
 **Taller de fichas** (Ajustes → «Taller de fichas…», o «Editar en el taller» en una ficha): lista todas las fichas de
 TSR con filtros y marcas de estado, con las páginas al lado y un panel por personaje y por forma. Se corrigen a mano
-las características (con deslizadores y el gráfico en vivo), los datos y los textos, en inglés y en español lado a lado,
+las características y los recursos (con deslizadores y el gráfico en vivo), la salud y el karma (que se calculan solos
+con las características, salvo que escribas una excepción), la popularidad (un número que sube y baja, y es negativo
+para los villanos), los datos y los textos, en inglés y en español lado a lado,
 y se asocia una imagen a cada forma. «Traducir lo que falta» usa el asistente; «Revisar todas» repasa en paralelo. Lo
 que guardas se inserta en el `rpg.json` oficial (sin segundo fichero), y se puede exportar a ZIP e importar.
 

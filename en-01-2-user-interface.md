@@ -34,7 +34,8 @@ Clicking a suggestion opens a panel on the right:
 or see the website in the panel (needs `gir1.2-webkit-6.0`). Browsing the website in the panel to another issue
 shows **Use this record**; on GCD, if that number isn't in the local index, its public API is queried (no cover).
 The panel adapts to screen width (420 px minimum) and the window never grows past the screen size nor resizes while
-maximized.
+maximized. The dividers of the cover column and of the panel can be dragged to widen them at the expense of the
+centre; the width you leave is remembered per kind of panel.
 
 ## Character pages
 
@@ -47,17 +48,28 @@ sources:
 - **Role-playing game** (your TSR books): the pages on top, then a star chart of the seven abilities, tables with
   rank names (colour-coded by rank), the Health and Karma check and the text sections. If the character has several
   forms, a picker switches between them and you can compare them. At the top, your picture and the thumbnail of the
-  pages, which opens all of them in a large window (wheel to move, Shift + wheel to zoom). **Edit in the workshop**
-  opens that entry in the entry workshop.
+  pages, which opens all of them in a large window (wheel to move, Shift + wheel to zoom); under the picture, three
+  small icons: change it, remove it and **edit in the workshop**, which opens that entry in the entry workshop.
+  "Abilities" and "Personal data" fold like the other sections, and what you open or close is remembered when the
+  record is redrawn. The sums sentence is green when they match and in the warning colour when they do not. The ⓘ
+  button at the chart's corner unfolds the scale of values, with the 16 levels (from Feeble to Class 5000) and their
+  colours, without moving the table.
 - **ComicVine**: the ComicVine character, in sections, with its history; translated with your assistant only when you
   ask, and the original is always one click away.
+
+**Edit** appears in the Handbook and role-playing records, with the original (🇺🇸) and with the translation (🇪🇸):
+with the original you correct what was read from the book, without going through the workshop, and only what changes
+is stored; with the translation you correct the Spanish and set the **name in Spanish**, shown on top with the
+book's name below. The automatic translation starts from the already corrected English and your Spanish
+corrections are not lost. "Remove my corrections" acts separately on each language.
 
 The source bar is centred: the web sources first (Universo Marvel, Wikipedia, ComicVine) and, after a line, your books
 (Handbook and role-playing game).
 
 **Entry workshop** (Settings → "Entry workshop…", or "Edit in the workshop" on an entry): lists every TSR entry with
-filters and status marks, with the pages beside it and one panel per character and form. Abilities (with sliders and a
-live chart), data and texts are corrected by hand, English and Spanish side by side, and a picture is attached to each
+filters and status marks, with the pages beside it and one panel per character and form. Abilities and resources (with sliders and a
+live chart), health and karma (calculated by themselves from the abilities unless you type an exception),
+popularity (a number that goes up and down, negative for villains), data and texts are corrected by hand, English and Spanish side by side, and a picture is attached to each
 form. "Translate what is missing" uses the assistant; "Review all" goes through them in parallel. What you save is
 inserted into the official `rpg.json` (no second file), and can be exported to a ZIP and imported.
 

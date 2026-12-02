@@ -2,7 +2,7 @@
 
 ## Después de instalar una nueva versión, «no funciona» el cambio publicado
 
-Comic Identify es de **instancia única** y no se reinicia solo al instalar un `.deb` nuevo. Si la aplicación ya
+Gnometeca es de **instancia única** y no se reinicia solo al instalar un `.deb` nuevo. Si la aplicación ya
 estaba abierta antes de instalar, sigue ejecutando el código anterior en memoria hasta que se cierra del todo y se
 vuelve a abrir. Antes de asumir que hay un fallo: **cierra la aplicación por completo y vuelve a abrirla** tras
 instalar.
@@ -25,7 +25,7 @@ afecta a la identificación ni a los metadatos.
 
 ## Un logotipo de editorial no aparece o aparece el de otra editorial
 
-- Comprueba que el archivo está en `~/.local/share/comic-identify/logos` con el nombre exacto que indica la ayuda
+- Comprueba que el archivo está en `~/.local/share/gnometeca/logos` con el nombre exacto que indica la ayuda
   de la etiqueta (para las 8 editoriales con logotipo automático: Forum, Panini, Vértice, Planeta DeAgostini, ECC,
   Zinco, Norma, Bruguera).
 - Para el resto de editoriales, el nombre del archivo debe compartir todas las palabras con el nombre de la

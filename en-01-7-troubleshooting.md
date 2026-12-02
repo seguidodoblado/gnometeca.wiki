@@ -2,7 +2,7 @@
 
 ## After installing a new version, a published fix "doesn't work"
 
-Comic Identify is a **single-instance** application and doesn't restart itself when a new `.deb` is installed. If
+Gnometeca is a **single-instance** application and doesn't restart itself when a new `.deb` is installed. If
 the app was already open before installing, it keeps running the old code in memory until it's fully closed and
 reopened. Before assuming there's a bug: **close the application completely and reopen it** after installing.
 
@@ -24,7 +24,7 @@ doesn't affect identification or metadata.
 
 ## A publisher's logo doesn't show up, or the wrong one shows up
 
-- Check the file is in `~/.local/share/comic-identify/logos` with the exact name shown in the tag's tooltip (for
+- Check the file is in `~/.local/share/gnometeca/logos` with the exact name shown in the tag's tooltip (for
   the 8 publishers with an automatic logo: Forum, Panini, Vértice, Planeta DeAgostini, ECC, Zinco, Norma,
   Bruguera).
 - For other publishers, the filename must share every word with the publisher's name (in either direction); if

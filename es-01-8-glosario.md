@@ -2,7 +2,7 @@
 
 **ComicInfo.xml**
 : Formato estándar de metadatos para cómics digitales, leído por lectores como Kavita, Komga y ComicTagger.
-Comic Identify lo lee y escribe dentro del propio archivo CBZ/CBR/CB7.
+Gnometeca lo lee y escribe dentro del propio archivo CBZ/CBR/CB7.
 
 **GCD (Grand Comics Database)**
 : Base de datos colaborativa de cómics ([comics.org](https://www.comics.org/)), con licencia CC BY-SA 4.0. Se usa
@@ -21,7 +21,7 @@ toda la historieta editada en España, de cualquier editorial.
 cobertura de ediciones americanas.
 
 **GCstar**
-: Gestor de colecciones ([gcstar.org](https://www.gcstar.org/)) al que Comic Identify puede transferir los cómics
+: Gestor de colecciones ([gcstar.org](https://www.gcstar.org/)) al que Gnometeca puede transferir los cómics
 catalogados.
 
 **dHash (hash perceptual)**
@@ -67,7 +67,7 @@ Universo Marvel o de Tebeosfera. Los de tus libros de personajes son archivos JS
 
 **Cloudflare (comprobación anti-robots)**
 : Sistema de protección de algunas webs (como comics.org) que exige comprobar que quien accede es un navegador
-real; Comic Identify lo supera navegando dentro de un panel WebKit real, nunca automatizando peticiones a esas
+real; Gnometeca lo supera navegando dentro de un panel WebKit real, nunca automatizando peticiones a esas
 páginas.
 
 Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas).

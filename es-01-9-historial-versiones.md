@@ -7,12 +7,14 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 
 ## En desarrollo (sin publicar)
 
-Paneles propios para Universo Marvel, Tebeosfera, GCD y tus archivos; fichas de personajes (Universo Marvel,
+Cambio de nombre a **Gnometeca** (antes, Comic Identify), con migración automática de tus datos; paneles propios para Universo Marvel, Tebeosfera, GCD y tus archivos; fichas de personajes (Universo Marvel,
 Wikipedia, ComicVine, tu Official Handbook y tus libros del juego de rol de TSR) con buscador; taller de fichas del
 juego de rol (correcciones a mano, formas, imágenes, traducción, caché de lectura); asistente en un panel propio,
-solo con OpenCode; y Ajustes y la pestaña «Identificar» reorganizados.
+solo con OpenCode; el nombre del personaje en español y la corrección del inglés desde la ficha; paneles que se ensanchan arrastrando; y Ajustes y la pestaña «Identificar» reorganizados.
 
 ## Hitos principales
+
+- **Próxima versión** — La aplicación pasa a llamarse **Gnometeca** (antes, Comic Identify). Tus datos pasan solos a la carpeta nueva y las copias de seguridad antiguas siguen valiendo.
 
 - **0.20.x–0.21.0** — Copias de seguridad verificadas con restauración.
 - **0.22.0–0.24.0** — Integración completa de Universo Marvel (primeras editoriales).

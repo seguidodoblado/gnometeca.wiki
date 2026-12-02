@@ -2,11 +2,13 @@
 
 ## Paquete DEB (recomendado)
 
-Descarga el `.deb` de la [última release](https://github.com/seguidodoblado/comic-identify/releases) e instálalo:
+Descarga el `.deb` de la [última release](https://github.com/seguidodoblado/gnometeca/releases) e instálalo:
 
 ```bash
-sudo apt install ./comic-identify_<versión>-1_all.deb
+sudo apt install ./gnometeca_<versión>-1_all.deb
 ```
+
+Si tenías instalado **Comic Identify** (el nombre anterior), el paquete nuevo lo sustituye: `apt` retira el antiguo (`Replaces`/`Conflicts`) y la primera vez que arrancas Gnometeca tus datos pasan solos a la carpeta nueva.
 
 `apt` instala por defecto:
 
@@ -16,8 +18,8 @@ sudo apt install ./comic-identify_<versión>-1_all.deb
 - `poppler-utils` — abrir los libros del juego de rol (PDF).
 - (sugerido) `rar` — escribir metadatos en RAR (no es software libre, no se instala solo).
 
-La aplicación queda en `/usr/share/comic-identify`, con el comando `comic-identify` y una página de manual en español e
-inglés (`man comic-identify`); el detalle está en [Estructura de archivos](es-01-6-estructura-archivos). Si actualizas
+La aplicación queda en `/usr/share/gnometeca`, con el comando `gnometeca` y una página de manual en español e
+inglés (`man gnometeca`); el detalle está en [Estructura de archivos](es-01-6-estructura-archivos). Si actualizas
 desde una versión anterior, **cierra antes la aplicación** (también en otros escritorios): una instancia abierta sigue
 ejecutando la versión vieja, y los arranques nuevos solo la avisan a ella en lugar de abrir otra ventana.
 
@@ -35,7 +37,7 @@ Entorno virtual e instalación:
 python3 -m venv --system-site-packages .venv
 source .venv/bin/activate
 pip install -e '.[dev]'
-comic-identify [portada.jpg | cómic.cbz]
+gnometeca [portada.jpg | cómic.cbz]
 ```
 
 ## Fuentes de identificación por título
@@ -46,10 +48,10 @@ propia colección no necesita ninguna:
 - **GCD** (recomendada para ediciones en español): descarga el volcado SQLite desde
   <https://www.comics.org/download/> (cuenta gratuita, ~1,8 GB comprimido, ~6,7 GB descomprimido) e impórtalo con
   **Importar volcado de GCD…**. Genera un índice de ~40 MB en `gcd_es.db`; el volcado ya no hace falta después. Si
-  actualizas desde una versión anterior de Comic Identify, vuelve a importarlo si la app avisa de que el índice es
+  actualizas desde una versión anterior de Gnometeca, vuelve a importarlo si la app avisa de que el índice es
   antiguo.
 - **ComicVine**: clave gratuita en <https://comicvine.gamespot.com/api/>, se guarda en
-  `~/.config/comic-identify/config.json` (permisos 600).
+  `~/.config/gnometeca/config.json` (permisos 600).
 
 ## Índices opcionales (Universo Marvel y Tebeosfera)
 
@@ -75,7 +77,7 @@ de TSR. La aplicación crea un índice local de cada uno; los archivos no se cop
 
 ```bash
 ./build-deb.sh
-sudo apt install ../comic-identify_<versión>-1_all.deb
+sudo apt install ../gnometeca_<versión>-1_all.deb
 ```
 
 ## Comprobaciones (para contribuir)
@@ -89,13 +91,13 @@ ruff check .
 `pytest` incluye las pruebas de la interfaz. Se ejecutan en otro proceso, con un servidor X virtual, un bus D-Bus y un
 `HOME` temporales, así que no abren ventanas en tu escritorio ni tocan tus datos. Necesitan PyGObject con GTK 4,
 `xvfb-run` y `dbus-run-session` (paquetes `xvfb`, `xauth` y `dbus-daemon`); si falta algo, se omiten. Para ejecutar solo
-estas, `pytest tests/test_gui.py`; con `COMIC_IDENTIFY_REQUIRE_GUI=1`, lo que falte es un fallo y no una omisión. Cubren
+estas, `pytest tests/test_gui.py`; con `GNOMETECA_REQUIRE_GUI=1`, lo que falte es un fallo y no una omisión. Cubren
 abrir un cómic, los metadatos, la transferencia a GCstar, ajustes, copia de seguridad, indexación y «Acerca de», pero no
 el aspecto ni el ratón y el teclado.
 
 El CI de GitHub compila las traducciones, ejecuta `ruff` y `pytest`, pasa las pruebas de la interfaz en un job aparte (con
 el Python del sistema, que es el que ve PyGObject) y construye el `.deb` y le pasa lintian, que falla ante errores.
-Para repetirlo en local: `./build-deb.sh && lintian ../comic-identify_<versión>_all.deb`.
+Para repetirlo en local: `./build-deb.sh && lintian ../gnometeca_<versión>_all.deb`.
 
 Al subir una etiqueta `vX.Y.Z`, el workflow CD ejecuta el CI sobre ese mismo commit (tests, interfaz, ruff,
 construcción del `.deb` y lintian). Si pasa, comprueba que la etiqueta coincide con `debian/changelog` y crea la release en borrador con ese mismo

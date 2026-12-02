@@ -65,7 +65,8 @@ El botón **Buscar fuera** tiene dos pestañas y una casilla común para añadir
    si no, eliges la ficha y se recuerda.
 3. Con la aplicación en español puedes pulsar **Traducir con Uatu** (o el nombre que le hayas puesto) y alternar con
    el original mediante las banderas.
-4. Compara con las páginas y corrige lo que haga falta con **Editar**; «Quitar mis correcciones» lo deshace.
+4. Compara con las páginas y corrige lo que haga falta con **Editar**, tanto en el original (🇺🇸) como en la traducción
+   (🇪🇸), donde además puedes poner el **nombre en español**; «Quitar mis correcciones» lo deshace.
 
 ## Asistente de IA
 
@@ -80,9 +81,9 @@ nada.
 ## Órdenes de texto
 
 ```bash
-comic-identify --help
-comic-identify --version
-comic-identify buscar "título" [número]
+gnometeca --help
+gnometeca --version
+gnometeca buscar "título" [número]
 ```
 
 Ver también: [Interfaz de usuario](es-01-2-interfaz-usuario), [Solución de problemas](es-01-7-solucion-problemas).

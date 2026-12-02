@@ -2,12 +2,14 @@
 
 ## DEB package (recommended)
 
-Download the `.deb` from the [latest release](https://github.com/seguidodoblado/comic-identify/releases) and
+Download the `.deb` from the [latest release](https://github.com/seguidodoblado/gnometeca/releases) and
 install it:
 
 ```bash
-sudo apt install ./comic-identify_<version>-1_all.deb
+sudo apt install ./gnometeca_<version>-1_all.deb
 ```
+
+If you had **Comic Identify** (the previous name) installed, the new package replaces it: `apt` removes the old one (`Replaces`/`Conflicts`) and the first time you start Gnometeca your data moves on its own to the new folder.
 
 `apt` installs by default:
 
@@ -17,8 +19,8 @@ sudo apt install ./comic-identify_<version>-1_all.deb
 - `poppler-utils` — opening the role-playing books (PDF).
 - (suggested) `rar` — writing metadata into RAR archives (non-free software, not installed automatically).
 
-The application is placed in `/usr/share/comic-identify`, with the `comic-identify` command and a manual page in
-English and Spanish (`man comic-identify`); see [File Structure](en-01-6-file-structure) for the details. If you are
+The application is placed in `/usr/share/gnometeca`, with the `gnometeca` command and a manual page in
+English and Spanish (`man gnometeca`); see [File Structure](en-01-6-file-structure) for the details. If you are
 upgrading from an earlier version, **close the application first** (on other desktops too): an open instance keeps
 running the old version, and new launches only signal it instead of opening another window.
 
@@ -36,7 +38,7 @@ Virtual environment and install:
 python3 -m venv --system-site-packages .venv
 source .venv/bin/activate
 pip install -e '.[dev]'
-comic-identify [cover.jpg | comic.cbz]
+gnometeca [cover.jpg | comic.cbz]
 ```
 
 ## Identification sources by title
@@ -47,9 +49,9 @@ collection needs neither:
 - **GCD** (recommended for Spanish-language editions): download the SQLite dump from
   <https://www.comics.org/download/> (free account, ~1.8 GB compressed, ~6.7 GB uncompressed) and import it with
   **Import GCD dump…**. Builds a ~40 MB index in `gcd_es.db`; the dump isn't needed afterward. If you're updating
-  from an older version of Comic Identify, re-import it if the app warns that the index is outdated.
+  from an older version of Gnometeca, re-import it if the app warns that the index is outdated.
 - **ComicVine**: free key at <https://comicvine.gamespot.com/api/>, stored in
-  `~/.config/comic-identify/config.json` (permissions 600).
+  `~/.config/gnometeca/config.json` (permissions 600).
 
 ## Optional indexes (Universo Marvel and Tebeosfera)
 
@@ -75,7 +77,7 @@ builds a local index of each one; the files are neither copied nor modified.
 
 ```bash
 ./build-deb.sh
-sudo apt install ../comic-identify_<version>-1_all.deb
+sudo apt install ../gnometeca_<version>-1_all.deb
 ```
 
 ## Checks (for contributing)
@@ -89,13 +91,13 @@ ruff check .
 `pytest` includes the interface tests. They run in a separate process, with a virtual X server, a D-Bus bus and a
 temporary `HOME`, so they don't open windows on your desktop or touch your data. They need PyGObject with GTK 4,
 `xvfb-run` and `dbus-run-session` (packages `xvfb`, `xauth` and `dbus-daemon`); if anything is missing, they are skipped.
-To run only these, use `pytest tests/test_gui.py`; with `COMIC_IDENTIFY_REQUIRE_GUI=1`, a missing requirement is a
+To run only these, use `pytest tests/test_gui.py`; with `GNOMETECA_REQUIRE_GUI=1`, a missing requirement is a
 failure instead of a skip. They cover opening a comic, metadata, the GCstar transfer, settings, backup, indexing and
 "About", but not the appearance or mouse and keyboard input.
 
 GitHub CI compiles the translations, runs `ruff` and `pytest`, runs the interface tests in a separate job (with the system
 Python, which is the one that sees PyGObject) and builds the `.deb` and runs lintian on it, which fails on errors. To repeat it
-locally: `./build-deb.sh && lintian ../comic-identify_<version>_all.deb`.
+locally: `./build-deb.sh && lintian ../gnometeca_<version>_all.deb`.
 
 When a `vX.Y.Z` tag is pushed, the CD workflow runs CI on that same commit (tests, interface, ruff, `.deb` build and lintian). If it
 passes, it checks that the tag matches `debian/changelog` and creates the release as a draft with that same `.deb`

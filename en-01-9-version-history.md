@@ -7,12 +7,14 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 
 ## In development (unreleased)
 
-Native panels for Universo Marvel, Tebeosfera, GCD and your files; character pages (Universo Marvel, Wikipedia, your
+Rename to **Gnometeca** (formerly Comic Identify), with automatic migration of your data; native panels for Universo Marvel, Tebeosfera, GCD and your files; character pages (Universo Marvel, Wikipedia, your
 ComicVine, your Official Handbook and your TSR role-playing books) with search; an entry workshop for the
-role-playing game (manual corrections, forms, pictures, translation, read cache); the assistant in its own panel, OpenCode only; and a
+role-playing game (manual corrections, forms, pictures, translation, read cache); the assistant in its own panel, OpenCode only; the character's name in Spanish and English corrections from the record itself; panels that widen by dragging; and a
 reorganized Settings and "Identify" tab.
 
 ## Main milestones
+
+- **Next version** — The application is renamed **Gnometeca** (formerly Comic Identify). Your data moves on its own to the new folder and old backups remain valid.
 
 - **0.20.x–0.21.0** — Verified backups with restore.
 - **0.22.0–0.24.0** — Full Universo Marvel integration (first publishers).

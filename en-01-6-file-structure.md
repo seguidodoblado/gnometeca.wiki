@@ -2,33 +2,35 @@
 
 ## User data
 
+The application used to be called Comic Identify. The first time it starts under the new name, it moves the `~/.config/comic-identify`, `~/.local/share/comic-identify` and `~/.cache/comic-identify` folders to `gnometeca` (nothing is copied). If the new folder already exists, nothing is mixed and the old one is left as it was. Backups named `comic-identify-*.zip` are still listed and restored.
+
 | Path | Content |
 |---|---|
-| `~/.config/comic-identify/config.json` | Settings and ComicVine key (permissions 600) |
-| `~/.local/share/comic-identify/gcd_es.db` | Local GCD index (Spanish-language editions) |
-| `~/.local/share/comic-identify/universomarvel.db` | Universo Marvel index and saved records |
-| `~/.local/share/comic-identify/tebeosfera.db` | Tebeosfera index and saved records |
-| `~/.local/share/comic-identify/library.db` | Your collection's index (My Collection) |
-| `~/.local/share/comic-identify/handbook.json` | Index of your Official Handbook and chosen entries |
-| `~/.local/share/comic-identify/handbook-es.json` | Translations and corrections of those entries |
-| `~/.local/share/comic-identify/rpg.json` | Index of your role-playing books, with the entries corrected in the workshop |
-| `~/.local/share/comic-identify/rpg-es.json` | Translations and corrections of those entries |
-| `~/.local/share/comic-identify/rpg-images/` | Your pictures for the role-playing entries |
-| `~/.local/share/comic-identify/records.db` | What was already read from your books' entries (can be deleted: it is read again) |
-| `~/.local/share/comic-identify/comicvine.db`, `comicvine.json` and `comicvine-es.json` | ComicVine characters looked up (one-month cache), the one you chose and its translations |
-| `~/.local/share/comic-identify/renames.log` | Rename log (for undo) |
-| `~/.local/share/comic-identify/metadata.log` | Metadata write log (for undo) |
-| `~/.local/share/comic-identify/gcstar.log` | GCstar transfer log (for undo) |
-| `~/.cache/comic-identify/logos` | Downloaded publisher logos |
-| `~/.cache/comic-identify/icons` | Website icons (dropdown and credits) |
-| `~/.cache/comic-identify/ai` | AI assistant working folder (only the cover) |
-| `~/.cache/comic-identify/webkit` and `~/.local/share/comic-identify/webkit` | WebKit panel cache and cookies (no persistent cookies except GCD's `cf_clearance`, kept in memory) |
-| `~/.local/share/comic-identify/logos` | User-supplied publisher logos |
+| `~/.config/gnometeca/config.json` | Settings, ComicVine key and the width you gave the panels (permissions 600) |
+| `~/.local/share/gnometeca/gcd_es.db` | Local GCD index (Spanish-language editions) |
+| `~/.local/share/gnometeca/universomarvel.db` | Universo Marvel index and saved records |
+| `~/.local/share/gnometeca/tebeosfera.db` | Tebeosfera index and saved records |
+| `~/.local/share/gnometeca/library.db` | Your collection's index (My Collection) |
+| `~/.local/share/gnometeca/handbook.json` | Index of your Official Handbook and chosen entries |
+| `~/.local/share/gnometeca/handbook-es.json` | Translations, corrections, English corrections and Spanish names of those entries |
+| `~/.local/share/gnometeca/rpg.json` | Index of your role-playing books, with the entries corrected in the workshop |
+| `~/.local/share/gnometeca/rpg-es.json` | Translations, corrections, English corrections and Spanish names of those entries |
+| `~/.local/share/gnometeca/rpg-images/` | Your pictures for the role-playing entries |
+| `~/.local/share/gnometeca/records.db` | What was already read from your books' entries (can be deleted: it is read again) |
+| `~/.local/share/gnometeca/comicvine.db`, `comicvine.json` and `comicvine-es.json` | ComicVine characters looked up (one-month cache), the one you chose and its translations |
+| `~/.local/share/gnometeca/renames.log` | Rename log (for undo) |
+| `~/.local/share/gnometeca/metadata.log` | Metadata write log (for undo) |
+| `~/.local/share/gnometeca/gcstar.log` | GCstar transfer log (for undo) |
+| `~/.cache/gnometeca/logos` | Downloaded publisher logos |
+| `~/.cache/gnometeca/icons` | Website icons (dropdown and credits) |
+| `~/.cache/gnometeca/ai` | AI assistant working folder (only the cover) |
+| `~/.cache/gnometeca/webkit` and `~/.local/share/gnometeca/webkit` | WebKit panel cache and cookies (no persistent cookies except GCD's `cf_clearance`, kept in memory) |
+| `~/.local/share/gnometeca/logos` | User-supplied publisher logos |
 
 ## Custom publisher logos
 
 For publishers without their own logo, you can save a `.png`, `.jpg` or `.svg` in
-`~/.local/share/comic-identify/logos` with the name shown in the tag's tooltip (e.g. `ediciones-b.png`). For the 8
+`~/.local/share/gnometeca/logos` with the name shown in the tag's tooltip (e.g. `ediciones-b.png`). For the 8
 publishers with an automatic logo (Forum, Panini, Vértice, Planeta DeAgostini, ECC, Zinco, Norma, Bruguera), the
 file is matched by its exact short name (`forum.png`, `ecc.png`…); for the rest, by word matching (since
 Tebeosfera, before a record is fetched, only gives the publisher fragment from its URL).
@@ -43,23 +45,23 @@ and the comics themselves are **not** part of the backup.
 
 | Path | Content |
 |---|---|
-| `/usr/bin/comic-identify` | Launcher: sets `PYTHONPATH` and runs `python3 -m comic_identify` |
-| `/usr/share/comic-identify/` | Application code (`comic_identify/`, with the compiled translations) and its icon |
-| `/usr/share/applications/comic-identify.desktop` | Application menu entry |
-| `/usr/share/icons/hicolor/scalable/apps/comic-identify.svg` | Icon |
-| `/usr/share/man/man1/comic-identify.1.gz` and `/usr/share/man/es/man1/comic-identify.1.gz` | Manual page, in English and Spanish |
-| `/usr/share/doc/comic-identify/` | `copyright` and `changelog.Debian.gz` |
+| `/usr/bin/gnometeca` | Launcher: sets `PYTHONPATH` and runs `python3 -m gnometeca` |
+| `/usr/share/gnometeca/` | Application code (`gnometeca/`, with the compiled translations) and its icon |
+| `/usr/share/applications/gnometeca.desktop` | Application menu entry |
+| `/usr/share/icons/hicolor/scalable/apps/gnometeca.svg` | Icon |
+| `/usr/share/man/man1/gnometeca.1.gz` and `/usr/share/man/es/man1/gnometeca.1.gz` | Manual page, in English and Spanish |
+| `/usr/share/doc/gnometeca/` | `copyright` and `changelog.Debian.gz` |
 
-Up to 0.41.1 the application was installed in `/opt/comic-identify`.
+Up to 0.41.1 the application was installed in `/opt/gnometeca`.
 
 ## Source code (repository)
 
 ```
-src/comic_identify/
+src/gnometeca/
 │
 │   # ── Entry points and version
 ├── __init__.py        # Package version and GTK input method (IBus → "simple")
-├── __main__.py        # Entry point (python -m comic_identify)
+├── __main__.py        # Entry point (python -m gnometeca)
 ├── cli.py             # Command-line commands (search the local index)
 │
 │   # ── Identification
@@ -109,7 +111,8 @@ src/comic_identify/
 │
 │   # ── Application
 ├── backup.py          # Backups and restore
-├── settings.py        # Persistent settings (ComicVine key, folders)
+├── settings.py        # Persistent settings (ComicVine key, folders, panel widths)
+├── legacy.py          # Migration from Comic Identify: moves settings, data and cache to the new folder
 ├── assistant.py       # AI assistant: your OpenCode, in the application panel
 ├── acp.py             # Agent Client Protocol client (JSON-RPC)
 ├── translate.py       # Translating a record with the assistant, separate session
@@ -118,13 +121,13 @@ src/comic_identify/
 │
 │   # ── Resources
 ├── assets/
-│   ├── comic-identify.svg   # Application icon
+│   ├── gnometeca.svg   # Application icon
 │   └── icons/               # Own symbolic icons (GCstar, Handbook, role-playing, Uatu)
 │
 │   # ── Language (i18n/ package)
 ├── i18n/
 │   ├── __init__.py    # gettext translations: _(), ngettext() and install()
-│   └── en/LC_MESSAGES/comic-identify.mo   # Compiled English catalog (not versioned)
+│   └── en/LC_MESSAGES/gnometeca.mo   # Compiled English catalog (not versioned)
 │
 │   # ── Graphical interface (ui/ package)
 └── ui/
@@ -168,11 +171,11 @@ At the repository root, besides the code:
 
 ```
 po/
-├── comic-identify.pot # Template with every translatable text
+├── gnometeca.pot # Template with every translatable text
 ├── en.po              # English translation
 └── README.md          # How to extract, translate and compile
 i18n-extract.sh        # Regenerates the template and updates the .po files
-i18n-compile.sh        # Compiles the .po files into the .mo files in src/comic_identify/i18n/
+i18n-compile.sh        # Compiles the .po files into the .mo files in src/gnometeca/i18n/
 tests/test_i18n.py     # Tests for the language and catalog consistency
 tests/test_gui.py      # Launches the interface tests in an isolated environment
 tests/gui/             # Flows on the real window (test_flows.py)

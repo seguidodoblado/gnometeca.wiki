@@ -1,7 +1,7 @@
 # Glossary
 
 **ComicInfo.xml**
-: Standard metadata format for digital comics, read by apps like Kavita, Komga and ComicTagger. Comic Identify
+: Standard metadata format for digital comics, read by apps like Kavita, Komga and ComicTagger. Gnometeca
 reads and writes it inside the CBZ/CBR/CB7 file itself.
 
 **GCD (Grand Comics Database)**
@@ -21,7 +21,7 @@ of every comic published in Spain, from any publisher.
 coverage of American editions.
 
 **GCstar**
-: Collection manager ([gcstar.org](https://www.gcstar.org/)) that Comic Identify can transfer cataloged comics
+: Collection manager ([gcstar.org](https://www.gcstar.org/)) that Gnometeca can transfer cataloged comics
 to.
 
 **dHash (perceptual hash)**
@@ -65,6 +65,6 @@ Tebeosfera.
 
 **Cloudflare (anti-bot check)**
 : A protection system used by some websites (like comics.org) requiring proof that the visitor is a real browser;
-Comic Identify satisfies it by browsing inside a real WebKit panel, never by automating requests to those pages.
+Gnometeca satisfies it by browsing inside a real WebKit panel, never by automating requests to those pages.
 
 See also: [Technical Specifications](en-01-3-technical-specifications).

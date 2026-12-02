@@ -2,7 +2,7 @@
 
 ## ¿Qué es?
 
-Comic Identify es una aplicación de escritorio para Linux (GTK 4 + PyGObject) que identifica y cataloga cómics
+Gnometeca es una aplicación de escritorio para Linux (GTK 4 + PyGObject) que identifica y cataloga cómics
 digitales (CBR, CBZ, CB7). Está pensada para un uso personal: no tiene servidor, no crea cuentas y toda la
 información vive en el equipo del usuario.
 
@@ -19,7 +19,7 @@ Personas con una colección de cómics digitalizados (escaneados o descargados l
 ## Problema que resuelve
 
 Identificar un cómic manualmente es lento: hay que buscar en varias webs, comparar portadas y rellenar campos a
-mano. Comic Identify automatiza ese proceso combinando:
+mano. Gnometeca automatiza ese proceso combinando:
 
 - **Índices locales** (tu colección, Grand Comics Database, Universo Marvel, Tebeosfera) para búsquedas
   instantáneas, sin red y sin límites.

@@ -65,7 +65,8 @@ The button has two tabs and a shared checkbox to add publisher and year:
    otherwise you pick the entry and it is remembered.
 3. With the app in Spanish you can press **Translate with Uatu** (or whatever you named it) and switch back with the
    flags.
-4. Compare with the pages and fix what's needed with **Edit**; your corrections can be removed.
+4. Compare with the pages and fix what's needed with **Edit**, both on the original (🇺🇸) and on the translation
+   (🇪🇸), where you can also set the **name in Spanish**; your corrections can be removed.
 
 ## AI assistant
 
@@ -79,9 +80,9 @@ the message written and the cover is copied for you to paste. The app doesn't pa
 ## Text commands
 
 ```bash
-comic-identify --help
-comic-identify --version
-comic-identify buscar "title" [number]
+gnometeca --help
+gnometeca --version
+gnometeca buscar "title" [number]
 ```
 
 See also: [User Interface](en-01-2-user-interface), [Troubleshooting](en-01-7-troubleshooting).

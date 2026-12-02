@@ -1,6 +1,6 @@
-# Comic Identify
+# Gnometeca
 
-Bienvenido a la wiki de **Comic Identify**. / Welcome to the **Comic Identify** wiki.
+Bienvenido a la wiki de **Gnometeca**. / Welcome to the **Gnometeca** wiki.
 
 - 🇪🇸 [Ir a la documentación en español](es-Home)
 - 🇺🇸 [Go to the English documentation](en-Home)

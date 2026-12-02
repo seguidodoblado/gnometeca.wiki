@@ -1,4 +1,4 @@
-# Comic Identify
+# Gnometeca
 
 Desktop application (GTK 4 + PyGObject, interface in Spanish and English) to identify and catalog a digital comic
 collection (CBR, CBZ and CB7), with `ComicInfo.xml` metadata and transfer to GCstar.
@@ -7,7 +7,7 @@ collection (CBR, CBZ and CB7), with `ComicInfo.xml` metadata and transfer to GCs
 
 ## 🚀 Overview
 
-**Comic Identify** identifies a comic from its cover or its title against several sources — your own collection,
+**Gnometeca** identifies a comic from its cover or its title against several sources — your own collection,
 Grand Comics Database (GCD), Universo Marvel, Tebeosfera and ComicVine —, normalizes file and folder names, writes
 `ComicInfo.xml` metadata and transfers the result to a GCstar collection. It's a personal tool, with no server and
 no account: everything lives on the user's machine.
@@ -58,7 +58,7 @@ no account: everything lives on the user's machine.
 ## 🤝 Contributing
 
 This is a personal project, but the code is public. Bug reports and proposals can be opened as
-[GitHub issues](https://github.com/seguidodoblado/comic-identify/issues).
+[GitHub issues](https://github.com/seguidodoblado/gnometeca/issues).
 
 ---
 
@@ -81,5 +81,7 @@ This project is distributed under the GNU General Public License, version 3 or l
 See [Version History](en-01-9-version-history) or the full `CHANGELOG.md` in the repository.
 
 ---
+
+Gnometeca is an independent project: it is not affiliated with or endorsed by the GNOME Project or the GNOME Foundation.
 
 **Last updated**: 2026-12-01
