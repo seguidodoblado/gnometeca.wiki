@@ -11,8 +11,11 @@
 | `~/.local/share/comic-identify/library.db` | Your collection's index (My Collection) |
 | `~/.local/share/comic-identify/handbook.json` | Index of your Official Handbook and chosen entries |
 | `~/.local/share/comic-identify/handbook-es.json` | Translations and corrections of those entries |
-| `~/.local/share/comic-identify/rpg.json` | Index of your role-playing books |
+| `~/.local/share/comic-identify/rpg.json` | Index of your role-playing books, with the entries corrected in the workshop |
 | `~/.local/share/comic-identify/rpg-es.json` | Translations and corrections of those entries |
+| `~/.local/share/comic-identify/rpg-images/` | Your pictures for the role-playing entries |
+| `~/.local/share/comic-identify/records.db` | What was already read from your books' entries (can be deleted: it is read again) |
+| `~/.local/share/comic-identify/comicvine.db`, `comicvine.json` and `comicvine-es.json` | ComicVine characters looked up (one-month cache), the one you chose and its translations |
 | `~/.local/share/comic-identify/renames.log` | Rename log (for undo) |
 | `~/.local/share/comic-identify/metadata.log` | Metadata write log (for undo) |
 | `~/.local/share/comic-identify/gcstar.log` | GCstar transfer log (for undo) |
@@ -85,6 +88,13 @@ src/comic_identify/
 ├── glossary.py        # Handbook sections and values already in Spanish
 ├── rpg.py             # Your TSR Gamer's Handbooks as a character source
 ├── rpgindex.py        # Reads the "Contents" page of a Gamer's Handbook
+├── rpgtables.py       # Multi-column ability tables (Thor), from the words of the whole page
+├── rpgfixes.py        # Role-playing entries corrected by hand, stored inside rpg.json
+├── rpgimages.py       # Your pictures for those entries (rpg-images/ folder)
+├── rpgworkshop.py     # Entry workshop logic: state of each entry, moving between characters
+├── readcache.py       # What was already read from the entries (records.db): no repeated OCR
+├── cvcharacters.py    # ComicVine characters: search, record in sections and chunks to translate
+├── pagelayout.py      # Page window maths: stacking, centring and zoom
 ├── rpgrecord.py       # Text of a TSR entry: abilities, data and texts
 ├── sources.py         # Search websites and stores
 │
@@ -137,6 +147,11 @@ src/comic_identify/
     ├── handbook.py    # Your Official Handbook: Settings and its tab
     ├── rpgpanel.py    # TSR books: Settings and "Role-playing game" tab
     ├── rpgrecordview.py # Role-playing record: tables, translation and corrections
+    ├── rpgmedia.py    # Character picture and page thumbnail, at the top of the record
+    ├── pageviewer.py  # Large pages window: wheel to move, Shift + wheel to zoom
+    ├── taller.py      # Entry workshop: list, per-character panels, sliders, pictures and translation
+    ├── workshop.py    # How the workshop opens from the main window
+    ├── cvpanel.py     # ComicVine characters: tab, list to choose from and translation
     ├── rpgchart.py    # Star chart of the abilities
     ├── uatu.py        # Conversation panel with the assistant
     ├── chatapps.py    # "Ask in chat" menu and copy bar

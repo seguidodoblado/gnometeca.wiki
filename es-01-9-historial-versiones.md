@@ -8,7 +8,8 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 ## En desarrollo (sin publicar)
 
 Paneles propios para Universo Marvel, Tebeosfera, GCD y tus archivos; fichas de personajes (Universo Marvel,
-Wikipedia, tu Official Handbook y tus libros del juego de rol de TSR) con buscador; asistente en un panel propio,
+Wikipedia, ComicVine, tu Official Handbook y tus libros del juego de rol de TSR) con buscador; taller de fichas del
+juego de rol (correcciones a mano, formas, imágenes, traducción, caché de lectura); asistente en un panel propio,
 solo con OpenCode; y Ajustes y la pestaña «Identificar» reorganizados.
 
 ## Hitos principales

@@ -8,7 +8,8 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 ## In development (unreleased)
 
 Native panels for Universo Marvel, Tebeosfera, GCD and your files; character pages (Universo Marvel, Wikipedia, your
-Official Handbook and your TSR role-playing books) with search; the assistant in its own panel, OpenCode only; and a
+ComicVine, your Official Handbook and your TSR role-playing books) with search; an entry workshop for the
+role-playing game (manual corrections, forms, pictures, translation, read cache); the assistant in its own panel, OpenCode only; and a
 reorganized Settings and "Identify" tab.
 
 ## Main milestones

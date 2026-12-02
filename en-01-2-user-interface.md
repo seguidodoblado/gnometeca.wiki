@@ -45,7 +45,21 @@ sources:
 - **Official Handbook** (yours): the character plate, the data pages and, below, the record in tables; flags to
   switch between translation and original, and **Edit**.
 - **Role-playing game** (your TSR books): the pages on top, then a star chart of the seven abilities, tables with
-  rank names, the Health and Karma check and the text sections.
+  rank names (colour-coded by rank), the Health and Karma check and the text sections. If the character has several
+  forms, a picker switches between them and you can compare them. At the top, your picture and the thumbnail of the
+  pages, which opens all of them in a large window (wheel to move, Shift + wheel to zoom). **Edit in the workshop**
+  opens that entry in the entry workshop.
+- **ComicVine**: the ComicVine character, in sections, with its history; translated with your assistant only when you
+  ask, and the original is always one click away.
+
+The source bar is centred: the web sources first (Universo Marvel, Wikipedia, ComicVine) and, after a line, your books
+(Handbook and role-playing game).
+
+**Entry workshop** (Settings → "Entry workshop…", or "Edit in the workshop" on an entry): lists every TSR entry with
+filters and status marks, with the pages beside it and one panel per character and form. Abilities (with sliders and a
+live chart), data and texts are corrected by hand, English and Spanish side by side, and a picture is attached to each
+form. "Translate what is missing" uses the assistant; "Review all" goes through them in parallel. What you save is
+inserted into the official `rpg.json` (no second file), and can be exported to a ZIP and imported.
 
 **Characters** opens a search that looks, offline, in the saved Universo Marvel character index, your Handbook and
 your role-playing books, with icons showing where each one is. It works with no comic open.

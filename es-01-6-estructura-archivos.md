@@ -11,8 +11,11 @@
 | `~/.local/share/comic-identify/library.db` | Índice de tu colección (Mi colección) |
 | `~/.local/share/comic-identify/handbook.json` | Índice de tu Official Handbook y fichas elegidas |
 | `~/.local/share/comic-identify/handbook-es.json` | Traducciones y correcciones de esas fichas |
-| `~/.local/share/comic-identify/rpg.json` | Índice de tus libros del juego de rol |
+| `~/.local/share/comic-identify/rpg.json` | Índice de tus libros del juego de rol, con las fichas corregidas en el taller |
 | `~/.local/share/comic-identify/rpg-es.json` | Traducciones y correcciones de esas fichas |
+| `~/.local/share/comic-identify/rpg-images/` | Tus imágenes de las fichas del juego de rol |
+| `~/.local/share/comic-identify/records.db` | Lo ya leído de las fichas de tus libros (se puede borrar: se vuelve a leer) |
+| `~/.local/share/comic-identify/comicvine.db`, `comicvine.json` y `comicvine-es.json` | Personajes de ComicVine consultados (caché de un mes), el que elegiste y sus traducciones |
 | `~/.local/share/comic-identify/renames.log` | Registro de renombrados (para deshacer) |
 | `~/.local/share/comic-identify/metadata.log` | Registro de escrituras de metadatos (para deshacer) |
 | `~/.local/share/comic-identify/gcstar.log` | Registro de transferencias a GCstar (para deshacer) |
@@ -32,7 +35,7 @@ de palabras (ya que Tebeosfera, antes de consultar una ficha, solo da el trozo d
 
 ## Copias de seguridad
 
-Cada copia es un `.zip` con los índices (colección, GCD, Universo Marvel, Tebeosfera, Handbook y juego de rol, con sus traducciones y correcciones; no los libros), los ajustes y los registros
+Cada copia es un `.zip` con los índices (colección, GCD, Universo Marvel, Tebeosfera, Handbook y juego de rol, con sus traducciones, correcciones e imágenes, y los personajes de ComicVine que elegiste; no los libros ni la lectura de las fichas, que se rehace), los ajustes y los registros
 de deshacer, más un manifiesto con el SHA-256 de cada archivo. Se elige la carpeta destino en **Ajustes**. El
 `.gcs` de GCstar y los propios cómics **no** forman parte de la copia.
 
@@ -85,6 +88,13 @@ src/comic_identify/
 ├── glossary.py        # Apartados y valores del Handbook ya en español
 ├── rpg.py             # Tus Gamer's Handbook de TSR como fuente de personajes
 ├── rpgindex.py        # Lee la hoja «Contents» de un Gamer's Handbook
+├── rpgtables.py       # Tablas de características con varias columnas (Thor), a partir de las palabras de la página
+├── rpgfixes.py        # Fichas del juego de rol corregidas a mano, dentro de rpg.json
+├── rpgimages.py       # Tus imágenes para esas fichas (carpeta rpg-images/)
+├── rpgworkshop.py     # Lógica del taller de fichas: estado de cada ficha, mover entre personajes
+├── readcache.py       # Lo ya leído de las fichas (records.db): no repite el OCR
+├── cvcharacters.py    # Personajes de ComicVine: búsqueda, ficha en apartados y trozos a traducir
+├── pagelayout.py      # Cuentas de la ventana de páginas: apilado, centrado y zoom
 ├── rpgrecord.py       # Texto de una ficha de TSR: características, datos y textos
 ├── sources.py         # Webs de búsqueda y tiendas
 │
@@ -137,6 +147,11 @@ src/comic_identify/
     ├── handbook.py    # Tu Official Handbook: Ajustes y su pestaña
     ├── rpgpanel.py    # Libros de TSR: Ajustes y pestaña «Juego de rol»
     ├── rpgrecordview.py # Ficha del juego de rol: tablas, traducción y correcciones
+    ├── rpgmedia.py    # Imagen del personaje y miniatura de las páginas, en la cabecera de la ficha
+    ├── pageviewer.py  # Ventana grande de páginas: rueda para moverse, Mayús + rueda para el zoom
+    ├── taller.py      # Taller de fichas: lista, paneles por personaje, sliders, imágenes y traducción
+    ├── workshop.py    # Cómo se abre el taller desde la ventana principal
+    ├── cvpanel.py     # Personajes de ComicVine: pestaña, lista para elegir y traducción
     ├── rpgchart.py    # Gráfico de estrella de las características
     ├── uatu.py        # Panel de conversación con el asistente
     ├── chatapps.py    # Menú «Preguntar en el chat» y barra de copia

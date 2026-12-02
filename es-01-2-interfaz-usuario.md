@@ -47,7 +47,21 @@ entre las fuentes disponibles:
 - **Official Handbook** (el tuyo): la lámina, las páginas de datos y, debajo, la ficha en tablas; banderas para
   alternar traducción y original, y **Editar**.
 - **Juego de rol** (tus libros de TSR): las páginas arriba, y después el gráfico de estrella de las siete
-  características, las tablas con el nombre de cada rango, la comprobación de salud y karma y los textos.
+  características (con el color de cada rango), las tablas con el nombre de cada rango, la comprobación de salud y
+  karma y los textos. Si el personaje tiene varias formas, un selector las alterna y puedes compararlas. Arriba, tu
+  imagen y la miniatura de las páginas, que abre todas en una ventana grande (rueda para moverse, Mayús + rueda
+  para el zoom). **Editar en el taller** abre esa ficha en el taller de fichas.
+- **ComicVine**: el personaje de ComicVine, en apartados, con la historia; se traduce con tu asistente, solo cuando lo
+  pides, y el original está siempre a un clic.
+
+La barra de fuentes va centrada: primero las webs (Universo Marvel, Wikipedia, ComicVine) y, tras una línea, tus libros
+(Handbook y juego de rol).
+
+**Taller de fichas** (Ajustes → «Taller de fichas…», o «Editar en el taller» en una ficha): lista todas las fichas de
+TSR con filtros y marcas de estado, con las páginas al lado y un panel por personaje y por forma. Se corrigen a mano
+las características (con deslizadores y el gráfico en vivo), los datos y los textos, en inglés y en español lado a lado,
+y se asocia una imagen a cada forma. «Traducir lo que falta» usa el asistente; «Revisar todas» repasa en paralelo. Lo
+que guardas se inserta en el `rpg.json` oficial (sin segundo fichero), y se puede exportar a ZIP e importar.
 
 **Personajes** abre un buscador que mira, sin internet, en el índice de personajes de Universo Marvel guardado, tu
 Handbook y tus libros del juego de rol, y marca con iconos dónde está cada uno. Funciona sin ningún cómic abierto.
