@@ -35,7 +35,8 @@ or see the website in the panel (needs `gir1.2-webkit-6.0`). Browsing the websit
 shows **Use this record**; on GCD, if that number isn't in the local index, its public API is queried (no cover).
 The panel adapts to screen width (420 px minimum) and the window never grows past the screen size nor resizes while
 maximized. The dividers of the cover column and of the panel can be dragged to widen them at the expense of the
-centre; the width you leave is remembered per kind of panel.
+centre (which keeps a minimum width); the width you leave is remembered per kind of panel. A button in the header
+makes the panel **take the centre too**, leaving the cover column: handy to work with a character or the assistant.
 
 ## Character pages
 
@@ -48,16 +49,18 @@ sources:
 - **Role-playing game** (your TSR books): the pages on top, then a star chart of the seven abilities, tables with
   rank names (colour-coded by rank), the Health and Karma check and the text sections. If the character has several
   forms, a picker switches between them and you can compare them. At the top, your picture and the thumbnail of the
-  pages, which opens all of them in a large window (wheel to move, Shift + wheel to zoom); under the picture, three
-  small icons: change it, remove it and **edit in the workshop**, which opens that entry in the entry workshop.
+  pages, which opens all of them in a large window (wheel to move, Shift + wheel to zoom); under the picture, small
+  icons: change it, **extract one from the PDF**, crop or retouch the current one, remove it and **edit in the
+  workshop**, which opens that entry in the entry workshop. A known record shows at once; only the first time does the
+  PDF have to be read.
   "Abilities" and "Personal data" fold like the other sections, and what you open or close is remembered when the
   record is redrawn. The sums sentence is green when they match and in the warning colour when they do not. The ⓘ
-  button at the chart's corner unfolds the scale of values, with the 16 levels (from Feeble to Class 5000) and their
-  colours, without moving the table.
+  button at the chart's corner opens a window with how Health and Karma are calculated and the scale of values: the 16
+  levels (from Feeble to Class 5000), with their colour, code and English word.
 - **ComicVine**: the ComicVine character, in sections, with its history; translated with your assistant only when you
   ask, and the original is always one click away.
 
-**Edit** appears in the Handbook and role-playing records, with the original (🇺🇸) and with the translation (🇪🇸):
+**Edit** (a round button beside the flags, next to the «文A» translate one) appears in the Handbook and role-playing records, with the original (🇺🇸) and with the translation (🇪🇸):
 with the original you correct what was read from the book, without going through the workshop, and only what changes
 is stored; with the translation you correct the Spanish and set the **name in Spanish**, shown on top with the
 book's name below. The automatic translation starts from the already corrected English and your Spanish
@@ -69,9 +72,17 @@ The source bar is centred: the web sources first (Universo Marvel, Wikipedia, Co
 **Entry workshop** (Settings → "Entry workshop…", or "Edit in the workshop" on an entry): lists every TSR entry with
 filters and status marks, with the pages beside it and one panel per character and form. Abilities and resources (with sliders and a
 live chart), health and karma (calculated by themselves from the abilities unless you type an exception),
-popularity (a number that goes up and down, negative for villains), data and texts are corrected by hand, English and Spanish side by side, and a picture is attached to each
-form. "Translate what is missing" uses the assistant; "Review all" goes through them in parallel. What you save is
-inserted into the official `rpg.json` (no second file), and can be exported to a ZIP and imported.
+popularity (a number that goes up and down, negative for villains), data and texts are corrected by hand, English and Spanish side by side, and a picture is attached to each form. Every character has its **name in Spanish** (the same one set with «Edit» on
+the record), the list shows it and the search finds it in either language, ignoring accents. The window can be
+maximised. "Translate what is missing" uses the assistant; "Review all" goes through them in parallel. What you save is
+inserted into the official `rpg.json` (no second file), and can be exported to a ZIP and imported (without the Spanish
+names, which are stored with the translations).
+
+**Extracting, cropping and retouching pictures**: drag a rectangle over the figure on the PDF pages, or open a
+picture of your own. "Remove the background" erases the paper touching the edge and keeps the inside of the figure;
+what was already transparent is respected. "Retouch by hand" opens the crop with zoom and a brush to erase or
+restore, with a "White only" option and undo (Ctrl+Z). Your file is not touched: the result is saved as a new WebP
+picture.
 
 **Characters** opens a search that looks, offline, in the saved Universo Marvel character index, your Handbook and
 your role-playing books, with icons showing where each one is. It works with no comic open.
@@ -92,7 +103,7 @@ isolated files that seem to belong to a different series.
 A sidebar with six sections: **General** (theme and language), **Data sources** (ComicVine, GCD, Universo
 Marvel and Tebeosfera indexes, your Handbook, your role-playing books and Wikipedia), **Assistant** (name, icon,
 personality, panel background, message, models and the **Test** button), **Collection** (GCstar and undo),
-**Backups** and **Credits** (with "About…"). The full explanation of each box is behind its ⓘ button.
+**Backups** (with the clean-up of unused pictures and their conversion to WebP) and **Credits** (with "About…"). The full explanation of each box is behind its ⓘ button.
 
 ## Light, dark and system themes
 

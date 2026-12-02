@@ -37,7 +37,9 @@ se puede reintentar o ver la web en el panel (necesita `gir1.2-webkit-6.0`). Al 
 otro ejemplar aparece **Usar esta ficha**; en GCD, si ese número no está en el índice local, se consulta su API
 pública (sin portada). El panel se adapta al ancho de la pantalla (mínimo 420 px) y la ventana no crece más que la
 pantalla ni cambia de tamaño si está maximizada. Los divisores de la columna de la portada y del panel se arrastran
-para ensancharlos a costa del centro; el ancho que dejas se recuerda por tipo de panel.
+para ensancharlos a costa del centro (que conserva un mínimo); el ancho que dejas se recuerda por tipo de panel.
+Un botón de la cabecera hace que el panel **ocupe también el centro**, dejando la columna de la portada: sirve para
+trabajar con un personaje o con el asistente.
 
 ## Fichas de personajes
 
@@ -51,15 +53,16 @@ entre las fuentes disponibles:
   características (con el color de cada rango), las tablas con el nombre de cada rango, la comprobación de salud y
   karma y los textos. Si el personaje tiene varias formas, un selector las alterna y puedes compararlas. Arriba, tu
   imagen y la miniatura de las páginas, que abre todas en una ventana grande (rueda para moverse, Mayús + rueda
-  para el zoom); debajo de la imagen, tres iconos pequeños: cambiarla, quitarla y **editar en el taller**, que abre
-  esa ficha en el taller de fichas. «Características» y «Datos personales» se pliegan como el resto de apartados, y lo
+  para el zoom); debajo de la imagen, iconos pequeños: cambiarla, **extraer una del PDF**, recortar o retocar la que
+  hay, quitarla y **editar en el taller**, que abre esa ficha en el taller de fichas. Una ficha ya conocida sale al
+  momento; solo la primera vez hay que leer el PDF. «Características» y «Datos personales» se pliegan como el resto de apartados, y lo
   que abres o cierras se recuerda al redibujar. La frase de las sumas sale en verde si cuadran y en el color de aviso
-  si no. El botón ⓘ de la esquina del gráfico despliega la escala de valores, con los 16 niveles (de Endeble a Class
-  5000) y su color, sin mover la tabla.
+  si no. El botón ⓘ de la esquina del gráfico abre una ventana con cómo se calculan la salud y el
+  karma y la escala de valores: los 16 niveles (de Endeble a Class 5000), con su color, su sigla y la palabra inglesa.
 - **ComicVine**: el personaje de ComicVine, en apartados, con la historia; se traduce con tu asistente, solo cuando lo
   pides, y el original está siempre a un clic.
 
-**Editar** sale en las fichas del Handbook y del juego de rol, con el original (🇺🇸) y con la traducción (🇪🇸): con el
+**Editar** (un botón redondo junto a las banderas, con el de traducir «文A») sale en las fichas del Handbook y del juego de rol, con el original (🇺🇸) y con la traducción (🇪🇸): con el
 original corriges lo leído del libro, sin pasar por el taller, y se guarda solo lo que cambia; con la traducción
 corriges el español y pones el **nombre en español**, que sale arriba con el del libro debajo. La traducción
 automática parte del inglés ya corregido y tus correcciones en español no se pierden. «Quitar mis correcciones»
@@ -73,8 +76,17 @@ TSR con filtros y marcas de estado, con las páginas al lado y un panel por pers
 las características y los recursos (con deslizadores y el gráfico en vivo), la salud y el karma (que se calculan solos
 con las características, salvo que escribas una excepción), la popularidad (un número que sube y baja, y es negativo
 para los villanos), los datos y los textos, en inglés y en español lado a lado,
-y se asocia una imagen a cada forma. «Traducir lo que falta» usa el asistente; «Revisar todas» repasa en paralelo. Lo
-que guardas se inserta en el `rpg.json` oficial (sin segundo fichero), y se puede exportar a ZIP e importar.
+y se asocia una imagen a cada forma. Cada personaje tiene su **nombre en español** (el mismo que se pone con
+«Editar» en la ficha), la lista lo muestra y la búsqueda encuentra en los dos idiomas, sin importar acentos. La
+ventana se puede maximizar. «Traducir lo que falta» usa el asistente; «Revisar todas» repasa en paralelo. Lo
+que guardas se inserta en el `rpg.json` oficial (sin segundo fichero), y se puede exportar a ZIP e importar (sin los
+nombres en español, que van con las traducciones).
+
+**Extraer, recortar y retocar imágenes**: se arrastra un rectángulo sobre la figura en las páginas del PDF, o se
+abre una imagen tuya. «Quitar el fondo» borra el papel que toca el borde y conserva el interior de la figura; lo que
+ya era transparente se respeta. «Retocar a mano» abre el recorte con zoom y un pincel para borrar o recuperar, con
+la opción «Solo blanco» y «Deshacer» (Ctrl+Z). Tu archivo no se toca: el resultado se guarda como una imagen nueva,
+en WebP.
 
 **Personajes** abre un buscador que mira, sin internet, en el índice de personajes de Universo Marvel guardado, tu
 Handbook y tus libros del juego de rol, y marca con iconos dónde está cada uno. Funciona sin ningún cómic abierto.
@@ -95,7 +107,7 @@ Marca los archivos aislados que parecen de otra serie.
 Un menú lateral con seis secciones: **General** (tema e idioma), **Fuentes de datos** (ComicVine, GCD,
 índices de Universo Marvel y Tebeosfera, tu Handbook, tus libros del juego de rol y Wikipedia), **Asistente**
 (nombre, icono, personalidad, fondo del panel, mensaje, modelos y el botón **Probar**), **Colección** (GCstar y
-deshacer), **Copias de seguridad** y **Créditos** (con «Acerca de…»). La explicación completa de cada recuadro está tras su botón ⓘ.
+deshacer), **Copias de seguridad** (con la limpieza de imágenes sin usar y su paso a WebP) y **Créditos** (con «Acerca de…»). La explicación completa de cada recuadro está tras su botón ⓘ.
 
 ## Temas claro, oscuro y del sistema
 

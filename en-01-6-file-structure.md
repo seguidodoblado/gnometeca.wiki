@@ -15,7 +15,7 @@ The application used to be called Comic Identify. The first time it starts under
 | `~/.local/share/gnometeca/handbook-es.json` | Translations, corrections, English corrections and Spanish names of those entries |
 | `~/.local/share/gnometeca/rpg.json` | Index of your role-playing books, with the entries corrected in the workshop |
 | `~/.local/share/gnometeca/rpg-es.json` | Translations, corrections, English corrections and Spanish names of those entries |
-| `~/.local/share/gnometeca/rpg-images/` | Your pictures for the role-playing entries |
+| `~/.local/share/gnometeca/rpg-images/` | Your pictures for the role-playing entries (WebP) |
 | `~/.local/share/gnometeca/records.db` | What was already read from your books' entries (can be deleted: it is read again) |
 | `~/.local/share/gnometeca/comicvine.db`, `comicvine.json` and `comicvine-es.json` | ComicVine characters looked up (one-month cache), the one you chose and its translations |
 | `~/.local/share/gnometeca/renames.log` | Rename log (for undo) |
@@ -23,6 +23,7 @@ The application used to be called Comic Identify. The first time it starts under
 | `~/.local/share/gnometeca/gcstar.log` | GCstar transfer log (for undo) |
 | `~/.cache/gnometeca/logos` | Downloaded publisher logos |
 | `~/.cache/gnometeca/icons` | Website icons (dropdown and credits) |
+| `~/.cache/gnometeca/miniaturas` | Thumbnails of the entries' pages (rebuilt when needed) |
 | `~/.cache/gnometeca/ai` | AI assistant working folder (only the cover) |
 | `~/.cache/gnometeca/webkit` and `~/.local/share/gnometeca/webkit` | WebKit panel cache and cookies (no persistent cookies except GCD's `cf_clearance`, kept in memory) |
 | `~/.local/share/gnometeca/logos` | User-supplied publisher logos |
@@ -38,7 +39,9 @@ Tebeosfera, before a record is fetched, only gives the publisher fragment from i
 ## Backups
 
 Each backup is a `.zip` with the indexes (collection, GCD, Universo Marvel, Tebeosfera, Handbook and role-playing, with their translations and corrections; not the books), settings and undo logs,
-plus a manifest with each file's SHA-256. The destination folder is chosen in **Settings**. GCstar's `.gcs` file
+plus a manifest with each file's SHA-256. Of your pictures, those used by an entry are included. The destination
+folder is chosen in **Settings**. On closing, an automatic one is made only if something changed (the window
+disappears and the backup finishes behind) and the latest 5 are kept by default; manual ones are never deleted. GCstar's `.gcs` file
 and the comics themselves are **not** part of the backup.
 
 ## Files installed by the package
@@ -95,6 +98,9 @@ src/gnometeca/
 ├── rpgimages.py       # Your pictures for those entries (rpg-images/ folder)
 ├── rpgworkshop.py     # Entry workshop logic: state of each entry, moving between characters
 ├── readcache.py       # What was already read from the entries (records.db): no repeated OCR
+├── thumbs.py          # Page thumbnails, kept in the cache
+├── imagecut.py        # Cropping a picture and removing its background (no UI)
+├── retouch.py         # Retouching a crop by hand: brush and undo (no UI)
 ├── cvcharacters.py    # ComicVine characters: search, record in sections and chunks to translate
 ├── pagelayout.py      # Page window maths: stacking, centring and zoom
 ├── rpgrecord.py       # Text of a TSR entry: abilities, data and texts
@@ -122,7 +128,7 @@ src/gnometeca/
 │   # ── Resources
 ├── assets/
 │   ├── gnometeca.svg   # Application icon
-│   └── icons/               # Own symbolic icons (GCstar, Handbook, role-playing, Uatu)
+│   └── icons/               # Own symbolic icons (GCstar, Handbook, role-playing, Uatu, translate)
 │
 │   # ── Language (i18n/ package)
 ├── i18n/
@@ -151,6 +157,8 @@ src/gnometeca/
     ├── rpgpanel.py    # TSR books: Settings and "Role-playing game" tab
     ├── rpgrecordview.py # Role-playing record: tables, translation and corrections
     ├── rpgmedia.py    # Character picture and page thumbnail, at the top of the record
+    ├── extractor.py   # Extracting, cropping and retouching an entry's picture
+    ├── retouchview.py # The retouch canvas, with zoom and brush
     ├── pageviewer.py  # Large pages window: wheel to move, Shift + wheel to zoom
     ├── taller.py      # Entry workshop: list, per-character panels, sliders, pictures and translation
     ├── workshop.py    # How the workshop opens from the main window

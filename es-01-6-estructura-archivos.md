@@ -15,7 +15,7 @@ La aplicación se llamaba antes Comic Identify. La primera vez que arranca con e
 | `~/.local/share/gnometeca/handbook-es.json` | Traducciones, correcciones, correcciones del inglés y nombres en español de esas fichas |
 | `~/.local/share/gnometeca/rpg.json` | Índice de tus libros del juego de rol, con las fichas corregidas en el taller |
 | `~/.local/share/gnometeca/rpg-es.json` | Traducciones, correcciones, correcciones del inglés y nombres en español de esas fichas |
-| `~/.local/share/gnometeca/rpg-images/` | Tus imágenes de las fichas del juego de rol |
+| `~/.local/share/gnometeca/rpg-images/` | Tus imágenes de las fichas del juego de rol (WebP) |
 | `~/.local/share/gnometeca/records.db` | Lo ya leído de las fichas de tus libros (se puede borrar: se vuelve a leer) |
 | `~/.local/share/gnometeca/comicvine.db`, `comicvine.json` y `comicvine-es.json` | Personajes de ComicVine consultados (caché de un mes), el que elegiste y sus traducciones |
 | `~/.local/share/gnometeca/renames.log` | Registro de renombrados (para deshacer) |
@@ -23,6 +23,7 @@ La aplicación se llamaba antes Comic Identify. La primera vez que arranca con e
 | `~/.local/share/gnometeca/gcstar.log` | Registro de transferencias a GCstar (para deshacer) |
 | `~/.cache/gnometeca/logos` | Logotipos de editoriales descargados |
 | `~/.cache/gnometeca/icons` | Iconos de las webs (desplegable y créditos) |
+| `~/.cache/gnometeca/miniaturas` | Miniaturas de las páginas de las fichas (se rehacen solas) |
 | `~/.cache/gnometeca/ai` | Carpeta de trabajo del asistente de IA (solo la portada) |
 | `~/.cache/gnometeca/webkit` y `~/.local/share/gnometeca/webkit` | Caché y cookies del panel WebKit (sin cookies persistentes salvo `cf_clearance` de GCD, en memoria) |
 | `~/.local/share/gnometeca/logos` | Logotipos de editorial que añade el propio usuario |
@@ -38,7 +39,9 @@ de palabras (ya que Tebeosfera, antes de consultar una ficha, solo da el trozo d
 ## Copias de seguridad
 
 Cada copia es un `.zip` con los índices (colección, GCD, Universo Marvel, Tebeosfera, Handbook y juego de rol, con sus traducciones, correcciones e imágenes, y los personajes de ComicVine que elegiste; no los libros ni la lectura de las fichas, que se rehace), los ajustes y los registros
-de deshacer, más un manifiesto con el SHA-256 de cada archivo. Se elige la carpeta destino en **Ajustes**. El
+de deshacer, más un manifiesto con el SHA-256 de cada archivo. De tus imágenes van las que usa alguna ficha. Se
+elige la carpeta destino en **Ajustes**. Al cerrar se hace una automática solo si algo ha cambiado (la ventana
+desaparece y la copia termina por detrás) y se conservan las 5 últimas de serie; las manuales no se borran solas. El
 `.gcs` de GCstar y los propios cómics **no** forman parte de la copia.
 
 ## Archivos instalados por el paquete
@@ -95,6 +98,9 @@ src/gnometeca/
 ├── rpgimages.py       # Tus imágenes para esas fichas (carpeta rpg-images/)
 ├── rpgworkshop.py     # Lógica del taller de fichas: estado de cada ficha, mover entre personajes
 ├── readcache.py       # Lo ya leído de las fichas (records.db): no repite el OCR
+├── thumbs.py          # Miniaturas de las páginas, guardadas en la caché
+├── imagecut.py        # Recortar una imagen y quitarle el fondo (sin interfaz)
+├── retouch.py         # Retocar a mano un recorte: pincel y deshacer (sin interfaz)
 ├── cvcharacters.py    # Personajes de ComicVine: búsqueda, ficha en apartados y trozos a traducir
 ├── pagelayout.py      # Cuentas de la ventana de páginas: apilado, centrado y zoom
 ├── rpgrecord.py       # Texto de una ficha de TSR: características, datos y textos
@@ -122,7 +128,7 @@ src/gnometeca/
 │   # ── Recursos
 ├── assets/
 │   ├── gnometeca.svg   # Icono de la aplicación
-│   └── icons/               # Iconos simbólicos propios (GCstar, Handbook, juego de rol, Uatu)
+│   └── icons/               # Iconos simbólicos propios (GCstar, Handbook, juego de rol, Uatu, traducir)
 │
 │   # ── Idioma (paquete i18n/)
 ├── i18n/
@@ -151,6 +157,8 @@ src/gnometeca/
     ├── rpgpanel.py    # Libros de TSR: Ajustes y pestaña «Juego de rol»
     ├── rpgrecordview.py # Ficha del juego de rol: tablas, traducción y correcciones
     ├── rpgmedia.py    # Imagen del personaje y miniatura de las páginas, en la cabecera de la ficha
+    ├── extractor.py   # Extraer, recortar y retocar la imagen de una ficha
+    ├── retouchview.py # El lienzo del retoque, con zoom y pincel
     ├── pageviewer.py  # Ventana grande de páginas: rueda para moverse, Mayús + rueda para el zoom
     ├── taller.py      # Taller de fichas: lista, paneles por personaje, sliders, imágenes y traducción
     ├── workshop.py    # Cómo se abre el taller desde la ventana principal
