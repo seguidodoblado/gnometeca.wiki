@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 1.0.0 (2026-12-02)
+## Versión actual: 1.1.0 (2026-12-02)
 
 ## Hitos principales
 
@@ -59,5 +59,9 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   fichas del juego de rol (correcciones a mano, formas, imágenes, traducción, caché de lectura); el nombre del personaje en
   español y la corrección del inglés desde la ficha; paneles que se ensanchan arrastrando; el asistente en un panel propio,
   solo con OpenCode; y Ajustes y la pestaña «Identificar» reorganizados.
+- **1.1.0** — Extraer la imagen de un personaje del PDF de tu libro o de una imagen tuya, con retoque a mano; las imágenes
+  se guardan en WebP y las que sobran se pueden mandar a la papelera; nombres en español en el taller y búsqueda en los dos
+  idiomas; el panel derecho puede ocupar todo el centro y el taller se maximiza; fichas conocidas al momento; cierre rápido y
+  copias de seguridad solo con las imágenes en uso (5 automáticas).
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

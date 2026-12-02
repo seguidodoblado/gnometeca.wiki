@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.0.0 (2026-12-02)
+## Current version: 1.1.0 (2026-12-02)
 
 ## Main milestones
 
@@ -60,5 +60,9 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   role-playing game (manual corrections, forms, pictures, translation, read cache); the character's name in Spanish and
   English corrections from the record itself; panels that widen by dragging; the assistant in its own panel, OpenCode only;
   and a reorganized Settings and "Identify" tab.
+- **1.1.0** — Extract a character picture from your book's PDF or from your own image, with manual retouching; pictures are
+  stored as WebP and unused ones can be moved to the trash; Spanish names in the workshop and search in both languages; the
+  right panel can take the whole centre and the workshop can be maximized; known records appear at once; fast close and
+  backups holding only the pictures in use (5 automatic copies).
 
 See also: [Troubleshooting](en-01-7-troubleshooting).
