@@ -52,7 +52,7 @@ and the comics themselves are **not** part of the backup.
 | `/usr/share/man/man1/gnometeca.1.gz` and `/usr/share/man/es/man1/gnometeca.1.gz` | Manual page, in English and Spanish |
 | `/usr/share/doc/gnometeca/` | `copyright` and `changelog.Debian.gz` |
 
-Up to 0.41.1 the application was installed in `/opt/gnometeca`.
+Up to 0.41.1 the application was installed in `/opt/comic-identify`.
 
 ## Source code (repository)
 

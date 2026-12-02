@@ -52,7 +52,7 @@ de deshacer, más un manifiesto con el SHA-256 de cada archivo. Se elige la carp
 | `/usr/share/man/man1/gnometeca.1.gz` y `/usr/share/man/es/man1/gnometeca.1.gz` | Página de manual, en inglés y en español |
 | `/usr/share/doc/gnometeca/` | `copyright` y `changelog.Debian.gz` |
 
-Hasta la 0.41.1 la aplicación se instalaba en `/opt/gnometeca`.
+Hasta la 0.41.1 la aplicación se instalaba en `/opt/comic-identify`.
 
 ## Código fuente (repositorio)
 
