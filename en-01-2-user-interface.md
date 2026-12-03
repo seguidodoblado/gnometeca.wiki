@@ -90,7 +90,7 @@ filters and status marks, with the pages beside it and one panel per character a
 live chart), health and karma (calculated by themselves from the abilities unless you type an exception),
 popularity (a number that goes up and down, negative for villains), data and texts are corrected by hand, English and Spanish side by side, and a picture is attached to each form. Every character has its **name in Spanish** (the same one set with «Edit» on
 the record), the list shows it and the search finds it in either language, ignoring accents. The window can be
-maximised. "Translate what is missing" uses the assistant; "Review all" goes through them in parallel. What you save is
+maximised. "Translate what is missing" uses Google (or your assistant); "Review all" goes through them in parallel. What you save is
 inserted into the official `rpg.json` (no second file), and can be exported to a ZIP and imported (without the Spanish
 names, which are stored with the translations).
 
