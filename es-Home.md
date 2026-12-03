@@ -84,4 +84,4 @@ Consulta [Historial de versiones](es-01-9-historial-versiones) o el `CHANGELOG.m
 
 Gnometeca es un proyecto independiente: no está afiliado ni respaldado por el Proyecto GNOME ni por la Fundación GNOME.
 
-**Última actualización**: 2026-12-02
+**Última actualización**: 2026-12-03

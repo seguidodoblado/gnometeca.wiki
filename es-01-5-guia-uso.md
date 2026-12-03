@@ -63,16 +63,20 @@ El botón **Buscar fuera** tiene dos pestañas y una casilla común para añadir
 1. Pulsa un nombre en una ficha, o **Personajes** para buscarlo por escrito.
 2. Cambia de fuente con los iconos de la barra. Handbook y Juego de rol solo se abren solos si el nombre coincide;
    si no, eliges la ficha y se recuerda.
-3. Con la aplicación en español puedes pulsar **Traducir con Uatu** (o el nombre que le hayas puesto) y alternar con
-   el original mediante las banderas.
+3. Con la aplicación en español puedes pulsar **Traducir** («文A», con Google o tu asistente) y alternar con el original
+   mediante las banderas.
 4. Compara con las páginas y corrige lo que haga falta con **Editar**, tanto en el original (🇺🇸) como en la traducción
-   (🇪🇸), donde además puedes poner el **nombre en español**; «Quitar mis correcciones» lo deshace.
+   (🇪🇸), donde además puedes poner el **nombre en español**; **Restablecer** lo deja como se leyó.
+5. En una ficha de rol, pulsa **+** bajo un poder para añadirle datos, defensas, imagen o una mejora; **Rellenar desde
+   el texto** propone lo que lee en el libro, para que lo revises. Para un vehículo, **+ Vehículo**.
+6. Al abrir **Personajes**, lo escrito en «Identificar» aparece como sugerencia.
 
 ## Asistente de IA
 
 Para los cómics que ninguna fuente reconoce, **Preguntar a Uatu** abre el panel de conversación con tu OpenCode y
 le envía el mensaje (editable en Ajustes) y la portada; puede buscar en la web si tu configuración se lo permite.
-En Ajustes puedes darle otro nombre, una imagen como icono, una personalidad y un fondo para el panel.
+En Ajustes puedes darle otro nombre, una imagen como icono, una personalidad, un saludo y un fondo para el panel, y
+guardarlo todo como **plantilla**. «Importar» admite un «…_personalidad.txt», su «…_avatar» o los dos.
 
 La flecha de al lado ofrece **Preguntar en Claude** o **en ChatGPT** si tienes sus aplicaciones de escritorio: se
 abre un chat con el mensaje escrito y la portada queda copiada para pegarla. La aplicación no pega, envía ni lee

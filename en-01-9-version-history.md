@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.1.0 (2026-12-02)
+## Current version: 1.2.0 (2026-12-03)
 
 ## Main milestones
 
@@ -64,5 +64,8 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   stored as WebP and unused ones can be moved to the trash; Spanish names in the workshop and search in both languages; the
   right panel can take the whole centre and the workshop can be maximized; known records appear at once; fast close and
   backups holding only the pictures in use (5 automatic copies).
+- **1.2.0** — Role-playing records you can complete (figures, defenses, pictures and boosts per power; summary of powers,
+  equipment and vehicles; the whole record in English); records that adapt to the width, a "Version" row and Handbook
+  levels as ladders; Google translation by default; assistant templates with a greeting; pictures from Google.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

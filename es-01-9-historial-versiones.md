@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 1.1.0 (2026-12-02)
+## Versión actual: 1.2.0 (2026-12-03)
 
 ## Hitos principales
 
@@ -63,5 +63,8 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   se guardan en WebP y las que sobran se pueden mandar a la papelera; nombres en español en el taller y búsqueda en los dos
   idiomas; el panel derecho puede ocupar todo el centro y el taller se maximiza; fichas conocidas al momento; cierre rápido y
   copias de seguridad solo con las imágenes en uso (5 automáticas).
+- **1.2.0** — Fichas de rol completables (datos, defensas, imágenes y mejoras por poder; resumen de poderes, equipamiento
+  y vehículos; vista entera en inglés); fichas que se adaptan al ancho, fila «Versión» y niveles del Manual en escaleras;
+  traducción con Google por defecto; plantillas de asistente con saludo; imágenes desde Google.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

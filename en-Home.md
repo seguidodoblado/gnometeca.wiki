@@ -84,4 +84,4 @@ See [Version History](en-01-9-version-history) or the full `CHANGELOG.md` in the
 
 Gnometeca is an independent project: it is not affiliated with or endorsed by the GNOME Project or the GNOME Foundation.
 
-**Last updated**: 2026-12-02
+**Last updated**: 2026-12-03

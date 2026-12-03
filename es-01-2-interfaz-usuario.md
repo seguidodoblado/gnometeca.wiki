@@ -59,8 +59,8 @@ entre las fuentes disponibles:
   que abres o cierras se recuerda al redibujar. La frase de las sumas sale en verde si cuadran y en el color de aviso
   si no. El botón ⓘ de la esquina del gráfico abre una ventana con cómo se calculan la salud y el
   karma y la escala de valores: los 16 niveles (de Endeble a Class 5000), con su color, su sigla y la palabra inglesa.
-- **ComicVine**: el personaje de ComicVine, en apartados, con la historia; se traduce con tu asistente, solo cuando lo
-  pides, y el original está siempre a un clic.
+- **ComicVine**: el personaje de ComicVine, en apartados, con la historia; se traduce con Google (o tu asistente, si lo
+  eliges en Ajustes), solo cuando lo pides, y el original está siempre a un clic.
 
 **Editar** (un botón redondo junto a las banderas, con el de traducir «文A») sale en las fichas del Handbook y del juego de rol, con el original (🇺🇸) y con la traducción (🇪🇸): con el
 original corriges lo leído del libro, sin pasar por el taller, y se guarda solo lo que cambia; con la traducción
@@ -71,6 +71,21 @@ actúa por separado en cada lengua.
 La barra de fuentes va centrada: primero las webs (Universo Marvel, Wikipedia, ComicVine) y, tras una línea, tus libros
 (Handbook y juego de rol).
 
+**Disposición y versiones** (Manual y Rol): la ficha se adapta al ancho del panel. En ancho, la imagen y los
+selectores quedan en una columna y los datos en dos; en el Manual cada apartado va siempre a la misma columna, con
+«Poderes y habilidades» arriba a la derecha y la Bibliografía plegada. Si el personaje sale en varios libros, la fila
+«Versión» alterna entre ellos. Los niveles del Manual se ven como escaleras, y al editar se eligen pulsando su escalón.
+
+**Ficha de rol**: bajo las características, el **resumen de poderes** (poderes con nivel, daño y alcance; defensas por
+tipo; equipamiento; vehículos) y después los apartados: Poderes (plegados), Datos personales, Talentos, Contactos,
+Interpretación e Historia. Pulsar un nombre del resumen lleva a él. A cada poder u objeto se le añaden **nivel,
+resistencia del material, daño y su tipo, alcance, munición, protecciones y resistencias, datos propios, imagen y
+mejoras**, de qué forma es, si es equipamiento y un **nombre propio** (en español y en inglés). Con la bandera 🇺🇸 la
+ficha sale en inglés, rótulos incluidos; los controles y los formularios siguen en el idioma de la aplicación.
+
+**Imágenes desde Google**: donde se pone una imagen de rol, «Google» abre una ventana con Google Imágenes; con el botón
+derecho, «Usar esta imagen», y se usa tal cual o se recorta.
+
 **Taller de fichas** (Ajustes → «Taller de fichas…», o «Editar en el taller» en una ficha): lista todas las fichas de
 TSR con filtros y marcas de estado, con las páginas al lado y un panel por personaje y por forma. Se corrigen a mano
 las características y los recursos (con deslizadores y el gráfico en vivo), la salud y el karma (que se calculan solos
@@ -78,7 +93,7 @@ con las características, salvo que escribas una excepción), la popularidad (un
 para los villanos), los datos y los textos, en inglés y en español lado a lado,
 y se asocia una imagen a cada forma. Cada personaje tiene su **nombre en español** (el mismo que se pone con
 «Editar» en la ficha), la lista lo muestra y la búsqueda encuentra en los dos idiomas, sin importar acentos. La
-ventana se puede maximizar. «Traducir lo que falta» usa el asistente; «Revisar todas» repasa en paralelo. Lo
+ventana se puede maximizar. «Traducir lo que falta» usa Google (o tu asistente); «Revisar todas» repasa en paralelo. Lo
 que guardas se inserta en el `rpg.json` oficial (sin segundo fichero), y se puede exportar a ZIP e importar (sin los
 nombres en español, que van con las traducciones).
 
@@ -93,7 +108,7 @@ Handbook y tus libros del juego de rol, y marca con iconos dónde está cada uno
 
 ## Panel del asistente
 
-La conversación con OpenCode, dentro de la ventana: respuesta con formato según llega, herramientas que usa,
+La conversación con OpenCode, dentro de la ventana, que **saluda en su personaje** antes de ponerse a buscar: respuesta con formato según llega, herramientas que usa,
 permisos que pida, **Detener**, preguntas de seguimiento y selector de modelo. «Volver a la ficha» regresa a lo que
 había sin cerrar la conversación.
 
@@ -106,7 +121,7 @@ Marca los archivos aislados que parecen de otra serie.
 
 Un menú lateral con seis secciones: **General** (tema e idioma), **Fuentes de datos** (ComicVine, GCD,
 índices de Universo Marvel y Tebeosfera, tu Handbook, tus libros del juego de rol y Wikipedia), **Asistente**
-(nombre, icono, personalidad, fondo del panel, mensaje, modelos y el botón **Probar**), **Colección** (GCstar y
+(nombre, icono, personalidad, saludo, fondo del panel y su opacidad, **plantillas** que se guardan e importan, mensaje, modelos y el botón **Probar**), **Colección** (GCstar y
 deshacer), **Copias de seguridad** (con la limpieza de imágenes sin usar y su paso a WebP) y **Créditos** (con «Acerca de…»). La explicación completa de cada recuadro está tras su botón ⓘ.
 
 ## Temas claro, oscuro y del sistema

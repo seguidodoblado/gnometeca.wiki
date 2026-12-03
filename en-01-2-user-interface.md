@@ -57,7 +57,7 @@ sources:
   record is redrawn. The sums sentence is green when they match and in the warning colour when they do not. The ⓘ
   button at the chart's corner opens a window with how Health and Karma are calculated and the scale of values: the 16
   levels (from Feeble to Class 5000), with their colour, code and English word.
-- **ComicVine**: the ComicVine character, in sections, with its history; translated with your assistant only when you
+- **ComicVine**: the ComicVine character, in sections, with its history; translated with Google (or your assistant, if you choose it in Settings) only when you
   ask, and the original is always one click away.
 
 **Edit** (a round button beside the flags, next to the «文A» translate one) appears in the Handbook and role-playing records, with the original (🇺🇸) and with the translation (🇪🇸):
@@ -68,6 +68,22 @@ corrections are not lost. "Remove my corrections" acts separately on each langua
 
 The source bar is centred: the web sources first (Universo Marvel, Wikipedia, ComicVine) and, after a line, your books
 (Handbook and role-playing game).
+
+**Layout and versions** (Handbook and role-playing): the record adapts to the panel's width. When wide, the picture and
+selectors sit in one column and the data in two; in the Handbook each section always goes to the same column, with
+"Powers and abilities" at the top right and the Bibliography folded. If the character appears in several books, the
+"Version" row switches between them. Handbook levels are drawn as ladders, and when editing you pick them by clicking a
+rung.
+
+**Role-playing record**: below the abilities, the **power summary** (powers with level, damage and range; defenses by
+type; equipment; vehicles) and then the sections: Powers (folded), personal data, Talents, Contacts, Roleplaying and
+History. Clicking a name in the summary takes you to it. Each power or item can be given a **level, material strength,
+damage and its type, range, ammunition, protections and resistances, figures of its own, a picture and boosts**, the
+form it belongs to, whether it is equipment and a **name of its own** (in Spanish and in English). Under the 🇺🇸 flag the
+record is shown in English, labels included; controls and forms stay in the application's language.
+
+**Pictures from Google**: wherever a role-playing picture goes, "Google" opens a Google Images window; right click, "Use
+this image", then use it as it is or crop it.
 
 **Entry workshop** (Settings → "Entry workshop…", or "Edit in the workshop" on an entry): lists every TSR entry with
 filters and status marks, with the pages beside it and one panel per character and form. Abilities and resources (with sliders and a
@@ -89,7 +105,7 @@ your role-playing books, with icons showing where each one is. It works with no 
 
 ## Assistant panel
 
-The conversation with OpenCode, inside the window: formatted reply as it arrives, tools it uses, permissions it asks
+The conversation with OpenCode, inside the window, which **greets you in character** before it starts searching: formatted reply as it arrives, tools it uses, permissions it asks
 for, **Stop**, follow-up questions and a model picker. You can go back to the record without closing the
 conversation.
 
@@ -102,7 +118,7 @@ isolated files that seem to belong to a different series.
 
 A sidebar with six sections: **General** (theme and language), **Data sources** (ComicVine, GCD, Universo
 Marvel and Tebeosfera indexes, your Handbook, your role-playing books and Wikipedia), **Assistant** (name, icon,
-personality, panel background, message, models and the **Test** button), **Collection** (GCstar and undo),
+personality, greeting, panel background and its opacity, **templates** you can save and import, message, models and the **Test** button), **Collection** (GCstar and undo),
 **Backups** (with the clean-up of unused pictures and their conversion to WebP) and **Credits** (with "About…"). The full explanation of each box is behind its ⓘ button.
 
 ## Light, dark and system themes

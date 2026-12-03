@@ -73,14 +73,23 @@ The app ships nothing from them and doesn't modify your files. Everything is rea
   "?". Group entries that can't be split reliably show only their pages.
 
 Reading is done by OCR and can be wrong: the pages are the reference and **Edit** lets you correct it. Corrections
-are stored separately and override both what was read and what was translated. "Translate" sends the model, only when
-pressed, that character's pending data and texts (not the pages), in a separate session with no personality.
+are stored separately and override both what was read and what was translated. "Translate" sends, only when pressed, that
+character's pending data and texts (not the pages) to Google or, if you choose it, to your model in a separate session.
+
+What you add to a power is stored in `rpg.json` as structured data, apart from what was read from the book: levels,
+damage with a **fixed English key** for its type (`Shooting`, `Energy`…), defenses by type with keys of their own, free
+figures, picture, boosts, forms and own name. A vehicle is anything with at least two of Body, Control and Speed. "Fill
+from the text" runs on your computer, with no network or model.
+
+**Google Images** is a WebKit window with an ephemeral session that you browse; the application neither reads nor
+crawls its results and only downloads the picture you pick.
 
 ## AI assistant (Agent Client Protocol)
 
 The app starts `opencode acp` and talks to it over JSON-RPC; there is no terminal and no other agent. Permissions,
 tools and provider are decided by OpenCode's configuration: the app approves, rejects and filters nothing. The cover
-isn't sent until the intended model is set.
+isn't sent until the intended model is set. Before the task there is a greeting turn, with no image and with
+permissions denied.
 
 ## Embedded web panel (WebKitGTK)
 

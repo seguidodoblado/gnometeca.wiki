@@ -17,6 +17,7 @@ La aplicación se llamaba antes Comic Identify. La primera vez que arranca con e
 | `~/.local/share/gnometeca/rpg-es.json` | Traducciones, correcciones, correcciones del inglés y nombres en español de esas fichas |
 | `~/.local/share/gnometeca/rpg-images/` | Tus imágenes de las fichas del juego de rol (WebP) |
 | `~/.local/share/gnometeca/records.db` | Lo ya leído de las fichas de tus libros (se puede borrar: se vuelve a leer) |
+| `~/.local/share/gnometeca/assistants.json` y `asistentes/` | Tus plantillas de asistente, con su fondo e icono |
 | `~/.local/share/gnometeca/comicvine.db`, `comicvine.json` y `comicvine-es.json` | Personajes de ComicVine consultados (caché de un mes), el que elegiste y sus traducciones |
 | `~/.local/share/gnometeca/renames.log` | Registro de renombrados (para deshacer) |
 | `~/.local/share/gnometeca/metadata.log` | Registro de escrituras de metadatos (para deshacer) |
@@ -25,6 +26,7 @@ La aplicación se llamaba antes Comic Identify. La primera vez que arranca con e
 | `~/.cache/gnometeca/icons` | Iconos de las webs (desplegable y créditos) |
 | `~/.cache/gnometeca/miniaturas` | Miniaturas de las páginas de las fichas (se rehacen solas) |
 | `~/.cache/gnometeca/ai` | Carpeta de trabajo del asistente de IA (solo la portada) |
+| `~/.cache/gnometeca/imagesearch` | La última imagen elegida en Google |
 | `~/.cache/gnometeca/webkit` y `~/.local/share/gnometeca/webkit` | Caché y cookies del panel WebKit (sin cookies persistentes salvo `cf_clearance` de GCD, en memoria) |
 | `~/.local/share/gnometeca/logos` | Logotipos de editorial que añade el propio usuario |
 
@@ -104,6 +106,16 @@ src/gnometeca/
 ├── cvcharacters.py    # Personajes de ComicVine: búsqueda, ficha en apartados y trozos a traducir
 ├── pagelayout.py      # Cuentas de la ventana de páginas: apilado, centrado y zoom
 ├── rpgrecord.py       # Texto de una ficha de TSR: características, datos y textos
+├── gtranslate.py      # Traducir con Google sin clave
+├── levels.py          # Niveles en palabras del Manual: su escalón en cada escala
+├── reflist.py         # Las relaciones de apariciones, una por entrada
+├── versions.py        # Versiones de un personaje (libros) y su rótulo
+├── boosts.py          # Lo que añades a una ficha de rol y las mejoras que dan
+├── rpgsummary.py      # Resumen de poderes, equipamiento, vehículos y defensas
+├── rpgfill.py         # Propone datos de un poder leyendo su texto, sin red
+├── rpgforms.py        # Datos personales de cada forma
+├── personas.py        # Plantillas de asistente
+├── imagesearch.py     # Google Imágenes: dirección y descarga de la elegida
 ├── sources.py         # Webs de búsqueda y tiendas
 │
 │   # ── Metadatos, nombres y exportación
@@ -164,6 +176,12 @@ src/gnometeca/
     ├── workshop.py    # Cómo se abre el taller desde la ventana principal
     ├── cvpanel.py     # Personajes de ComicVine: pestaña, lista para elegir y traducción
     ├── rpgchart.py    # Gráfico de estrella de las características
+    ├── arranged.py    # Caja que coloca ella misma a sus hijos
+    ├── confirm.py     # «Restablecer» una ficha: botón y confirmación
+    ├── recordlayout.py# Disposición de una ficha según el ancho del panel
+    ├── versionrow.py  # La fila «Versión» de las fichas
+    ├── wrapline.py    # Línea de dos grupos que pasa a dos si no caben
+    ├── imagesearch.py # La ventana de Google Imágenes
     ├── uatu.py        # Panel de conversación con el asistente
     ├── chatapps.py    # Menú «Preguntar en el chat» y barra de copia
     ├── library.py     # Pestaña «Mi colección»

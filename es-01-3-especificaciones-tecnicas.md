@@ -73,14 +73,23 @@ La aplicación no trae nada de ellos ni modifica tus archivos. Todo se lee en tu
   lee se marca con «?». En las fichas de grupo que no se pueden separar con seguridad se enseñan solo las páginas.
 
 La lectura es por OCR y puede fallar: las páginas son la referencia y **Editar** permite corregir. Las correcciones
-se guardan aparte y mandan sobre lo leído y lo traducido. «Traducir con Uatu» solo envía al modelo, cuando se pulsa,
-los datos y textos pendientes de ese personaje (no las páginas), en una sesión aparte y sin personalidad.
+se guardan aparte y mandan sobre lo leído y lo traducido. «Traducir» solo envía, cuando se pulsa, los datos y textos
+pendientes de ese personaje (no las páginas) a Google o, si lo eliges, a tu modelo en una sesión aparte.
+
+Lo que añades a un poder se guarda en `rpg.json` como dato estructurado, separado de lo leído del libro: niveles, daño
+con una **clave fija en inglés** para su tipo (`Shooting`, `Energy`…), defensas por tipo con claves propias, datos
+libres, imagen, mejoras, formas y nombre propio. Un vehículo es lo que tiene al menos dos de Cuerpo, Control y
+Velocidad. «Rellenar desde el texto» se hace en tu equipo, sin red ni modelos.
+
+**Google Imágenes** es una ventana WebKit con sesión efímera que navegas tú; la aplicación no lee ni recorre los
+resultados y solo descarga la imagen que eliges.
 
 ## Asistente de IA (Agent Client Protocol)
 
 La aplicación arranca `opencode acp` y habla con él por JSON-RPC; no hay terminal ni otro agente. Los permisos, las
 herramientas y el proveedor los decide la configuración de OpenCode: la aplicación no aprueba, rechaza ni filtra
-nada. La portada no se envía hasta que el modelo previsto está puesto.
+nada. La portada no se envía hasta que el modelo previsto está puesto. Antes de la tarea hay un turno de saludo, sin
+imagen y con los permisos denegados.
 
 ## Panel web embebido (WebKitGTK)
 
