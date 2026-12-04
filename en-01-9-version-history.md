@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.3.0 (2026-12-04)
+## Current version: 1.4.0 (2026-12-04)
 
 ## Main milestones
 
@@ -69,5 +69,8 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   levels as ladders; Google translation by default; assistant templates with a greeting; pictures from Google.
 - **1.3.0** — Form comparison with the column shifts gained or lost, ranks highlighted in descriptions, word
   replacement in the editors, English versions of your own texts and fixed-size pictures.
+- **1.4.0** — Laid-out long texts (automatic or with the assistant), out-of-quota notice, range and ammunition units,
+  items that grant powers, “no record” marks, ComicVine powers by family, two Handbook versions for characters with two
+  records, and zoom in the image extractor.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

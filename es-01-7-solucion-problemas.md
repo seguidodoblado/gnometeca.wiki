@@ -67,6 +67,15 @@ Pulsa **Probar** en Ajustes → Asistente. Comprueba que la orden `opencode` est
 aplicación y que tiene un proveedor configurado. Los errores de un proveedor (por ejemplo, de su búsqueda web) vienen
 de OpenCode y se resuelven en su configuración.
 
+## El asistente dice que no queda cuota
+
+Los modelos gratuitos de OpenCode tienen un límite. Elige otro modelo en Ajustes → Asistente o espera a que se renueve.
+
+## Un personaje del Handbook con dos trajes sale en una sola ficha
+
+Los libros añadidos antes de la 1.4.0 conservan el índice antiguo: quita el volumen y vuelve a añadirlo. Lo que hubieras
+corregido en la ficha conjunta no pasa solo a las dos nuevas.
+
 ## No sale la pestaña «Juego de rol» o falla al añadir un libro
 
 Hacen falta `poppler-utils` y `tesseract-ocr`. Si un personaje no se abre solo, puede que su nombre se leyera con

@@ -93,6 +93,18 @@ llevar su versión en inglés, que sale con la bandera 🇺🇸.
 **Imágenes desde Google**: donde se pone una imagen de rol, «Google» abre una ventana con Google Imágenes; con el botón
 derecho, «Usar esta imagen», y se usa tal cual o se recorta.
 
+**Textos largos**: se maquetan solos cuando el propio texto lo marca (listas con guiones, relaciones separadas por «;»,
+apartados «Nombre (P):»). Para la prosa sin marcas, el icono **Maquetar con el asistente**, junto al lápiz, propone un
+reparto que decides si guardar. Las palabras no cambian.
+
+**Alcance, munición y mejoras**: el alcance y la munición se eligen con cantidad y unidad. Lo que tiene nombre y nivel
+dentro de un objeto sale también entre los poderes («por: …»). Una mejora puede ir **activada de serie**; sus
+interruptores están también al principio de «Características».
+
+**Marcas en las fichas**: un personaje que no sale en tus libros se puede marcar como **«Sin ficha»**; en el Handbook, al
+editar, un nivel puede ser **«Solo posible»** y la durabilidad **«Se regenera ↻»**. Los poderes de ComicVine van
+agrupados por familias. En el taller, cada libro de la lista se pliega y la lista se coloca en la ficha abierta.
+
 **Taller de fichas** (Ajustes → «Taller de fichas…», o «Editar en el taller» en una ficha): lista todas las fichas de
 TSR con filtros y marcas de estado, con las páginas al lado y un panel por personaje y por forma. Se corrigen a mano
 las características y los recursos (con deslizadores y el gráfico en vivo), la salud y el karma (que se calculan solos

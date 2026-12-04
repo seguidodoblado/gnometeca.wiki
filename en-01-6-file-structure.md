@@ -104,6 +104,7 @@ src/gnometeca/
 ├── imagecut.py        # Cropping a picture and removing its background (no UI)
 ├── retouch.py         # Retouching a crop by hand: brush and undo (no UI)
 ├── cvcharacters.py    # ComicVine characters: search, record in sections and chunks to translate
+├── cvpowers.py        # ComicVine powers grouped into families
 ├── pagelayout.py      # Page window maths: stacking, centring and zoom
 ├── rpgrecord.py       # Text of a TSR entry: abilities, data and texts
 ├── gtranslate.py      # Translating with Google, with no key
@@ -114,7 +115,10 @@ src/gnometeca/
 ├── rpgsummary.py      # Summary of powers, equipment, vehicles and defenses
 ├── rpgfill.py         # Proposes a power's figures from its text, offline
 ├── rankwords.py       # Where a power description names a rank
+├── units.py           # Range and ammunition units
 ├── textsub.py         # Replace a word or a name with another in a text
+├── textlayout.py      # Splits a long text into paragraphs and lists without touching its words
+├── layouts.py         # Asks the assistant for that split and stores the one you accept
 ├── rpgforms.py        # Personal data of each form
 ├── personas.py        # Assistant templates
 ├── imagesearch.py     # Google Images: address and download of the chosen one
@@ -135,6 +139,7 @@ src/gnometeca/
 ├── legacy.py          # Migration from the previous name: moves settings, data and cache to the new folder
 ├── assistant.py       # AI assistant: your OpenCode, in the application panel
 ├── acp.py             # Agent Client Protocol client (JSON-RPC)
+├── quota.py           # Detects in the OpenCode log that the assistant has run out of quota
 ├── translate.py       # Translating a record with the assistant, separate session
 ├── chatmarkup.py      # Reply Markdown as Pango markup
 ├── chatapps.py        # Asking in the Claude and ChatGPT desktop apps
@@ -177,12 +182,15 @@ src/gnometeca/
     ├── taller.py      # Entry workshop: list, per-character panels, sliders, pictures and translation
     ├── workshop.py    # How the workshop opens from the main window
     ├── cvpanel.py     # ComicVine characters: tab, list to choose from and translation
+    ├── powerchips.py  # Power chips in rows that wrap
     ├── rpgchart.py    # Star chart of the abilities
     ├── arranged.py    # A box that lays out its children itself
     ├── replacebar.py  # The "Replace everywhere" row of the record editors
+    ├── layoutbar.py   # Laid-out long texts and “Lay out with the assistant”
     ├── confirm.py     # Resetting a record: button and confirmation
     ├── recordlayout.py# A record's layout according to the panel width
     ├── versionrow.py  # The "Version" row of the records
+    ├── unitinput.py   # Range and ammunition inputs: amount and unit
     ├── wrapline.py    # A two-group line that wraps when they do not fit
     ├── imagesearch.py # The Google Images window
     ├── uatu.py        # Conversation panel with the assistant

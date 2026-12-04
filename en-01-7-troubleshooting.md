@@ -63,6 +63,15 @@ Press **Test** in Settings → Assistant. Check that the `opencode` command is i
 has a provider set up. Provider errors (for instance, from its web search) come from OpenCode and are solved in its
 configuration.
 
+## The assistant says there is no quota left
+
+OpenCode's free models have a limit. Pick another model in Settings → Assistant or wait for it to reset.
+
+## A Handbook character with two costumes shows as a single record
+
+Books added before 1.4.0 keep the old index: remove the volume and add it again. Corrections made on the joint record
+are not moved to the two new ones automatically.
+
 ## The "Role-playing game" tab doesn't show up, or adding a book fails
 
 `poppler-utils` and `tesseract-ocr` are required. If a character doesn't open by itself, its name may have been read

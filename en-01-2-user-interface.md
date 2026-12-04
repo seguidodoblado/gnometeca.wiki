@@ -92,6 +92,18 @@ version, shown under the 🇺🇸 flag.
 **Pictures from Google**: wherever a role-playing picture goes, "Google" opens a Google Images window; right click, "Use
 this image", then use it as it is or crop it.
 
+**Long texts**: they are laid out by themselves when the text marks it (dashed lists, “;”-separated relations,
+“Name (P):” headings). For unmarked prose, the **Lay out with the assistant** icon, next to the pencil, proposes a split
+that you choose whether to keep. The words never change.
+
+**Range, ammunition and boosts**: range and ammunition are chosen as an amount and a unit. Whatever has a name and a
+rank inside an item is also listed among the powers. A boost can be **on by default**; its switches are also at the top
+of the abilities.
+
+**Marks on records**: a character missing from your books can be marked as having **no record**; in the Handbook, while
+editing, a rank can be **only possible** and durability can **regenerate ↻**. ComicVine powers are grouped by family. In
+the workshop, each book in the list folds and the list scrolls to the open record.
+
 **Entry workshop** (Settings → "Entry workshop…", or "Edit in the workshop" on an entry): lists every TSR entry with
 filters and status marks, with the pages beside it and one panel per character and form. Abilities and resources (with sliders and a
 live chart), health and karma (calculated by themselves from the abilities unless you type an exception),

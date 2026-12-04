@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 1.3.0 (2026-12-04)
+## Versión actual: 1.4.0 (2026-12-04)
 
 ## Hitos principales
 
@@ -68,5 +68,8 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   traducción con Google por defecto; plantillas de asistente con saludo; imágenes desde Google.
 - **1.3.0** — Comparación de formas con los niveles que ganan o pierden, niveles destacados en las descripciones,
   sustitución de palabras en los editores, versiones en inglés de tus textos e imágenes de tamaño fijo.
+- **1.4.0** — Textos largos maquetados (solos o con el asistente), aviso de cuota agotada, unidades de alcance y munición,
+  objetos que otorgan poderes, «Sin ficha», poderes de ComicVine por familias, dos versiones por personaje en el Handbook
+  cuando tiene dos fichas, y zoom en el extractor de imágenes.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

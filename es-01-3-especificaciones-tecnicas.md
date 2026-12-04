@@ -93,6 +93,9 @@ herramientas y el proveedor los decide la configuración de OpenCode: la aplicac
 nada. La portada no se envía hasta que el modelo previsto está puesto. Antes de la tarea hay un turno de saludo, sin
 imagen y con los permisos denegados.
 
+El **reparto de un texto** envía las frases numeradas y solo se aceptan números como respuesta. Para saber si te has
+quedado **sin cuota** se leen, del registro de OpenCode, solo las líneas nuevas de los procesos de la propia aplicación.
+
 ## Panel web embebido (WebKitGTK)
 
 Las webs de las fuentes se pueden ver en un `WebKit.WebView` real (las fichas se muestran por defecto en el panel

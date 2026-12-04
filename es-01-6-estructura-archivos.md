@@ -104,6 +104,7 @@ src/gnometeca/
 ├── imagecut.py        # Recortar una imagen y quitarle el fondo (sin interfaz)
 ├── retouch.py         # Retocar a mano un recorte: pincel y deshacer (sin interfaz)
 ├── cvcharacters.py    # Personajes de ComicVine: búsqueda, ficha en apartados y trozos a traducir
+├── cvpowers.py        # Los poderes de ComicVine por familias
 ├── pagelayout.py      # Cuentas de la ventana de páginas: apilado, centrado y zoom
 ├── rpgrecord.py       # Texto de una ficha de TSR: características, datos y textos
 ├── gtranslate.py      # Traducir con Google sin clave
@@ -115,7 +116,10 @@ src/gnometeca/
 ├── rpgfill.py         # Propone datos de un poder leyendo su texto, sin red
 ├── rpgforms.py        # Datos personales de cada forma
 ├── rankwords.py       # Dónde se nombra un nivel en la descripción de un poder
+├── units.py           # Unidades del alcance y de la munición
 ├── textsub.py         # Cambiar una palabra o un nombre por otro en un texto
+├── textlayout.py      # Reparte un texto largo en párrafos y listas sin tocar sus palabras
+├── layouts.py         # Pide al asistente ese reparto y guarda el que aceptes
 ├── personas.py        # Plantillas de asistente
 ├── imagesearch.py     # Google Imágenes: dirección y descarga de la elegida
 ├── sources.py         # Webs de búsqueda y tiendas
@@ -135,6 +139,7 @@ src/gnometeca/
 ├── legacy.py          # Migración desde el nombre anterior: mueve ajustes, datos y caché a la carpeta nueva
 ├── assistant.py       # Asistente de IA: tu OpenCode, en el panel de la aplicación
 ├── acp.py             # Cliente de Agent Client Protocol (JSON-RPC)
+├── quota.py           # Detecta en el registro de OpenCode que el asistente se ha quedado sin cuota
 ├── translate.py       # Traducir una ficha con el asistente, en sesión aparte
 ├── chatmarkup.py      # Markdown de las respuestas, en marcado de Pango
 ├── chatapps.py        # Preguntar en las aplicaciones de Claude y ChatGPT
@@ -177,12 +182,15 @@ src/gnometeca/
     ├── taller.py      # Taller de fichas: lista, paneles por personaje, sliders, imágenes y traducción
     ├── workshop.py    # Cómo se abre el taller desde la ventana principal
     ├── cvpanel.py     # Personajes de ComicVine: pestaña, lista para elegir y traducción
+    ├── powerchips.py  # Las etiquetas de poderes, en filas que se adaptan
     ├── rpgchart.py    # Gráfico de estrella de las características
     ├── arranged.py    # Caja que coloca ella misma a sus hijos
     ├── replacebar.py  # La fila «Sustituir en todo» de los editores de fichas
+    ├── layoutbar.py   # Textos largos maquetados y «Maquetar con el asistente»
     ├── confirm.py     # «Restablecer» una ficha: botón y confirmación
     ├── recordlayout.py# Disposición de una ficha según el ancho del panel
     ├── versionrow.py  # La fila «Versión» de las fichas
+    ├── unitinput.py   # Casillas de alcance y munición: cantidad y unidad
     ├── wrapline.py    # Línea de dos grupos que pasa a dos si no caben
     ├── imagesearch.py # La ventana de Google Imágenes
     ├── uatu.py        # Panel de conversación con el asistente

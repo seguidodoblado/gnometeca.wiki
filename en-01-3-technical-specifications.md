@@ -93,6 +93,9 @@ tools and provider are decided by OpenCode's configuration: the app approves, re
 isn't sent until the intended model is set. Before the task there is a greeting turn, with no image and with
 permissions denied.
 
+**Text layout** sends the numbered sentences and only numbers are accepted as an answer. To know whether you have run
+**out of quota**, only the new lines of the OpenCode log written by the application's own processes are read.
+
 ## Embedded web panel (WebKitGTK)
 
 The sources' websites can be seen in a real `WebKit.WebView` (records are shown in the native panel by default).
