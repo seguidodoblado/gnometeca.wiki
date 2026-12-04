@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 1.2.0 (2026-12-03)
+## Versión actual: 1.3.0 (2026-12-04)
 
 ## Hitos principales
 
@@ -53,7 +53,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 - **0.45.0** — La interfaz (`gui.py`, 3.495 líneas) se reparte en un módulo por pantalla dentro de `ui/` (#20), sin cambios de
   comportamiento. Corrige la transferencia a GCstar, que se quedaba bloqueada sin mensaje si la portada ya existía, y el
   precio con dos monedas de Universo Marvel (`395 ptas. - 2,37 €`), que acababa en Formato.
-- **1.0.0** — La aplicación pasa a llamarse **Gnometeca** (antes, Comic Identify), con migración automática de tus datos y de las
+- **1.0.0** — La aplicación pasa a llamarse **Gnometeca**, con migración automática de tus datos y de las
   copias de seguridad antiguas. Paneles propios para Universo Marvel, Tebeosfera, GCD y tus archivos; fichas de personajes
   (Universo Marvel, Wikipedia, ComicVine, tu Official Handbook y tus libros del juego de rol de TSR) con buscador; taller de
   fichas del juego de rol (correcciones a mano, formas, imágenes, traducción, caché de lectura); el nombre del personaje en
@@ -66,5 +66,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 - **1.2.0** — Fichas de rol completables (datos, defensas, imágenes y mejoras por poder; resumen de poderes, equipamiento
   y vehículos; vista entera en inglés); fichas que se adaptan al ancho, fila «Versión» y niveles del Manual en escaleras;
   traducción con Google por defecto; plantillas de asistente con saludo; imágenes desde Google.
+- **1.3.0** — Comparación de formas con los niveles que ganan o pierden, niveles destacados en las descripciones,
+  sustitución de palabras en los editores, versiones en inglés de tus textos e imágenes de tamaño fijo.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

@@ -79,7 +79,9 @@ pendientes de ese personaje (no las páginas) a Google o, si lo eliges, a tu mod
 Lo que añades a un poder se guarda en `rpg.json` como dato estructurado, separado de lo leído del libro: niveles, daño
 con una **clave fija en inglés** para su tipo (`Shooting`, `Energy`…), defensas por tipo con claves propias, datos
 libres, imagen, mejoras, formas y nombre propio. Un vehículo es lo que tiene al menos dos de Cuerpo, Control y
-Velocidad. «Rellenar desde el texto» se hace en tu equipo, sin red ni modelos.
+Velocidad. «Rellenar desde el texto» se hace en tu equipo, sin red ni modelos, igual que el marcado de niveles en las
+descripciones: en español, las palabras corrientes («bueno», «normal») solo cuentan si el inglés del libro nombra ese
+nivel o van junto a «rango», «intensidad» o «nivel».
 
 **Google Imágenes** es una ventana WebKit con sesión efímera que navegas tú; la aplicación no lee ni recorre los
 resultados y solo descarga la imagen que eliges.

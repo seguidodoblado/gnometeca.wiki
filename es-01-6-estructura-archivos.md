@@ -2,7 +2,7 @@
 
 ## Datos de usuario
 
-La aplicación se llamaba antes Comic Identify. La primera vez que arranca con el nombre nuevo, mueve las carpetas `~/.config/comic-identify`, `~/.local/share/comic-identify` y `~/.cache/comic-identify` a `gnometeca` (sin copiar nada). Si la carpeta nueva ya existe, no mezcla nada y deja la antigua como estaba. Las copias de seguridad `comic-identify-*.zip` se siguen listando y restaurando.
+La primera vez que arranca viniendo del nombre anterior de la aplicación, mueve las carpetas `~/.config/comic-identify`, `~/.local/share/comic-identify` y `~/.cache/comic-identify` a `gnometeca` (sin copiar nada). Si la carpeta nueva ya existe, no mezcla nada y deja la antigua como estaba. Las copias de seguridad `comic-identify-*.zip` se siguen listando y restaurando.
 
 | Ruta | Contenido |
 |---|---|
@@ -114,6 +114,8 @@ src/gnometeca/
 ├── rpgsummary.py      # Resumen de poderes, equipamiento, vehículos y defensas
 ├── rpgfill.py         # Propone datos de un poder leyendo su texto, sin red
 ├── rpgforms.py        # Datos personales de cada forma
+├── rankwords.py       # Dónde se nombra un nivel en la descripción de un poder
+├── textsub.py         # Cambiar una palabra o un nombre por otro en un texto
 ├── personas.py        # Plantillas de asistente
 ├── imagesearch.py     # Google Imágenes: dirección y descarga de la elegida
 ├── sources.py         # Webs de búsqueda y tiendas
@@ -130,7 +132,7 @@ src/gnometeca/
 │   # ── Aplicación
 ├── backup.py          # Copias de seguridad y restauración
 ├── settings.py        # Ajustes persistentes (clave de ComicVine, carpetas, ancho de los paneles)
-├── legacy.py          # Migración desde Comic Identify: mueve ajustes, datos y caché a la carpeta nueva
+├── legacy.py          # Migración desde el nombre anterior: mueve ajustes, datos y caché a la carpeta nueva
 ├── assistant.py       # Asistente de IA: tu OpenCode, en el panel de la aplicación
 ├── acp.py             # Cliente de Agent Client Protocol (JSON-RPC)
 ├── translate.py       # Traducir una ficha con el asistente, en sesión aparte
@@ -177,6 +179,7 @@ src/gnometeca/
     ├── cvpanel.py     # Personajes de ComicVine: pestaña, lista para elegir y traducción
     ├── rpgchart.py    # Gráfico de estrella de las características
     ├── arranged.py    # Caja que coloca ella misma a sus hijos
+    ├── replacebar.py  # La fila «Sustituir en todo» de los editores de fichas
     ├── confirm.py     # «Restablecer» una ficha: botón y confirmación
     ├── recordlayout.py# Disposición de una ficha según el ancho del panel
     ├── versionrow.py  # La fila «Versión» de las fichas

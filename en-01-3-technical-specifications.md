@@ -79,7 +79,9 @@ character's pending data and texts (not the pages) to Google or, if you choose i
 What you add to a power is stored in `rpg.json` as structured data, apart from what was read from the book: levels,
 damage with a **fixed English key** for its type (`Shooting`, `Energy`…), defenses by type with keys of their own, free
 figures, picture, boosts, forms and own name. A vehicle is anything with at least two of Body, Control and Speed. "Fill
-from the text" runs on your computer, with no network or model.
+from the text" runs on your computer, with no network or model, and so does rank highlighting in descriptions: in
+Spanish, everyday words ("bueno", "normal") only count if the book's English names that rank or they sit next to
+"rango", "intensidad" or "nivel".
 
 **Google Images** is a WebKit window with an ephemeral session that you browse; the application neither reads nor
 crawls its results and only downloads the picture you pick.

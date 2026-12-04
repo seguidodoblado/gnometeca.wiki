@@ -8,7 +8,7 @@ Descarga el `.deb` de la [última release](https://github.com/seguidodoblado/gno
 sudo apt install ./gnometeca_<versión>-1_all.deb
 ```
 
-Si tenías instalado **Comic Identify** (el nombre anterior), el paquete nuevo lo sustituye: `apt` retira el antiguo (`Replaces`/`Conflicts`) y la primera vez que arrancas Gnometeca tus datos pasan solos a la carpeta nueva.
+Si tenías instalada la aplicación con su nombre anterior, el paquete nuevo lo sustituye: `apt` retira el antiguo (`Replaces`/`Conflicts`) y la primera vez que arrancas Gnometeca tus datos pasan solos a la carpeta nueva.
 
 `apt` instala por defecto:
 

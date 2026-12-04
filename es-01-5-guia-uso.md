@@ -69,7 +69,9 @@ El botón **Buscar fuera** tiene dos pestañas y una casilla común para añadir
    (🇪🇸), donde además puedes poner el **nombre en español**; **Restablecer** lo deja como se leyó.
 5. En una ficha de rol, pulsa **+** bajo un poder para añadirle datos, defensas, imagen o una mejora; **Rellenar desde
    el texto** propone lo que lee en el libro, para que lo revises. Para un vehículo, **+ Vehículo**.
-6. Al abrir **Personajes**, lo escrito en «Identificar» aparece como sugerencia.
+6. Para ver qué cambia entre dos formas, elige **Forma** y **Comparar con**.
+7. Si la traducción deja el nombre en inglés, entra en **Editar** y usa **Sustituir en todo**.
+8. Al abrir **Personajes**, lo escrito en «Identificar» aparece como sugerencia.
 
 ## Asistente de IA
 

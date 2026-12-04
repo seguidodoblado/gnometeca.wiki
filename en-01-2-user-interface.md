@@ -82,6 +82,13 @@ damage and its type, range, ammunition, protections and resistances, figures of 
 form it belongs to, whether it is equipment and a **name of its own** (in Spanish and in English). Under the 🇺🇸 flag the
 record is shown in English, labels included; controls and forms stay in the application's language.
 
+**Forms, ranks and texts**: with "Compare with", the abilities and the summary show below each value the other form's
+one and the column shifts (CS) it gains (green) or loses (red). In power descriptions every rank is bold and in its
+colour (in Spanish, Shift and Class read "Divino" and "Cósmico"). The character picture always takes the same frame,
+and item and power pictures the same square. When editing a role-playing or Handbook record, **"Replace everywhere"**
+swaps one word for another. "When it applies", the names of your own figures and Handbook variants can have an English
+version, shown under the 🇺🇸 flag.
+
 **Pictures from Google**: wherever a role-playing picture goes, "Google" opens a Google Images window; right click, "Use
 this image", then use it as it is or crop it.
 

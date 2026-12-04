@@ -9,7 +9,7 @@ install it:
 sudo apt install ./gnometeca_<version>-1_all.deb
 ```
 
-If you had **Comic Identify** (the previous name) installed, the new package replaces it: `apt` removes the old one (`Replaces`/`Conflicts`) and the first time you start Gnometeca your data moves on its own to the new folder.
+If you had the application installed under its previous name, the new package replaces it: `apt` removes the old one (`Replaces`/`Conflicts`) and the first time you start Gnometeca your data moves on its own to the new folder.
 
 `apt` installs by default:
 

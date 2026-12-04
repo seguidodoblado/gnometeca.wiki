@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.2.0 (2026-12-03)
+## Current version: 1.3.0 (2026-12-04)
 
 ## Main milestones
 
@@ -54,7 +54,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 - **0.45.0** — The interface (`gui.py`, 3,495 lines) is split into one module per screen inside `ui/` (#20), with no
   behaviour change. Fixes the GCstar transfer, which got stuck without a message when the cover already existed, and the
   Universo Marvel price with two currencies (`395 ptas. - 2,37 €`), which ended up in Format.
-- **1.0.0** — The application is renamed **Gnometeca** (formerly Comic Identify), with automatic migration of your data and
+- **1.0.0** — The application is renamed **Gnometeca**, with automatic migration of your data and
   of old backups. Native panels for Universo Marvel, Tebeosfera, GCD and your files; character pages (Universo Marvel,
   Wikipedia, ComicVine, your Official Handbook and your TSR role-playing books) with search; an entry workshop for the
   role-playing game (manual corrections, forms, pictures, translation, read cache); the character's name in Spanish and
@@ -67,5 +67,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 - **1.2.0** — Role-playing records you can complete (figures, defenses, pictures and boosts per power; summary of powers,
   equipment and vehicles; the whole record in English); records that adapt to the width, a "Version" row and Handbook
   levels as ladders; Google translation by default; assistant templates with a greeting; pictures from Google.
+- **1.3.0** — Form comparison with the column shifts gained or lost, ranks highlighted in descriptions, word
+  replacement in the editors, English versions of your own texts and fixed-size pictures.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

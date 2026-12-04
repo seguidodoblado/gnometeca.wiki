@@ -2,7 +2,7 @@
 
 ## User data
 
-The application used to be called Comic Identify. The first time it starts under the new name, it moves the `~/.config/comic-identify`, `~/.local/share/comic-identify` and `~/.cache/comic-identify` folders to `gnometeca` (nothing is copied). If the new folder already exists, nothing is mixed and the old one is left as it was. Backups named `comic-identify-*.zip` are still listed and restored.
+The first time it starts after the application's previous name, it moves the `~/.config/comic-identify`, `~/.local/share/comic-identify` and `~/.cache/comic-identify` folders to `gnometeca` (nothing is copied). If the new folder already exists, nothing is mixed and the old one is left as it was. Backups named `comic-identify-*.zip` are still listed and restored.
 
 | Path | Content |
 |---|---|
@@ -113,6 +113,8 @@ src/gnometeca/
 ├── boosts.py          # What you add to a role-playing record and the boosts it gives
 ├── rpgsummary.py      # Summary of powers, equipment, vehicles and defenses
 ├── rpgfill.py         # Proposes a power's figures from its text, offline
+├── rankwords.py       # Where a power description names a rank
+├── textsub.py         # Replace a word or a name with another in a text
 ├── rpgforms.py        # Personal data of each form
 ├── personas.py        # Assistant templates
 ├── imagesearch.py     # Google Images: address and download of the chosen one
@@ -130,7 +132,7 @@ src/gnometeca/
 │   # ── Application
 ├── backup.py          # Backups and restore
 ├── settings.py        # Persistent settings (ComicVine key, folders, panel widths)
-├── legacy.py          # Migration from Comic Identify: moves settings, data and cache to the new folder
+├── legacy.py          # Migration from the previous name: moves settings, data and cache to the new folder
 ├── assistant.py       # AI assistant: your OpenCode, in the application panel
 ├── acp.py             # Agent Client Protocol client (JSON-RPC)
 ├── translate.py       # Translating a record with the assistant, separate session
@@ -177,6 +179,7 @@ src/gnometeca/
     ├── cvpanel.py     # ComicVine characters: tab, list to choose from and translation
     ├── rpgchart.py    # Star chart of the abilities
     ├── arranged.py    # A box that lays out its children itself
+    ├── replacebar.py  # The "Replace everywhere" row of the record editors
     ├── confirm.py     # Resetting a record: button and confirmation
     ├── recordlayout.py# A record's layout according to the panel width
     ├── versionrow.py  # The "Version" row of the records

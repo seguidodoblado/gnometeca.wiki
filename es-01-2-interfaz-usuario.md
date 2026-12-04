@@ -83,6 +83,13 @@ resistencia del material, daño y su tipo, alcance, munición, protecciones y re
 mejoras**, de qué forma es, si es equipamiento y un **nombre propio** (en español y en inglés). Con la bandera 🇺🇸 la
 ficha sale en inglés, rótulos incluidos; los controles y los formularios siguen en el idioma de la aplicación.
 
+**Formas, niveles y textos**: con «Comparar con», las características y el resumen muestran debajo la cifra de la otra
+forma y los niveles (CS) que gana (en verde) o pierde (en rojo). En las descripciones de los poderes, cada nivel va en
+negrita y en su color (en español, «Divino» y «Cósmico» para los Shift y Class). La imagen del personaje ocupa siempre
+el mismo hueco, y las de objetos y poderes, el mismo cuadrado. Al editar una ficha de rol o del Manual, **«Sustituir
+en todo»** cambia una palabra por otra. «Cuándo se aplica», los nombres de tus datos y las variantes del Manual pueden
+llevar su versión en inglés, que sale con la bandera 🇺🇸.
+
 **Imágenes desde Google**: donde se pone una imagen de rol, «Google» abre una ventana con Google Imágenes; con el botón
 derecho, «Usar esta imagen», y se usa tal cual o se recorta.
 

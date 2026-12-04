@@ -69,7 +69,9 @@ The button has two tabs and a shared checkbox to add publisher and year:
    (🇪🇸), where you can also set the **name in Spanish**; **Reset** leaves it as it was read.
 5. In a role-playing record, press **+** under a power to add figures, defenses, a picture or a boost; **Fill from the
    text** proposes what it reads in the book, for you to review. For a vehicle, **+ Vehicle**.
-6. When you open **Characters**, what you typed in "Identify" shows as a suggestion.
+6. To see what changes between two forms, pick **Form** and **Compare with**.
+7. If the translation leaves the name in English, go to **Edit** and use **Replace everywhere**.
+8. When you open **Characters**, what you typed in "Identify" shows as a suggestion.
 
 ## AI assistant
 
