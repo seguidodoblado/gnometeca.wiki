@@ -116,6 +116,11 @@ ventana se puede maximizar. «Traducir lo que falta» usa Google (o tu asistente
 que guardas se inserta en el `rpg.json` oficial (sin segundo fichero), y se puede exportar a ZIP e importar (sin los
 nombres en español, que van con las traducciones).
 
+En el taller, cada bloque de texto se sube o se baja dentro de su apartado, y lo añadido a un poder le sigue. El
+botón **«Detalles»** de un bloque abre sus datos, mejoras, imágenes, forma y marca de equipamiento; allí lo añadido
+también se reordena. En la ficha, una imagen suelta lleva a su derecha los botones de editar y quitar, y el icono de
+**equipamiento** marcado se enciende como el de forma.
+
 **Extraer, recortar y retocar imágenes**: se arrastra un rectángulo sobre la figura en las páginas del PDF, o se
 abre una imagen tuya. «Quitar el fondo» borra el papel que toca el borde y conserva el interior de la figura; lo que
 ya era transparente se respeta. «Retocar a mano» abre el recorte con zoom y un pincel para borrar o recuperar, con

@@ -68,6 +68,8 @@ Hace falta [OpenCode](https://opencode.ai) instalado, con la orden `opencode` ac
 configurado en él. En **Ajustes → Asistente**, **Probar** comprueba que responde y cuántos modelos ofrece, sin
 enviar ningún mensaje. El paquete no lo instala.
 
+El **modelo para identificar** se elige ahí mismo o en el panel del asistente; vale en los dos sitios.
+
 ## Tus libros de personajes (opcional)
 
 En **Ajustes → Fuentes de datos**, añade tus volúmenes del *Official Handbook* y tus PDF del juego de rol de Marvel

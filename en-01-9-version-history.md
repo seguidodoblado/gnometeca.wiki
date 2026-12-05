@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.4.0 (2026-12-04)
+## Current version: 1.5.0 (2026-12-05)
 
 ## Main milestones
 
@@ -72,5 +72,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 - **1.4.0** — Laid-out long texts (automatic or with the assistant), out-of-quota notice, range and ammunition units,
   items that grant powers, “no record” marks, ComicVine powers by family, two Handbook versions for characters with two
   records, and zoom in the image extractor.
+- **1.5.0** — Reordering of workshop blocks and of the items in "Details", content years from a Universo Marvel series,
+  and the identification model also in Settings.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

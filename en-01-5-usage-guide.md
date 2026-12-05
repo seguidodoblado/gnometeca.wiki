@@ -33,6 +33,10 @@ The commands in this section and the next two are in the **Catalog** menu.
 - **Normalize folder…**: pick a GCD series first, press the button and choose the folder; it proposes the folder
   name and renames the files inside using the number they already carry (never inventing missing ones). Full
   preview before applying, all-or-nothing.
+- Two buttons next to the **content years** help find them. The **ComicVine** one works from the original title and
+  numbers. The **Universo Marvel** one lists what makes up the Spanish series (annuals and specials included; dates
+  show for records already saved), you mark **First** and **Last**, and the years come from the originals of those two
+  issues, the only records looked up.
 - Every rename is logged and can be undone from **Settings**.
 
 ## Organizing the collection

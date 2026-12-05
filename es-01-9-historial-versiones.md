@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 1.4.0 (2026-12-04)
+## Versión actual: 1.5.0 (2026-12-05)
 
 ## Hitos principales
 
@@ -71,5 +71,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 - **1.4.0** — Textos largos maquetados (solos o con el asistente), aviso de cuota agotada, unidades de alcance y munición,
   objetos que otorgan poderes, «Sin ficha», poderes de ComicVine por familias, dos versiones por personaje en el Handbook
   cuando tiene dos fichas, y zoom en el extractor de imágenes.
+- **1.5.0** — Orden de los bloques en el taller y de lo añadido en «Detalles», años del contenido desde una serie de
+  Universo Marvel y modelo para identificar también en Ajustes.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

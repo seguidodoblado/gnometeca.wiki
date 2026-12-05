@@ -68,6 +68,8 @@ It needs [OpenCode](https://opencode.ai) installed, with the `opencode` command 
 up in it. In **Settings → Assistant**, **Test** checks that it answers and how many models it offers, without sending
 any message. The package doesn't install it.
 
+The **model used to identify** is chosen there or in the assistant panel; it applies to both.
+
 ## Your character books (optional)
 
 In **Settings → Data sources**, add your *Official Handbook* volumes and your TSR Marvel role-playing PDFs. The app

@@ -113,6 +113,11 @@ maximised. "Translate what is missing" uses Google (or your assistant); "Review 
 inserted into the official `rpg.json` (no second file), and can be exported to a ZIP and imported (without the Spanish
 names, which are stored with the translations).
 
+In the workshop, each text block moves up or down within its section, and whatever you added to a power follows it.
+A block's **"Details"** button opens its data, boosts, pictures, form and equipment mark; the added items can be
+reordered there too. On the record, a lone picture has its edit and remove buttons to its right, and a set
+**equipment** icon lights up like the form one.
+
 **Extracting, cropping and retouching pictures**: drag a rectangle over the figure on the PDF pages, or open a
 picture of your own. "Remove the background" erases the paper touching the edge and keeps the inside of the figure;
 what was already transparent is respected. "Retouch by hand" opens the crop with zoom and a brush to erase or

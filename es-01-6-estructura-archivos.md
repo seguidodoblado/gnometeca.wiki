@@ -85,7 +85,7 @@ src/gnometeca/
 ├── tebeosfera.py      # Cliente e índice de Tebeosfera
 ├── tbficha.py         # Parser de fichas de Tebeosfera
 ├── comicvine.py       # Cliente mínimo de la API de ComicVine
-├── originals.py       # Años del material original (vía ComicVine)
+├── originals.py       # Años del material original (vía ComicVine o una serie de Universo Marvel)
 ├── wikipedia.py       # Personajes en la Wikipedia en español (su API oficial)
 ├── wikiarticle.py     # Partes de un artículo de Wikipedia que enseña el panel
 ├── personajes.py      # Fichas de personajes de Universo Marvel: índice y enlaces

@@ -33,6 +33,10 @@ Las órdenes de esta sección y de las dos siguientes están en el menú **Catal
 - **Normalizar carpeta…**: elige antes una serie de GCD, pulsa el botón y elige la carpeta; propone el nombre de
   carpeta y renombra los archivos de dentro con el número que ya traen (sin inventar los que faltan). Vista previa
   completa antes de aplicar, todo o nada.
+- Para los **años del contenido**, junto a su casilla hay dos botones. El de **ComicVine** los calcula a partir del
+  título original y sus números. El de **Universo Marvel** enseña lo que compone la serie española (anuales y
+  especiales incluidos; la fecha sale en las fichas ya guardadas), marcas **Primero** y **Último** y toma los años de
+  los originales de esos dos números, que son las únicas fichas que se consultan.
 - Cada renombrado se registra y se deshace desde **Ajustes**.
 
 ## Organizar la colección
