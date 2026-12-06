@@ -215,7 +215,11 @@ i18n-extract.sh        # Regenerates the template and updates the .po files
 i18n-compile.sh        # Compiles the .po files into the .mo files in src/gnometeca/i18n/
 tests/test_i18n.py     # Tests for the language and catalog consistency
 tests/test_gui.py      # Launches the interface tests in an isolated environment
-tests/gui/             # Flows on the real window (test_flows.py)
+tests/gui/             # Flows on the real window (test_flows.py), their scaffolding (conftest.py) and doubles (fakes.py)
+tests/covers.py        # Synthetic covers for the tests
+tests/test_packaging.py # Checks that debian/control matches the built package
+build-deb.sh           # Builds the .deb
+debian/                # Package files (changelog, control, rules, copyright, launcher, man pages…)
 ```
 
 See also: [Technical Specifications](en-01-3-technical-specifications).

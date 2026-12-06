@@ -90,10 +90,13 @@ pytest
 ruff check .
 ```
 
-`pytest` incluye las pruebas de la interfaz. Se ejecutan en otro proceso, con un servidor X virtual, un bus D-Bus y un
-`HOME` temporales, así que no abren ventanas en tu escritorio ni tocan tus datos. Necesitan PyGObject con GTK 4,
-`xvfb-run` y `dbus-run-session` (paquetes `xvfb`, `xauth` y `dbus-daemon`); si falta algo, se omiten. Para ejecutar solo
-estas, `pytest tests/test_gui.py`; con `GNOMETECA_REQUIRE_GUI=1`, lo que falte es un fallo y no una omisión. Cubren
+`pytest` incluye las pruebas de la interfaz. Se ejecutan en otro proceso aislado: sin red, con un servidor X virtual,
+un bus D-Bus sin activación de servicios (ni llavero ni portales), un entorno construido desde cero y un `HOME` temporal,
+así que no abren ventanas en tu escritorio ni tocan tus datos. Necesitan PyGObject con GTK 4, `xvfb-run`,
+`dbus-run-session` y `unshare` (paquetes `xvfb`, `xauth`, `dbus-daemon` y `util-linux`) y permiso para crear espacios de
+nombres sin privilegios; si falta algo, se omiten. En Ubuntu 24.04, AppArmor lo restringe
+(`sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0`). Para ejecutar solo estas, `pytest tests/test_gui.py`;
+con `GNOMETECA_REQUIRE_GUI=1`, lo que falte es un fallo y no una omisión. Tardan varios minutos. Cubren, entre otros,
 abrir un cómic, los metadatos, la transferencia a GCstar, ajustes, copia de seguridad, indexación y «Acerca de», pero no
 el aspecto ni el ratón y el teclado.
 
