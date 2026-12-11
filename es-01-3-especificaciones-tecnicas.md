@@ -78,8 +78,12 @@ pendientes de ese personaje (no las páginas) a Google o, si lo eliges, a tu mod
 
 Lo que añades a un poder se guarda en `rpg.json` como dato estructurado, separado de lo leído del libro: niveles, daño
 con una **clave fija en inglés** para su tipo (`Shooting`, `Energy`…), defensas por tipo con claves propias, datos
-libres, imagen, mejoras, formas y nombre propio. Un vehículo es lo que tiene al menos dos de Cuerpo, Control y
-Velocidad. «Rellenar desde el texto» se hace en tu equipo, sin red ni modelos, igual que el marcado de niveles en las
+libres, imagen, mejoras y formas (con datos distintos por forma), con un **tipo** (Ataque, Defensa, Alteración o
+Equipamiento) y **manifestaciones** con nombre propio como hijos, a un solo nivel; cada poder, objeto y manifestación lleva
+un identificador interno estable y puede llevar un efecto sobre otro personaje. Un vehículo es el objeto de tipo
+Equipamiento que tiene al menos dos de Cuerpo, Control y Velocidad como hijos (o, en datos anteriores, como datos
+sueltos); qué poder otorga un objeto ya no se deduce, solo cuenta si lo marcas. Los datos guardados antes se migran con
+copia de seguridad previa, acotada a `rpg.json` y `rpg-es.json`. «Rellenar desde el texto» se hace en tu equipo, sin red ni modelos, igual que el marcado de niveles en las
 descripciones: en español, las palabras corrientes («bueno», «normal») solo cuentan si el inglés del libro nombra ese
 nivel o van junto a «rango», «intensidad» o «nivel».
 

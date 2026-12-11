@@ -60,11 +60,12 @@ sources:
 - **ComicVine**: the ComicVine character, in sections, with its history; translated with Google (or your assistant, if you choose it in Settings) only when you
   ask, and the original is always one click away.
 
-**Edit** (a round button beside the flags, next to the «文A» translate one) appears in the Handbook and role-playing records, with the original (🇺🇸) and with the translation (🇪🇸):
-with the original you correct what was read from the book, without going through the workshop, and only what changes
+**Edit** (a round button beside the flags, next to the «文A» translate one) appears in the Handbook records, with the original (🇺🇸) and with the translation (🇪🇸):
+with the original you correct what was read from the book, and only what changes
 is stored; with the translation you correct the Spanish and set the **name in Spanish**, shown on top with the
 book's name below. The automatic translation starts from the already corrected English and your Spanish
-corrections are not lost. "Remove my corrections" acts separately on each language.
+corrections are not lost. "Remove my corrections" acts separately on each language. Role-playing records no longer have an inline editor: the
+round edit button opens that same entry in the workshop, which is the only place where it is corrected.
 
 The source bar is centred: the web sources first (Universo Marvel, Wikipedia, ComicVine) and, after a line, your books
 (Handbook and role-playing game).
@@ -77,16 +78,21 @@ rung.
 
 **Role-playing record**: below the abilities, the **power summary** (powers with level, damage and range; defenses by
 type; equipment; vehicles) and then the sections: Powers (folded), personal data, Talents, Contacts, Roleplaying and
-History. Clicking a name in the summary takes you to it. Each power or item can be given a **level, material strength,
-damage and its type, range, ammunition, protections and resistances, figures of its own, a picture and boosts**, the
-form it belongs to, whether it is equipment and a **name of its own** (in Spanish and in English). Under the 🇺🇸 flag the
+History. Clicking a name in the summary takes you to it. Each power or item is
+**one Power with a type** (Attack, Defense, Alteration or Equipment) and carries a **level, material strength, damage and
+its type, range, ammunition, protections and resistances, figures of its own, a picture and boosts**, and the form it
+belongs to (that data can differ in each form). Whatever has a name of its own (in Spanish and in English) is a
+**manifestation**: a child of the power, one level deep, that folds and unfolds; a chip with their number folds and
+unfolds those of the power, and "Fold all" / "Unfold all" acts on the whole section. A power can also carry an
+**Effect**: it affects another character instead of its own, with free text. Under the 🇺🇸 flag the
 record is shown in English, labels included; controls and forms stay in the application's language.
 
 **Forms, ranks and texts**: with "Compare with", the abilities and the summary show below each value the other form's
 one and the column shifts (CS) it gains (green) or loses (red). In power descriptions every rank is bold and in its
 colour (in Spanish, Shift and Class read "Divino" and "Cósmico"). The character picture always takes the same frame,
-and item and power pictures the same square. When editing a role-playing or Handbook record, **"Replace everywhere"**
-swaps one word for another. "When it applies", the names of your own figures and Handbook variants can have an English
+and item and power pictures the same square. When editing a Handbook or Manual record, **"Replace everywhere"**
+swaps one word for another; the workshop has the same row per character, acting on everything written, in both
+languages, and on what is already added. "When it applies", the names of your own figures and Handbook variants can have an English
 version, shown under the 🇺🇸 flag.
 
 **Pictures from Google**: wherever a role-playing picture goes, "Google" opens a Google Images window; right click, "Use
@@ -117,6 +123,11 @@ In the workshop, each text block moves up or down within its section, and whatev
 A block's **"Details"** button opens its data, boosts, pictures, form and equipment mark; the added items can be
 reordered there too. On the record, a lone picture has its edit and remove buttons to its right, and a set
 **equipment** icon lights up like the form one.
+
+When the workshop opens with data from earlier versions you are offered **"Unify"**: it merges the powers that the book
+spreads over several entries of one block and gives a type to the powers and items of your records, with a backup first
+and a summary of what changes; afterwards it is worth reviewing each proposed type. Every power, item and named addition
+also carries an internal identifier that is not shown and does not change when you rename, translate or move it.
 
 **Extracting, cropping and retouching pictures**: drag a rectangle over the figure on the PDF pages, or open a
 picture of your own. "Remove the background" erases the paper touching the edge and keeps the inside of the figure;

@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.5.0 (2026-12-05)
+## Current version: 1.6.0 (2026-12-11)
 
 ## Main milestones
 
@@ -74,5 +74,9 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   records, and zoom in the image extractor.
 - **1.5.0** — Reordering of workshop blocks and of the items in "Details", content years from a Universo Marvel series,
   and the identification model also in Settings.
+- **1.6.0** — Unified Power with a type (Attack, Defense, Alteration, Equipment) and foldable manifestations, with migration of
+  what you saved (preview and backup); stable internal identifier; effect on another character; data that differs per form;
+  the workshop as the only place where a role-playing record is corrected, with "Replace everywhere" per character; and
+  GTK warnings fixed.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

@@ -69,12 +69,14 @@ El botón **Buscar fuera** tiene dos pestañas y una casilla común para añadir
    si no, eliges la ficha y se recuerda.
 3. Con la aplicación en español puedes pulsar **Traducir** («文A», con Google o tu asistente) y alternar con el original
    mediante las banderas.
-4. Compara con las páginas y corrige lo que haga falta con **Editar**, tanto en el original (🇺🇸) como en la traducción
-   (🇪🇸), donde además puedes poner el **nombre en español**; **Restablecer** lo deja como se leyó.
-5. En una ficha de rol, pulsa **+** bajo un poder para añadirle datos, defensas, imagen o una mejora; **Rellenar desde
+4. Compara con las páginas y corrige lo que haga falta con **Editar**: en el Handbook, tanto en el original (🇺🇸) como en
+   la traducción (🇪🇸), donde además puedes poner el **nombre en español**; en el juego de rol, el botón abre la ficha en
+   el taller. **Restablecer** lo deja como se leyó.
+5. En una ficha de rol, pulsa **+** bajo un poder para añadirle datos, defensas, imagen, una mejora o una
+   **manifestación** (lo que tiene nombre propio); **Rellenar desde
    el texto** propone lo que lee en el libro, para que lo revises. Para un vehículo, **+ Vehículo**.
 6. Para ver qué cambia entre dos formas, elige **Forma** y **Comparar con**.
-7. Si la traducción deja el nombre en inglés, entra en **Editar** y usa **Sustituir en todo**.
+7. Si la traducción deja el nombre en inglés, usa **Sustituir en todo** en el editor del Handbook o en la fila del taller.
 8. Al abrir **Personajes**, lo escrito en «Identificar» aparece como sugerencia.
 
 ## Asistente de IA

@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 1.5.0 (2026-12-05)
+## Versión actual: 1.6.0 (2026-12-11)
 
 ## Hitos principales
 
@@ -73,5 +73,9 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   cuando tiene dos fichas, y zoom en el extractor de imágenes.
 - **1.5.0** — Orden de los bloques en el taller y de lo añadido en «Detalles», años del contenido desde una serie de
   Universo Marvel y modelo para identificar también en Ajustes.
+- **1.6.0** — Poder unificado con tipo (Ataque, Defensa, Alteración, Equipamiento) y manifestaciones plegables, con migración
+  de lo guardado (vista previa y copia de seguridad); identificador interno estable; efecto sobre otro personaje; datos
+  distintos por forma; el taller como único sitio donde se corrige una ficha de rol, con «Sustituir en todo» por personaje;
+  y avisos de GTK corregidos.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

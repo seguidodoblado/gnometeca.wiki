@@ -62,11 +62,12 @@ entre las fuentes disponibles:
 - **ComicVine**: el personaje de ComicVine, en apartados, con la historia; se traduce con Google (o tu asistente, si lo
   eliges en Ajustes), solo cuando lo pides, y el original está siempre a un clic.
 
-**Editar** (un botón redondo junto a las banderas, con el de traducir «文A») sale en las fichas del Handbook y del juego de rol, con el original (🇺🇸) y con la traducción (🇪🇸): con el
-original corriges lo leído del libro, sin pasar por el taller, y se guarda solo lo que cambia; con la traducción
+**Editar** (un botón redondo junto a las banderas, con el de traducir «文A») sale en las fichas del Handbook, con el original (🇺🇸) y con la traducción (🇪🇸): con el
+original corriges lo leído del libro, y se guarda solo lo que cambia; con la traducción
 corriges el español y pones el **nombre en español**, que sale arriba con el del libro debajo. La traducción
 automática parte del inglés ya corregido y tus correcciones en español no se pierden. «Quitar mis correcciones»
-actúa por separado en cada lengua.
+actúa por separado en cada lengua. En las fichas del juego de rol ya no hay editor en línea: el botón redondo de editar
+abre esa misma ficha en el taller, que es el único sitio donde se corrige.
 
 La barra de fuentes va centrada: primero las webs (Universo Marvel, Wikipedia, ComicVine) y, tras una línea, tus libros
 (Handbook y juego de rol).
@@ -78,16 +79,21 @@ selectores quedan en una columna y los datos en dos; en el Manual cada apartado 
 
 **Ficha de rol**: bajo las características, el **resumen de poderes** (poderes con nivel, daño y alcance; defensas por
 tipo; equipamiento; vehículos) y después los apartados: Poderes (plegados), Datos personales, Talentos, Contactos,
-Interpretación e Historia. Pulsar un nombre del resumen lleva a él. A cada poder u objeto se le añaden **nivel,
-resistencia del material, daño y su tipo, alcance, munición, protecciones y resistencias, datos propios, imagen y
-mejoras**, de qué forma es, si es equipamiento y un **nombre propio** (en español y en inglés). Con la bandera 🇺🇸 la
+Interpretación e Historia. Pulsar un nombre del resumen lleva a él. Cada poder u objeto es
+**un Poder con su tipo** (Ataque, Defensa, Alteración o Equipamiento) y lleva **nivel, resistencia del material, daño y su
+tipo, alcance, munición, protecciones y resistencias, datos propios, imagen y mejoras**, y de qué forma es (esos datos
+pueden ser distintos en cada forma). Lo que tiene nombre propio (en español y en inglés) es una **manifestación**: un
+hijo del poder, a un solo nivel, que se pliega y despliega; un chip con su número pliega y despliega las del poder, y
+«Plegar todo» / «Desplegar todo» actúa sobre toda la sección. Un poder puede llevar además un **Efecto**: que afecta a
+otro personaje en vez de al propio, con texto libre. Con la bandera 🇺🇸 la
 ficha sale en inglés, rótulos incluidos; los controles y los formularios siguen en el idioma de la aplicación.
 
 **Formas, niveles y textos**: con «Comparar con», las características y el resumen muestran debajo la cifra de la otra
 forma y los niveles (CS) que gana (en verde) o pierde (en rojo). En las descripciones de los poderes, cada nivel va en
 negrita y en su color (en español, «Divino» y «Cósmico» para los Shift y Class). La imagen del personaje ocupa siempre
-el mismo hueco, y las de objetos y poderes, el mismo cuadrado. Al editar una ficha de rol o del Manual, **«Sustituir
-en todo»** cambia una palabra por otra. «Cuándo se aplica», los nombres de tus datos y las variantes del Manual pueden
+el mismo hueco, y las de objetos y poderes, el mismo cuadrado. Al editar una ficha del Handbook o del Manual, **«Sustituir
+en todo»** cambia una palabra por otra; en el taller hay una fila igual por personaje, que actúa en todo lo escrito, en
+los dos idiomas y en lo ya añadido. «Cuándo se aplica», los nombres de tus datos y las variantes del Manual pueden
 llevar su versión en inglés, que sale con la bandera 🇺🇸.
 
 **Imágenes desde Google**: donde se pone una imagen de rol, «Google» abre una ventana con Google Imágenes; con el botón
@@ -120,6 +126,11 @@ En el taller, cada bloque de texto se sube o se baja dentro de su apartado, y lo
 botón **«Detalles»** de un bloque abre sus datos, mejoras, imágenes, forma y marca de equipamiento; allí lo añadido
 también se reordena. En la ficha, una imagen suelta lleva a su derecha los botones de editar y quitar, y el icono de
 **equipamiento** marcado se enciende como el de forma.
+
+Al abrir el taller con datos de versiones anteriores se te ofrece **«Unificar»**: funde los poderes que el libro reparte
+en varias entradas de un mismo bloque y da su tipo a los poderes y objetos de tus fichas, con una copia de seguridad
+previa y un resumen de lo que cambia; después conviene revisar el tipo propuesto de cada uno. Cada poder, objeto y
+añadido con nombre lleva además un identificador interno que no se ve y no cambia al renombrarlo, traducirlo o moverlo.
 
 **Extraer, recortar y retocar imágenes**: se arrastra un rectángulo sobre la figura en las páginas del PDF, o se
 abre una imagen tuya. «Quitar el fondo» borra el papel que toca el borde y conserva el interior de la figura; lo que
