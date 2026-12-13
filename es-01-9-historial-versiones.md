@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 1.6.0 (2026-12-11)
+## Versión actual: 1.7.0 (2026-12-13)
 
 ## Hitos principales
 
@@ -77,5 +77,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   de lo guardado (vista previa y copia de seguridad); identificador interno estable; efecto sobre otro personaje; datos
   distintos por forma; el taller como único sitio donde se corrige una ficha de rol, con «Sustituir en todo» por personaje;
   y avisos de GTK corregidos.
+- **1.7.0** — Poderes con varios aspectos, vehículo propio, datos por forma, rediseño del formulario de edición, las tres
+  escalas de cada nivel y rangos Nulo y Más allá; se retiran el buscador de imágenes y el relleno desde el texto.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

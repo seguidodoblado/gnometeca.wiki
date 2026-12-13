@@ -49,14 +49,12 @@ sources:
 - **Role-playing game** (your TSR books): the pages on top, then a star chart of the seven abilities, tables with
   rank names (colour-coded by rank), the Health and Karma check and the text sections. If the character has several
   forms, a picker switches between them and you can compare them. At the top, your picture and the thumbnail of the
-  pages, which opens all of them in a large window (wheel to move, Shift + wheel to zoom); under the picture, small
-  icons: change it, **extract one from the PDF**, crop or retouch the current one, remove it and **edit in the
-  workshop**, which opens that entry in the entry workshop. A known record shows at once; only the first time does the
+  pages, which opens all of them in a large window (wheel to move, Shift + wheel to zoom); The picture can only be viewed and enlarged: it is changed,
+  extracted, retouched or removed in the workshop, reached with **edit in the workshop**. A known record shows at once; only the first time does the
   PDF have to be read.
-  "Abilities" and "Personal data" fold like the other sections, and what you open or close is remembered when the
-  record is redrawn. The sums sentence is green when they match and in the warning colour when they do not. The ⓘ
-  button at the chart's corner opens a window with how Health and Karma are calculated and the scale of values: the 16
-  levels (from Feeble to Class 5000), with their colour, code and English word.
+  A record always opens with only "Abilities" and the summary unfolded. The sums sentence is green when they match and in the warning colour when they do not. The ⓘ
+  button at the chart's corner opens a window with how Health and Karma are calculated and the scale of values: the 18
+  levels (from Null to Beyond), with their colour, code and English word.
 - **ComicVine**: the ComicVine character, in sections, with its history; translated with Google (or your assistant, if you choose it in Settings) only when you
   ask, and the original is always one click away.
 
@@ -79,12 +77,14 @@ rung.
 **Role-playing record**: below the abilities, the **power summary** (powers with level, damage and range; defenses by
 type; equipment; vehicles) and then the sections: Powers (folded), personal data, Talents, Contacts, Roleplaying and
 History. Clicking a name in the summary takes you to it. Each power or item is
-**one Power with a type** (Attack, Defense, Alteration or Equipment) and carries a **level, material strength, damage and
-its type, range, ammunition, protections and resistances, figures of its own, a picture and boosts**, and the form it
-belongs to (that data can differ in each form). Whatever has a name of its own (in Spanish and in English) is a
-**manifestation**: a child of the power, one level deep, that folds and unfolds; a chip with their number folds and
-unfolds those of the power, and "Fold all" / "Unfold all" acts on the whole section. A power can also carry an
-**Effect**: it affects another character instead of its own, with free text. Under the 🇺🇸 flag the
+**one Power with its aspects** (Attack, Defense and Alteration, several at once if needed, plus the equipment
+mark) and carries a **level, material strength, damage and its type, range, ammunition, protections and resistances,
+figures of its own, a picture and boosts**, and the form it belongs to. Vehicles have a nature of their own, with Body,
+Control, Speed and Protection. Whatever has a name of its own is a **manifestation**: a child of the power, one level
+deep, that folds and unfolds; a chip with their number folds and unfolds those of the power, and "Fold all" / "Unfold
+all" acts on the whole section. A power can also carry an **Effect** on another character. Powers that change between
+forms are marked. Clicking a ranked band unfolds the game's **three scales** (ordinary, divine and cosmic) below it,
+showing where the value falls. Under the 🇺🇸 flag the
 record is shown in English, labels included; controls and forms stay in the application's language.
 
 **Forms, ranks and texts**: with "Compare with", the abilities and the summary show below each value the other form's
@@ -94,9 +94,6 @@ and item and power pictures the same square. When editing a Handbook or Manual r
 swaps one word for another; the workshop has the same row per character, acting on everything written, in both
 languages, and on what is already added. "When it applies", the names of your own figures and Handbook variants can have an English
 version, shown under the 🇺🇸 flag.
-
-**Pictures from Google**: wherever a role-playing picture goes, "Google" opens a Google Images window; right click, "Use
-this image", then use it as it is or crop it.
 
 **Long texts**: they are laid out by themselves when the text marks it (dashed lists, “;”-separated relations,
 “Name (P):” headings). For unmarked prose, the **Lay out with the assistant** icon, next to the pencil, proposes a split
@@ -120,13 +117,13 @@ inserted into the official `rpg.json` (no second file), and can be exported to a
 names, which are stored with the translations).
 
 In the workshop, each text block moves up or down within its section, and whatever you added to a power follows it.
-A block's **"Details"** button opens its data, boosts, pictures, form and equipment mark; the added items can be
-reordered there too. On the record, a lone picture has its edit and remove buttons to its right, and a set
-**equipment** icon lights up like the form one.
+A block's **"Details"** button opens its aspects, data, boosts, picture, form and equipment mark in a window that can be
+maximised; "Same in all the character's Forms" switches between a single value and one per form. The added items can be
+reordered there too. Blocks fold, are copied to another character with **Copy to**, and the form tabs can be reordered.
 
 When the workshop opens with data from earlier versions you are offered **"Unify"**: it merges the powers that the book
-spreads over several entries of one block and gives a type to the powers and items of your records, with a backup first
-and a summary of what changes; afterwards it is worth reviewing each proposed type. Every power, item and named addition
+spreads over several entries of one block and gives their aspects to the powers and items of your records, with a backup first
+and a summary of what changes; afterwards it is worth reviewing the proposed aspects. Every power, item and named addition
 also carries an internal identifier that is not shown and does not change when you rename, translate or move it.
 
 **Extracting, cropping and retouching pictures**: drag a rectangle over the figure on the PDF pages, or open a

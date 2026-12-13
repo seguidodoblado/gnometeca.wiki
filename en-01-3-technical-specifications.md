@@ -78,18 +78,13 @@ character's pending data and texts (not the pages) to Google or, if you choose i
 
 What you add to a power is stored in `rpg.json` as structured data, apart from what was read from the book: levels,
 damage with a **fixed English key** for its type (`Shooting`, `Energy`…), defenses by type with keys of their own, free
-figures, picture, boosts and forms (with different data per form), with a **type** (Attack, Defense, Alteration or
-Equipment) and **manifestations** with a name of their own as children, one level deep; every power, item and
-manifestation carries a stable internal identifier and can carry an effect on another character. A vehicle is the
-Equipment-type item that has at least two of Body, Control and Speed as children (or, in older data, as loose figures);
+figures, picture, boosts and forms (with different data per form), with its **aspects** (Attack, Defense and Alteration, combinable) and the equipment
+mark, and **manifestations** with a name of their own as children, one level deep; every power, item and
+manifestation carries a stable internal identifier and can carry an effect on another character. A vehicle has an explicit nature, with Body, Control, Speed and Protection;
 which power an item grants is no longer deduced, it only counts if you mark it. Data saved earlier is migrated with a
-backup first, limited to `rpg.json` and `rpg-es.json`.  "Fill
-from the text" runs on your computer, with no network or model, and so does rank highlighting in descriptions: in
+backup first, limited to `rpg.json` and `rpg-es.json`.  Rank highlighting in descriptions runs on your computer, with no network or model: in
 Spanish, everyday words ("bueno", "normal") only count if the book's English names that rank or they sit next to
 "rango", "intensidad" or "nivel".
-
-**Google Images** is a WebKit window with an ephemeral session that you browse; the application neither reads nor
-crawls its results and only downloads the picture you pick.
 
 ## AI assistant (Agent Client Protocol)
 

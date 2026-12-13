@@ -53,12 +53,11 @@ entre las fuentes disponibles:
   características (con el color de cada rango), las tablas con el nombre de cada rango, la comprobación de salud y
   karma y los textos. Si el personaje tiene varias formas, un selector las alterna y puedes compararlas. Arriba, tu
   imagen y la miniatura de las páginas, que abre todas en una ventana grande (rueda para moverse, Mayús + rueda
-  para el zoom); debajo de la imagen, iconos pequeños: cambiarla, **extraer una del PDF**, recortar o retocar la que
-  hay, quitarla y **editar en el taller**, que abre esa ficha en el taller de fichas. Una ficha ya conocida sale al
-  momento; solo la primera vez hay que leer el PDF. «Características» y «Datos personales» se pliegan como el resto de apartados, y lo
-  que abres o cierras se recuerda al redibujar. La frase de las sumas sale en verde si cuadran y en el color de aviso
+  para el zoom). La imagen solo se ve y se amplía: se cambia, extrae, retoca o quita en el taller, al que lleva el botón
+  **editar en el taller**. Una ficha ya conocida sale al
+  momento; solo la primera vez hay que leer el PDF. La ficha abre siempre con solo «Características» y el resumen desplegados. La frase de las sumas sale en verde si cuadran y en el color de aviso
   si no. El botón ⓘ de la esquina del gráfico abre una ventana con cómo se calculan la salud y el
-  karma y la escala de valores: los 16 niveles (de Endeble a Class 5000), con su color, su sigla y la palabra inglesa.
+  karma y la escala de valores: los 18 niveles (de Nulo a Más allá), con su color, su sigla y la palabra inglesa.
 - **ComicVine**: el personaje de ComicVine, en apartados, con la historia; se traduce con Google (o tu asistente, si lo
   eliges en Ajustes), solo cuando lo pides, y el original está siempre a un clic.
 
@@ -80,12 +79,14 @@ selectores quedan en una columna y los datos en dos; en el Manual cada apartado 
 **Ficha de rol**: bajo las características, el **resumen de poderes** (poderes con nivel, daño y alcance; defensas por
 tipo; equipamiento; vehículos) y después los apartados: Poderes (plegados), Datos personales, Talentos, Contactos,
 Interpretación e Historia. Pulsar un nombre del resumen lleva a él. Cada poder u objeto es
-**un Poder con su tipo** (Ataque, Defensa, Alteración o Equipamiento) y lleva **nivel, resistencia del material, daño y su
-tipo, alcance, munición, protecciones y resistencias, datos propios, imagen y mejoras**, y de qué forma es (esos datos
-pueden ser distintos en cada forma). Lo que tiene nombre propio (en español y en inglés) es una **manifestación**: un
-hijo del poder, a un solo nivel, que se pliega y despliega; un chip con su número pliega y despliega las del poder, y
-«Plegar todo» / «Desplegar todo» actúa sobre toda la sección. Un poder puede llevar además un **Efecto**: que afecta a
-otro personaje en vez de al propio, con texto libre. Con la bandera 🇺🇸 la
+**un Poder con sus aspectos** (Ataque, Defensa y Alteración, varios a la vez si hace
+falta, más la marca de equipamiento) y lleva **nivel, resistencia del material, daño y su tipo, alcance, munición,
+protecciones y resistencias, datos propios, imagen y mejoras**, y de qué forma es. Los vehículos tienen naturaleza
+propia, con Cuerpo, Control, Velocidad y Protección. Lo que tiene nombre propio es una **manifestación**: un hijo del
+poder, a un solo nivel, que se pliega y despliega; un chip con su número pliega y despliega las del poder, y «Plegar
+todo» / «Desplegar todo» actúa sobre toda la sección. Un poder puede llevar además un **Efecto** sobre otro personaje.
+Los poderes que cambian de una forma a otra llevan una marca. Al pulsar una banda con rango se despliegan debajo las
+**tres escalas** del juego (corriente, divina y cósmica) con el sitio del valor. Con la bandera 🇺🇸 la
 ficha sale en inglés, rótulos incluidos; los controles y los formularios siguen en el idioma de la aplicación.
 
 **Formas, niveles y textos**: con «Comparar con», las características y el resumen muestran debajo la cifra de la otra
@@ -95,9 +96,6 @@ el mismo hueco, y las de objetos y poderes, el mismo cuadrado. Al editar una fic
 en todo»** cambia una palabra por otra; en el taller hay una fila igual por personaje, que actúa en todo lo escrito, en
 los dos idiomas y en lo ya añadido. «Cuándo se aplica», los nombres de tus datos y las variantes del Manual pueden
 llevar su versión en inglés, que sale con la bandera 🇺🇸.
-
-**Imágenes desde Google**: donde se pone una imagen de rol, «Google» abre una ventana con Google Imágenes; con el botón
-derecho, «Usar esta imagen», y se usa tal cual o se recorta.
 
 **Textos largos**: se maquetan solos cuando el propio texto lo marca (listas con guiones, relaciones separadas por «;»,
 apartados «Nombre (P):»). Para la prosa sin marcas, el icono **Maquetar con el asistente**, junto al lápiz, propone un
@@ -123,13 +121,14 @@ que guardas se inserta en el `rpg.json` oficial (sin segundo fichero), y se pued
 nombres en español, que van con las traducciones).
 
 En el taller, cada bloque de texto se sube o se baja dentro de su apartado, y lo añadido a un poder le sigue. El
-botón **«Detalles»** de un bloque abre sus datos, mejoras, imágenes, forma y marca de equipamiento; allí lo añadido
-también se reordena. En la ficha, una imagen suelta lleva a su derecha los botones de editar y quitar, y el icono de
-**equipamiento** marcado se enciende como el de forma.
+botón **«Detalles»** de un bloque abre sus aspectos, datos, mejoras, imagen, forma y marca de equipamiento en una
+ventana que se puede maximizar; «Igual en todas las Formas del personaje» alterna entre un valor único y uno por forma.
+Allí lo añadido también se reordena. Los bloques se pliegan, se copian a otro personaje con **Copiar a** y las pestañas
+de las formas se reordenan.
 
 Al abrir el taller con datos de versiones anteriores se te ofrece **«Unificar»**: funde los poderes que el libro reparte
-en varias entradas de un mismo bloque y da su tipo a los poderes y objetos de tus fichas, con una copia de seguridad
-previa y un resumen de lo que cambia; después conviene revisar el tipo propuesto de cada uno. Cada poder, objeto y
+en varias entradas de un mismo bloque y da sus aspectos a los poderes y objetos de tus fichas, con una copia de seguridad
+previa y un resumen de lo que cambia; después conviene revisar los aspectos propuestos de cada uno. Cada poder, objeto y
 añadido con nombre lleva además un identificador interno que no se ve y no cambia al renombrarlo, traducirlo o moverlo.
 
 **Extraer, recortar y retocar imágenes**: se arrastra un rectángulo sobre la figura en las páginas del PDF, o se

@@ -26,7 +26,6 @@ La primera vez que arranca viniendo del nombre anterior de la aplicación, mueve
 | `~/.cache/gnometeca/icons` | Iconos de las webs (desplegable y créditos) |
 | `~/.cache/gnometeca/miniaturas` | Miniaturas de las páginas de las fichas (se rehacen solas) |
 | `~/.cache/gnometeca/ai` | Carpeta de trabajo del asistente de IA (solo la portada) |
-| `~/.cache/gnometeca/imagesearch` | La última imagen elegida en Google |
 | `~/.cache/gnometeca/webkit` y `~/.local/share/gnometeca/webkit` | Caché y cookies del panel WebKit (sin cookies persistentes salvo `cf_clearance` de GCD, en memoria) |
 | `~/.local/share/gnometeca/logos` | Logotipos de editorial que añade el propio usuario |
 
@@ -113,7 +112,6 @@ src/gnometeca/
 ├── versions.py        # Versiones de un personaje (libros) y su rótulo
 ├── boosts.py          # Lo que añades a una ficha de rol y las mejoras que dan
 ├── rpgsummary.py      # Resumen de poderes, equipamiento, vehículos y defensas
-├── rpgfill.py         # Propone datos de un poder leyendo su texto, sin red
 ├── rpgforms.py        # Datos personales de cada forma
 ├── rankwords.py       # Dónde se nombra un nivel en la descripción de un poder
 ├── units.py           # Unidades del alcance y de la munición
@@ -121,7 +119,6 @@ src/gnometeca/
 ├── textlayout.py      # Reparte un texto largo en párrafos y listas sin tocar sus palabras
 ├── layouts.py         # Pide al asistente ese reparto y guarda el que aceptes
 ├── personas.py        # Plantillas de asistente
-├── imagesearch.py     # Google Imágenes: dirección y descarga de la elegida
 ├── sources.py         # Webs de búsqueda y tiendas
 │
 │   # ── Metadatos, nombres y exportación
@@ -184,6 +181,7 @@ src/gnometeca/
     ├── cvpanel.py     # Personajes de ComicVine: pestaña, lista para elegir y traducción
     ├── powerchips.py  # Las etiquetas de poderes, en filas que se adaptan
     ├── rpgchart.py    # Gráfico de estrella de las características
+    ├── rpgscale.py    # Las tres escalas de un nivel, desplegadas bajo su banda
     ├── arranged.py    # Caja que coloca ella misma a sus hijos
     ├── replacebar.py  # La fila «Sustituir en todo» de los editores de fichas
     ├── layoutbar.py   # Textos largos maquetados y «Maquetar con el asistente»
@@ -192,7 +190,6 @@ src/gnometeca/
     ├── versionrow.py  # La fila «Versión» de las fichas
     ├── unitinput.py   # Casillas de alcance y munición: cantidad y unidad
     ├── wrapline.py    # Línea de dos grupos que pasa a dos si no caben
-    ├── imagesearch.py # La ventana de Google Imágenes
     ├── uatu.py        # Panel de conversación con el asistente
     ├── chatapps.py    # Menú «Preguntar en el chat» y barra de copia
     ├── library.py     # Pestaña «Mi colección»

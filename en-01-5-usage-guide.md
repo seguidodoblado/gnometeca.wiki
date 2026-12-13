@@ -72,9 +72,8 @@ The button has two tabs and a shared checkbox to add publisher and year:
 4. Compare with the pages and fix what's needed with **Edit**: in the Handbook, both on the original (🇺🇸) and on the
    translation (🇪🇸), where you can also set the **name in Spanish**; in role-playing records the button opens the entry
    in the workshop. **Reset** leaves it as it was read.
-5. In a role-playing record, press **+** under a power to add figures, defenses, a picture, a boost or a
-   **manifestation** (whatever has a name of its own); **Fill from the
-   text** proposes what it reads in the book, for you to review. For a vehicle, **+ Vehicle**.
+5. In the workshop, press **+** under a power to add figures, defenses, a picture, a boost or a
+   **manifestation** (whatever has a name of its own), and tick the aspects it has. For a vehicle, **+ Vehicle**.
 6. To see what changes between two forms, pick **Form** and **Compare with**.
 7. If the translation leaves the name in English, use **Replace everywhere** in the Handbook editor or in the workshop row.
 8. When you open **Characters**, what you typed in "Identify" shows as a suggestion.

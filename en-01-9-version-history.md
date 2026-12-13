@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.6.0 (2026-12-11)
+## Current version: 1.7.0 (2026-12-13)
 
 ## Main milestones
 
@@ -78,5 +78,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   what you saved (preview and backup); stable internal identifier; effect on another character; data that differs per form;
   the workshop as the only place where a role-playing record is corrected, with "Replace everywhere" per character; and
   GTK warnings fixed.
+- **1.7.0** — Powers with several aspects, vehicles of their own nature, data per form, redesigned edit form, the three
+  scales of each rank and the Null and Beyond ranks; image search and fill-from-text are removed.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

@@ -26,7 +26,6 @@ The first time it starts after the application's previous name, it moves the `~/
 | `~/.cache/gnometeca/icons` | Website icons (dropdown and credits) |
 | `~/.cache/gnometeca/miniaturas` | Thumbnails of the entries' pages (rebuilt when needed) |
 | `~/.cache/gnometeca/ai` | AI assistant working folder (only the cover) |
-| `~/.cache/gnometeca/imagesearch` | The picture chosen on Google |
 | `~/.cache/gnometeca/webkit` and `~/.local/share/gnometeca/webkit` | WebKit panel cache and cookies (no persistent cookies except GCD's `cf_clearance`, kept in memory) |
 | `~/.local/share/gnometeca/logos` | User-supplied publisher logos |
 
@@ -113,7 +112,6 @@ src/gnometeca/
 ├── versions.py        # A character's versions (books) and their label
 ├── boosts.py          # What you add to a role-playing record and the boosts it gives
 ├── rpgsummary.py      # Summary of powers, equipment, vehicles and defenses
-├── rpgfill.py         # Proposes a power's figures from its text, offline
 ├── rankwords.py       # Where a power description names a rank
 ├── units.py           # Range and ammunition units
 ├── textsub.py         # Replace a word or a name with another in a text
@@ -121,7 +119,6 @@ src/gnometeca/
 ├── layouts.py         # Asks the assistant for that split and stores the one you accept
 ├── rpgforms.py        # Personal data of each form
 ├── personas.py        # Assistant templates
-├── imagesearch.py     # Google Images: address and download of the chosen one
 ├── sources.py         # Search websites and stores
 │
 │   # ── Metadata, names and export
@@ -184,6 +181,7 @@ src/gnometeca/
     ├── cvpanel.py     # ComicVine characters: tab, list to choose from and translation
     ├── powerchips.py  # Power chips in rows that wrap
     ├── rpgchart.py    # Star chart of the abilities
+    ├── rpgscale.py    # The three scales of a rank, unfolded below its band
     ├── arranged.py    # A box that lays out its children itself
     ├── replacebar.py  # The "Replace everywhere" row of the record editors
     ├── layoutbar.py   # Laid-out long texts and “Lay out with the assistant”
@@ -192,7 +190,6 @@ src/gnometeca/
     ├── versionrow.py  # The "Version" row of the records
     ├── unitinput.py   # Range and ammunition inputs: amount and unit
     ├── wrapline.py    # A two-group line that wraps when they do not fit
-    ├── imagesearch.py # The Google Images window
     ├── uatu.py        # Conversation panel with the assistant
     ├── chatapps.py    # "Ask in chat" menu and copy bar
     ├── library.py     # "My collection" tab
