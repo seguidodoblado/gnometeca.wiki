@@ -20,10 +20,6 @@ of every comic published in Spain, from any publisher.
 : Comics database with a public API ([comicvine.gamespot.com](https://comicvine.gamespot.com/)), with better
 coverage of American editions.
 
-**GCstar**
-: Collection manager ([gcstar.org](https://www.gcstar.org/)) that Gnometeca can transfer cataloged comics
-to.
-
 **dHash (perceptual hash)**
 : A digital fingerprint of an image that lets two covers be compared for visual similarity, tolerant to scale,
 compression and margins.

@@ -3,15 +3,13 @@
 ## Main panel (identification)
 
 - **Open…**, paste (Ctrl+V) or drag a CBR/CBZ/CB7 or a loose image. The file's first image is used as the cover.
-- **Pages**: under the cover, a discreet line to go to the previous or next page (e.g. the back cover) and an icon
-  to extract the cover as an image next to the file.
+- **Pages**: under the cover, a discreet line to go to the previous or next page (e.g. the back cover).
 - **Zoom**: double-clicking the visible page opens a large window, navigable with the keyboard (← → Home End Esc)
   and with "Actual size".
-- **GCstar icon** under the cover and in "My Collection" results: the comic is already in your GCstar collection.
 - **ComicInfo.xml**: a table-like record, with summary and notes in their own tab. The trash icon ("Delete data")
   asks for confirmation.
 - Title + issue number field; publisher and year unfold with **Filters**. **Clear** is in the top bar.
-- **Catalog** gathers normalizing, writing metadata and "Transfer to GCstar…". **Search elsewhere** gathers other
+- **Catalog** gathers normalizing and writing metadata. **Search elsewhere** gathers other
   websites and stores, in the "Information" and "Buy" tabs. **Characters** opens the character search.
 - Two-line candidate list, each with its source's color and icon (GCD in purple, Universo Marvel in red, Tebeosfera
   in orange, ComicVine in green) and, when the publisher is one of the known ones, its logo.
@@ -23,12 +21,13 @@ Clicking a suggestion opens a panel on the right:
 - **Universo Marvel**, **Tebeosfera** and **GCD**: a native panel. For a collection, its issues; for an issue, its
   record in tables, with cover and data (on GCD, a button shows the cover on comics.org). You can go back to the
   collection and move to the previous or next issue. On Universo Marvel, US originals are grouped by series.
-- **ComicVine**: the app's own record view, with a large cover, title, publisher and date.
+- **ComicVine**: the app's own record view, with a large cover, title, publisher, date and, when identifying an issue, credits,
+  characters, teams, locations and story arc. With no number, or if it does not match, the series index is offered:
+  picking one previews it and **Use this record** confirms it.
 - **"✓ Record in use"**: marks the record "Catalog" will use; **Complete metadata…** opens the metadata window from
   it, so you can fill it in by switching between sources. Nothing is written without confirmation.
 - **My Collection**: "Your series" (a grid with the issues you have, the missing and the repeated ones, as of the
-  last indexing) and "This file" (format, pages, size, fields missing from `ComicInfo.xml` and whether it's in
-  GCstar), with buttons to open the folder or that comic.
+  last indexing) and "This file" (format, pages, size, fields missing from `ComicInfo.xml`), with buttons to open the folder or that comic.
 
 **Open in browser** is an icon in the header and shows the source's website. If reading a record fails, you can retry
 or see the website in the panel (needs `gir1.2-webkit-6.0`). Browsing the website in the panel to another issue
@@ -55,7 +54,7 @@ sources:
   A record always opens with only "Abilities" and the summary unfolded. The sums sentence is green when they match and in the warning colour when they do not. The ⓘ
   button at the chart's corner opens a window with how Health and Karma are calculated and the scale of values: the 18
   levels (from Null to Beyond), with their colour, code and English word.
-- **ComicVine**: the ComicVine character, in sections, with its history; translated with Google (or your assistant, if you choose it in Settings) only when you
+- **ComicVine**: the ComicVine character, in sections, with its history, the biography pictures in place and **Comics**, a gallery of the covers of the issues they appear in (50 at a time); translated with Google (or your assistant, if you choose it in Settings) only when you
   ask, and the original is always one click away.
 
 **Edit** (a round button beside the flags, next to the «文A» translate one) appears in the Handbook records, with the original (🇺🇸) and with the translation (🇪🇸):
@@ -148,10 +147,11 @@ isolated files that seem to belong to a different series.
 
 ## Settings tab
 
-A sidebar with six sections: **General** (theme and language), **Data sources** (ComicVine, GCD, Universo
+A sidebar with five sections: **General** (theme and language), **Data sources** (ComicVine, GCD, Universo
 Marvel and Tebeosfera indexes, your Handbook, your role-playing books and Wikipedia), **Assistant** (name, icon,
-personality, greeting, panel background and its opacity, **templates** you can save and import, message, models and the **Test** button), **Collection** (GCstar and undo),
-**Backups** (with the clean-up of unused pictures and their conversion to WebP) and **Credits** (with "About…"). The full explanation of each box is behind its ⓘ button.
+personality, greeting, panel background and its opacity, **templates** you can save and import, message, models and the
+**Test** button), **Backups** (undo, the clean-up of unused pictures and their conversion to WebP) and **Credits** (with
+"About…"). The full explanation of each box is behind its ⓘ button.
 
 ## Light, dark and system themes
 

@@ -21,7 +21,6 @@ La primera vez que arranca viniendo del nombre anterior de la aplicación, mueve
 | `~/.local/share/gnometeca/comicvine.db`, `comicvine.json` y `comicvine-es.json` | Personajes de ComicVine consultados (caché de un mes), el que elegiste y sus traducciones |
 | `~/.local/share/gnometeca/renames.log` | Registro de renombrados (para deshacer) |
 | `~/.local/share/gnometeca/metadata.log` | Registro de escrituras de metadatos (para deshacer) |
-| `~/.local/share/gnometeca/gcstar.log` | Registro de transferencias a GCstar (para deshacer) |
 | `~/.cache/gnometeca/logos` | Logotipos de editoriales descargados |
 | `~/.cache/gnometeca/icons` | Iconos de las webs (desplegable y créditos) |
 | `~/.cache/gnometeca/miniaturas` | Miniaturas de las páginas de las fichas (se rehacen solas) |
@@ -42,8 +41,8 @@ de palabras (ya que Tebeosfera, antes de consultar una ficha, solo da el trozo d
 Cada copia es un `.zip` con los índices (colección, GCD, Universo Marvel, Tebeosfera, Handbook y juego de rol, con sus traducciones, correcciones e imágenes, y los personajes de ComicVine que elegiste; no los libros ni la lectura de las fichas, que se rehace), los ajustes y los registros
 de deshacer, más un manifiesto con el SHA-256 de cada archivo. De tus imágenes van las que usa alguna ficha. Se
 elige la carpeta destino en **Ajustes**. Al cerrar se hace una automática solo si algo ha cambiado (la ventana
-desaparece y la copia termina por detrás) y se conservan las 5 últimas de serie; las manuales no se borran solas. El
-`.gcs` de GCstar y los propios cómics **no** forman parte de la copia.
+desaparece y la copia termina por detrás) y se conservan las 5 últimas de serie; las manuales no se borran solas. Los
+propios cómics **no** forman parte de la copia.
 
 ## Archivos instalados por el paquete
 
@@ -127,7 +126,6 @@ src/gnometeca/
 ├── metaform.py        # Lógica del formulario de metadatos (sin interfaz)
 ├── naming.py          # Nombres normalizados de archivo según un patrón
 ├── renamer.py         # Renombrado seguro de archivos y carpetas, con deshacer
-├── gcstar.py          # Transferencia de un cómic a una colección de GCstar
 ├── tools.py           # Programas externos (unrar, rar, 7z) sin que pregunten nada
 │
 │   # ── Aplicación
@@ -164,7 +162,6 @@ src/gnometeca/
     ├── viewer.py      # Visor de páginas del cómic abierto
     ├── metadata.py    # Diálogo de metadatos (ComicInfo.xml) de archivos y carpetas
     ├── normalizers.py # Normalizar nombres de archivos y carpetas
-    ├── gcstar.py      # Diálogo de transferencia a GCstar
     ├── assistant.py   # Asistente de IA (conversación con OpenCode)
     ├── catalog.py     # Panel propio de Universo Marvel, Tebeosfera y GCD
     ├── localpanel.py  # Panel de «Mi colección»: tu serie y ese archivo

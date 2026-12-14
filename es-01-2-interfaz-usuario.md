@@ -5,15 +5,13 @@
 - **Abrir…**, pegar (Ctrl+V) o arrastrar un CBR/CBZ/CB7 o una imagen suelta. Se usa la primera imagen del archivo
   como portada.
 - **Páginas**: bajo la portada, una línea discreta para ir a la anterior o la siguiente (por ejemplo, la
-  contraportada) y un icono para extraer la portada como imagen junto al archivo.
+  contraportada).
 - **Ampliar**: doble clic en la página abre una ventana grande, navegable con teclado (← → Inicio Fin Esc) y con
   «Tamaño real».
-- **Icono de GCstar** bajo la portada y en los resultados de «Mi colección»: el cómic ya está en tu colección de
-  GCstar.
 - **ComicInfo.xml**: una ficha en forma de tabla, con el resumen y las notas en su pestaña. El icono de papelera
   («Eliminar datos») pide confirmación.
 - Campo de título + número; editorial y año se despliegan con **Filtros**. **Limpiar** está en la barra superior.
-- **Catalogar** reúne normalizar, escribir metadatos y «Transferir a GCstar…». **Buscar fuera** reúne otras webs y
+- **Catalogar** reúne normalizar, escribir metadatos. **Buscar fuera** reúne otras webs y
   tiendas, en las pestañas «Información» y «Comprar». **Personajes** abre el buscador de personajes.
 - Lista de candidatos en dos líneas, cada uno con el color y el icono de su fuente (GCD en morado, Universo Marvel
   en rojo, Tebeosfera en naranja, ComicVine en verde) y, si la editorial es una de las conocidas, su logotipo.
@@ -25,12 +23,13 @@ Al hacer clic en una sugerencia se abre un panel a la derecha:
 - **Universo Marvel**, **Tebeosfera** y **GCD**: panel propio. De una colección, sus números; de un número, su ficha
   en tablas, con la portada y los datos (en GCD, la portada se ve en comics.org con un botón). Se puede volver a la
   colección y pasar al número anterior o siguiente. En Universo Marvel, los originales USA se agrupan por serie.
-- **ComicVine**: una ficha propia, con la portada grande, título, editorial y fecha.
+- **ComicVine**: una ficha propia, con la portada grande, título, editorial, fecha y, al identificar un número, créditos,
+  personajes, equipos, lugares y saga. Sin número, o si no coincide, se ofrece el índice de la serie: elegir uno lo
+  previsualiza y **Usar esta ficha** lo confirma.
 - **«✓ Ficha en uso»**: marca la ficha que usará «Catalogar»; **Completar metadatos…** abre desde ella la ventana
   de metadatos, para completar alternando entre fuentes. No se escribe nada sin confirmarlo.
 - **Mi colección**: «Tu serie» (rejilla con los números que tienes, los que faltan y los repetidos, según la última
-  indexación) y «Este archivo» (formato, páginas, tamaño, campos que le faltan al `ComicInfo.xml` y si está en
-  GCstar), con «Abrir carpeta» y «Abrir este cómic».
+  indexación) y «Este archivo» (formato, páginas, tamaño, campos que le faltan al `ComicInfo.xml`), con «Abrir carpeta» y «Abrir este cómic».
 
 **Abrir en el navegador** es un icono de la cabecera y enseña la web de la fuente. Si el lector de una ficha falla,
 se puede reintentar o ver la web en el panel (necesita `gir1.2-webkit-6.0`). Al navegar por la web en el panel hasta
@@ -58,7 +57,7 @@ entre las fuentes disponibles:
   momento; solo la primera vez hay que leer el PDF. La ficha abre siempre con solo «Características» y el resumen desplegados. La frase de las sumas sale en verde si cuadran y en el color de aviso
   si no. El botón ⓘ de la esquina del gráfico abre una ventana con cómo se calculan la salud y el
   karma y la escala de valores: los 18 niveles (de Nulo a Más allá), con su color, su sigla y la palabra inglesa.
-- **ComicVine**: el personaje de ComicVine, en apartados, con la historia; se traduce con Google (o tu asistente, si lo
+- **ComicVine**: el personaje de ComicVine, en apartados, con la historia, las imágenes de la biografía en su sitio y **Cómics**, una galería de portadas de los números en los que sale (de 50 en 50); se traduce con Google (o tu asistente, si lo
   eliges en Ajustes), solo cuando lo pides, y el original está siempre a un clic.
 
 **Editar** (un botón redondo junto a las banderas, con el de traducir «文A») sale en las fichas del Handbook, con el original (🇺🇸) y con la traducción (🇪🇸): con el
@@ -153,10 +152,11 @@ Marca los archivos aislados que parecen de otra serie.
 
 ## Pestaña Ajustes
 
-Un menú lateral con seis secciones: **General** (tema e idioma), **Fuentes de datos** (ComicVine, GCD,
+Un menú lateral con cinco secciones: **General** (tema e idioma), **Fuentes de datos** (ComicVine, GCD,
 índices de Universo Marvel y Tebeosfera, tu Handbook, tus libros del juego de rol y Wikipedia), **Asistente**
-(nombre, icono, personalidad, saludo, fondo del panel y su opacidad, **plantillas** que se guardan e importan, mensaje, modelos y el botón **Probar**), **Colección** (GCstar y
-deshacer), **Copias de seguridad** (con la limpieza de imágenes sin usar y su paso a WebP) y **Créditos** (con «Acerca de…»). La explicación completa de cada recuadro está tras su botón ⓘ.
+(nombre, icono, personalidad, saludo, fondo del panel y su opacidad, **plantillas** que se guardan e importan, mensaje,
+modelos y el botón **Probar**), **Copias de seguridad** (deshacer, limpieza de imágenes sin usar y su paso a WebP) y
+**Créditos** (con «Acerca de…»). La explicación completa de cada recuadro está tras su botón ⓘ.
 
 ## Temas claro, oscuro y del sistema
 

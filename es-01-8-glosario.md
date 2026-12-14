@@ -20,10 +20,6 @@ toda la historieta editada en España, de cualquier editorial.
 : Base de datos de cómics con API pública ([comicvine.gamespot.com](https://comicvine.gamespot.com/)), mejor
 cobertura de ediciones americanas.
 
-**GCstar**
-: Gestor de colecciones ([gcstar.org](https://www.gcstar.org/)) al que Gnometeca puede transferir los cómics
-catalogados.
-
 **dHash (hash perceptual)**
 : Huella digital de una imagen que permite comparar el parecido visual entre dos portadas, tolerante a escala,
 compresión y márgenes.

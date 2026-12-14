@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.7.0 (2026-12-13)
+## Current version: 1.8.0 (2026-12-14)
 
 ## Main milestones
 
@@ -80,5 +80,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   GTK warnings fixed.
 - **1.7.0** — Powers with several aspects, vehicles of their own nature, data per form, redesigned edit form, the three
   scales of each rank and the Null and Beyond ranks; image search and fill-from-text are removed.
+- **1.8.0** — ComicVine with full credits, series index, pictures in biographies and a comics gallery for each
+  character; the GCstar transfer and "Extract cover" are removed.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

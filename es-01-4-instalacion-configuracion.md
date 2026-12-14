@@ -97,7 +97,7 @@ así que no abren ventanas en tu escritorio ni tocan tus datos. Necesitan PyGObj
 nombres sin privilegios; si falta algo, se omiten. En Ubuntu 24.04, AppArmor lo restringe
 (`sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0`). Para ejecutar solo estas, `pytest tests/test_gui.py`;
 con `GNOMETECA_REQUIRE_GUI=1`, lo que falte es un fallo y no una omisión. Tardan varios minutos. Cubren, entre otros,
-abrir un cómic, los metadatos, la transferencia a GCstar, ajustes, copia de seguridad, indexación y «Acerca de», pero no
+abrir un cómic, los metadatos, ajustes, copia de seguridad, indexación y «Acerca de», pero no
 el aspecto ni el ratón y el teclado.
 
 El CI de GitHub compila las traducciones, ejecuta `ruff` y `pytest`, pasa las pruebas de la interfaz en un job aparte (con

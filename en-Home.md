@@ -1,7 +1,7 @@
 # Gnometeca
 
 Desktop application (GTK 4 + PyGObject, interface in Spanish and English) to identify and catalog a digital comic
-collection (CBR, CBZ and CB7), with `ComicInfo.xml` metadata and transfer to GCstar.
+collection (CBR, CBZ and CB7), with `ComicInfo.xml` metadata.
 
 ---
 
@@ -9,7 +9,7 @@ collection (CBR, CBZ and CB7), with `ComicInfo.xml` metadata and transfer to GCs
 
 **Gnometeca** identifies a comic from its cover or its title against several sources — your own collection,
 Grand Comics Database (GCD), Universo Marvel, Tebeosfera and ComicVine —, normalizes file and folder names, writes
-`ComicInfo.xml` metadata and transfers the result to a GCstar collection. It's a personal tool, with no server and
+`ComicInfo.xml` metadata. It's a personal tool, with no server and
 no account: everything lives on the user's machine.
 
 ---
@@ -20,8 +20,7 @@ no account: everything lives on the user's machine.
   title/issue number or by cover similarity.
 - **Full metadata**: writes `ComicInfo.xml` with credits, genre, characters, date, ISBN and more, with undo.
 - **Normalization**: renames files and folders following a configurable pattern.
-- **GCstar transfer**: adds the cataloged comic, with its cover, without touching the rest of your `.gcs`
-  collection.
+
 - **Verified backups** (SHA-256) of indexes and settings, with restore.
 - **Search and buy**: shortcuts to comic websites and stores.
 - **Native panels**: Universo Marvel, Tebeosfera and GCD collections and records, plus your series and file for

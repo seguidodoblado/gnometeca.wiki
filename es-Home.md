@@ -1,7 +1,7 @@
 # Gnometeca
 
 Aplicación de escritorio (GTK 4 + PyGObject, interfaz en español e inglés) para identificar y catalogar una colección de
-cómics digitales (CBR, CBZ y CB7), con metadatos `ComicInfo.xml` y transferencia a GCstar.
+cómics digitales (CBR, CBZ y CB7), con metadatos `ComicInfo.xml`.
 
 ---
 
@@ -9,7 +9,7 @@ cómics digitales (CBR, CBZ y CB7), con metadatos `ComicInfo.xml` y transferenci
 
 **Gnometeca** identifica un cómic a partir de su portada o de su título contra varias fuentes —tu propia
 colección, Grand Comics Database (GCD), Universo Marvel, Tebeosfera y ComicVine—, normaliza nombres de archivo y
-carpeta, escribe metadatos `ComicInfo.xml` y transfiere el resultado a una colección de GCstar. Es una herramienta
+carpeta y escribe metadatos `ComicInfo.xml`. Es una herramienta
 personal, sin servidor ni cuenta: todo vive en tu equipo.
 
 ---
@@ -21,7 +21,6 @@ personal, sin servidor ni cuenta: todo vive en tu equipo.
 - **Metadatos completos**: escribe `ComicInfo.xml` con créditos, género, personajes, fecha, ISBN y más, con
   deshacer.
 - **Normalización**: renombra archivos y carpetas según un patrón configurable.
-- **Transferencia a GCstar**: añade el cómic catalogado, con portada, sin tocar el resto de tu colección `.gcs`.
 - **Copias de seguridad** verificadas (SHA-256) de índices y ajustes, con restauración.
 - **Buscar y comprar**: accesos directos a webs de cómic y tiendas.
 - **Paneles propios**: las colecciones y fichas de Universo Marvel, Tebeosfera y GCD, y tu serie y tu archivo en los

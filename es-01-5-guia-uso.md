@@ -45,14 +45,6 @@ En la pestaña **Mi colección**, añade carpetas e indexa (se recorren subcarpe
 procesan archivos nuevos o modificados). Debajo aparece la lista de series con los números que tienes y los que
 faltan (necesita el «Total de números» en los metadatos para saber cuántos faltan al final).
 
-## Transferir a GCstar
-
-**Transferir a GCstar…** añade el cómic abierto a una colección `.gcs` existente sin tocar el resto del archivo:
-nombre, serie, número, créditos, editorial/sello, fecha, sinopsis, notas como comentario, «Color»/«B&N», web,
-ISBN, páginas y ruta del archivo, más coste e ISBN de la ficha de Universo Marvel o Tebeosfera elegida. Copia
-también la portada y contraportada si el cómic está bajo una carpeta configurada en Mi colección. Se niega a
-escribir si detecta GCstar abierto, y se puede deshacer por lotes.
-
 ## Buscar fuera
 
 El botón **Buscar fuera** tiene dos pestañas y una casilla común para añadir editorial y año:

@@ -12,7 +12,6 @@ Anyone with a collection of digitized comics (scanned or legally downloaded) who
 
 - Know what each file actually is when the filename doesn't make it clear.
 - Write correct `ComicInfo.xml` metadata for readers like Kavita, Komga or ComicTagger.
-- Keep a [GCstar](https://www.gcstar.org/) collection organized.
 - Find gaps in their collections (missing issues).
 - Look up who the characters in a comic are, in their own handbooks too.
 
@@ -26,7 +25,7 @@ manually. Gnometeca automates that by combining:
 - **Visual cover comparison** (perceptual hashing) to pin down the exact issue, even without knowing its number.
 - **ComicVine**, for American editions and as a fallback.
 
-From there, it writes the metadata, normalizes file and folder names, and transfers the result to GCstar, all with
+From there, it writes the metadata, normalizes file and folder names, all with
 undo support.
 
 ## What it does NOT do

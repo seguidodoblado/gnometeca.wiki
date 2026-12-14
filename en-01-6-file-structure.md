@@ -21,7 +21,6 @@ The first time it starts after the application's previous name, it moves the `~/
 | `~/.local/share/gnometeca/comicvine.db`, `comicvine.json` and `comicvine-es.json` | ComicVine characters looked up (one-month cache), the one you chose and its translations |
 | `~/.local/share/gnometeca/renames.log` | Rename log (for undo) |
 | `~/.local/share/gnometeca/metadata.log` | Metadata write log (for undo) |
-| `~/.local/share/gnometeca/gcstar.log` | GCstar transfer log (for undo) |
 | `~/.cache/gnometeca/logos` | Downloaded publisher logos |
 | `~/.cache/gnometeca/icons` | Website icons (dropdown and credits) |
 | `~/.cache/gnometeca/miniaturas` | Thumbnails of the entries' pages (rebuilt when needed) |
@@ -42,8 +41,7 @@ Tebeosfera, before a record is fetched, only gives the publisher fragment from i
 Each backup is a `.zip` with the indexes (collection, GCD, Universo Marvel, Tebeosfera, Handbook and role-playing, with their translations and corrections; not the books), settings and undo logs,
 plus a manifest with each file's SHA-256. Of your pictures, those used by an entry are included. The destination
 folder is chosen in **Settings**. On closing, an automatic one is made only if something changed (the window
-disappears and the backup finishes behind) and the latest 5 are kept by default; manual ones are never deleted. GCstar's `.gcs` file
-and the comics themselves are **not** part of the backup.
+disappears and the backup finishes behind) and the latest 5 are kept by default; manual ones are never deleted. Your comics are **not** part of the backup.
 
 ## Files installed by the package
 
@@ -127,7 +125,6 @@ src/gnometeca/
 ├── metaform.py        # Metadata form logic (no UI)
 ├── naming.py          # Normalized file names from a pattern
 ├── renamer.py         # Safe file and folder renaming, with undo
-├── gcstar.py          # Transfer of a comic to a GCstar collection
 ├── tools.py           # External programs (unrar, rar, 7z) that cannot prompt
 │
 │   # ── Application
@@ -164,7 +161,6 @@ src/gnometeca/
     ├── viewer.py      # Viewer for the pages of the open comic
     ├── metadata.py    # Metadata (ComicInfo.xml) dialog for files and folders
     ├── normalizers.py # Normalise file and folder names
-    ├── gcstar.py      # GCstar transfer dialog
     ├── assistant.py   # AI assistant (conversation with OpenCode)
     ├── catalog.py     # Native panel for Universo Marvel, Tebeosfera and GCD
     ├── localpanel.py  # "My Collection" panel: your series and that file

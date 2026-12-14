@@ -12,7 +12,6 @@ Personas con una colección de cómics digitalizados (escaneados o descargados l
 
 - Saber qué es cada archivo cuando el nombre no lo deja claro.
 - Escribir metadatos `ComicInfo.xml` correctos para lectores como Kavita, Komga o ComicTagger.
-- Mantener organizada su colección de [GCstar](https://www.gcstar.org/).
 - Localizar huecos en sus colecciones (números que faltan).
 - Consultar quiénes son los personajes de un cómic, también en sus propios manuales.
 
@@ -27,8 +26,7 @@ mano. Gnometeca automatiza ese proceso combinando:
   número.
 - **ComicVine**, para ediciones americanas y como respaldo.
 
-A partir de ahí, escribe los metadatos, normaliza los nombres de archivo y carpeta, y transfiere el resultado a
-GCstar, todo con posibilidad de deshacer.
+A partir de ahí, escribe los metadatos, normaliza los nombres de archivo y carpeta, todo con posibilidad de deshacer.
 
 ## Qué NO hace
 

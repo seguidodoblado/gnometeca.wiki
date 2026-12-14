@@ -45,14 +45,6 @@ In the **My Collection** tab, add folders and index them (recursively; on later 
 are processed). Below it, the list of series with the issues you have and the ones missing (needs "Total issues"
 in the metadata to know how many are missing at the end).
 
-## Transferring to GCstar
-
-**Transfer to GCstar…** adds the open comic to an existing `.gcs` collection without touching the rest of the
-file: name, series, issue number, credits, publisher/imprint, date, synopsis, notes as a comment, "Color"/"B&W",
-website, ISBN, page count and file path, plus cost and ISBN from the chosen Universo Marvel or Tebeosfera record.
-It also copies the front and back cover if the comic is under a folder configured in My Collection. It refuses to
-write if it detects GCstar is open, and can be undone in batches.
-
 ## Search elsewhere
 
 The button has two tabs and a shared checkbox to add publisher and year:
