@@ -16,6 +16,7 @@ Si tenías instalada la aplicación con su nombre anterior, el paquete nuevo lo 
 - `gir1.2-webkit-6.0` — ver las webs de las fuentes en el panel.
 - `tesseract-ocr` — leer tu Official Handbook y tus libros del juego de rol.
 - `poppler-utils` — abrir los libros del juego de rol (PDF).
+- `gir1.2-shumate-1.0` — ver el mapa de Tipo de la estantería visual (sin él, solo se avisa de que instalarlo).
 - (sugerido) `rar` — escribir metadatos en RAR (no es software libre, no se instala solo).
 
 La aplicación queda en `/usr/share/gnometeca`, con el comando `gnometeca` y una página de manual en español e
@@ -28,7 +29,7 @@ ejecutando la versión vieja, y los arranques nuevos solo la avisan a ella en lu
 Dependencias del sistema (Debian/Ubuntu/Mint):
 
 ```bash
-sudo apt install python3-gi gir1.2-gtk-4.0 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 python3-gi-cairo python3-cairo tesseract-ocr poppler-utils
+sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 python3-gi-cairo python3-cairo tesseract-ocr poppler-utils gir1.2-shumate-1.0
 ```
 
 Entorno virtual e instalación:

@@ -24,7 +24,9 @@ personal, sin servidor ni cuenta: todo vive en tu equipo.
 - **Copias de seguridad** verificadas (SHA-256) de índices y ajustes, con restauración.
 - **Buscar y comprar**: accesos directos a webs de cómic y tiendas.
 - **Paneles propios**: las colecciones y fichas de Universo Marvel, Tebeosfera y GCD, y tu serie y tu archivo en los
-  resultados de «Mi colección».
+  resultados de «Colección».
+- **Lector propio y estantería visual**: lee tus cómics (carrusel, ajustes de imagen, lupa, modo manga) y navega la
+  colección por portadas, en niveles de tipo, franquicia o país y serie.
 - **Personajes**: fichas de Universo Marvel, Wikipedia, tu *Official Handbook* y tus libros del juego de rol de TSR,
   con buscador.
 - **Asistente de IA opcional** (OpenCode) para los cómics que ninguna fuente reconoce.
@@ -83,4 +85,4 @@ Consulta [Historial de versiones](es-01-9-historial-versiones) o el `CHANGELOG.m
 
 Gnometeca es un proyecto independiente: no está afiliado ni respaldado por el Proyecto GNOME ni por la Fundación GNOME.
 
-**Última actualización**: 2026-12-03
+**Última actualización**: 2026-12-15

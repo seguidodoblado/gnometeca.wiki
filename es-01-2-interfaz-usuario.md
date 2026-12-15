@@ -6,7 +6,8 @@
   como portada.
 - **Páginas**: bajo la portada, una línea discreta para ir a la anterior o la siguiente (por ejemplo, la
   contraportada).
-- **Ampliar**: doble clic en la página abre una ventana grande, navegable con teclado (← → Inicio Fin Esc) y con
+- **Ampliar**: doble clic en la página abre el lector de cómics (ver «Lector de cómics» más abajo). Para una imagen
+  suelta sin páginas, se abre en su lugar una ventana sencilla, navegable con teclado (← → Inicio Fin Esc) y con
   «Tamaño real».
 - **ComicInfo.xml**: una ficha en forma de tabla, con el resumen y las notas en su pestaña. El icono de papelera
   («Eliminar datos») pide confirmación.
@@ -28,7 +29,7 @@ Al hacer clic en una sugerencia se abre un panel a la derecha:
   previsualiza y **Usar esta ficha** lo confirma.
 - **«✓ Ficha en uso»**: marca la ficha que usará «Catalogar»; **Completar metadatos…** abre desde ella la ventana
   de metadatos, para completar alternando entre fuentes. No se escribe nada sin confirmarlo.
-- **Mi colección**: «Tu serie» (rejilla con los números que tienes, los que faltan y los repetidos, según la última
+- **Colección**: «Tu serie» (rejilla con los números que tienes, los que faltan y los repetidos, según la última
   indexación) y «Este archivo» (formato, páginas, tamaño, campos que le faltan al `ComicInfo.xml`), con «Abrir carpeta» y «Abrir este cómic».
 
 **Abrir en el navegador** es un icono de la cabecera y enseña la web de la fuente. Si el lector de una ficha falla,
@@ -145,10 +146,43 @@ La conversación con OpenCode, dentro de la ventana, que **saluda en su personaj
 permisos que pida, **Detener**, preguntas de seguimiento y selector de modelo. «Volver a la ficha» regresa a lo que
 había sin cerrar la conversación.
 
-## Pestaña Mi colección
+## Pestaña Colección
 
-Añade carpetas, las indexa (con subcarpetas) y lista las series con los números que tienes y los que faltan.
-Marca los archivos aislados que parecen de otra serie.
+Añade carpetas, las indexa (con subcarpetas) y marca los archivos aislados que parecen de otra serie. Un selector
+(«Lista» / «Mapa» o «Estantería») cambia entre dos vistas de lo mismo:
+
+- **Lista**: las series con los números que tienes y los que faltan, en filas de texto.
+- **Estantería visual**: navega la colección por portadas, en niveles — Tipo (Americano, Europeo, Japonés…) →
+  Franquicia (Americano) o País (Europeo) → Categoría → Serie → números. Todo sale de las etiquetas que ya tengan
+  los metadatos (`Tags` del `ComicInfo.xml`); un cómic sin Tipo puesto va directo a «Por colocar». El nivel de Tipo
+  se ve primero como un **mapa** real de OpenStreetMap (necesita `gir1.2-shumate-1.0`; sin él, solo se avisa de
+  instalarlo), con una zona por Franquicia o país; al bajar de nivel pasa a ser una rejilla de portadas («Estantería»).
+  Cada tarjeta lleva su logotipo (el que hayas puesto o uno simbólico) y, en los números que te faltan, el hueco se
+  marca con un borde a rayas y el número en el sitio de la portada.
+- En series y números: botones de **zoom** (cuatro tamaños, sin releer nada: solo reescala la portada ya en caché;
+  Mayúsculas + rueda del ratón hace lo mismo) y un icono para mostrar u ocultar el nombre/número bajo cada portada
+  (se recuerda por separado en cada nivel). Dentro de una serie, el interruptor **Catalogar** añade bajo cada
+  portada botones circulares para editar metadatos, normalizar el nombre y **leer** ese cómic, y en la cabecera,
+  normalizar o escribir metadatos de toda la carpeta de la serie de una vez.
+- Un clic en una portada la identifica (igual que en el panel principal); doble clic abre el lector.
+
+## Lector de cómics
+
+Se abre con **Ampliar** (doble clic en una página), desde la estantería o con **Leer** en el modo Catalogar: una
+ventana aparte, maximizable, con su propio carrusel de páginas (← → o las flechas de la barra avanzan o retroceden;
+Inicio, Fin y Esc también funcionan). Guarda por separado la página por la que ibas en cada archivo.
+
+- **Miniaturas**: un botón las despliega en un lateral para saltar directamente a una página.
+- **Ajuste de imagen**: cuatro botones (con icono, sin texto) — ajustar a la página, al ancho, al alto o tamaño
+  real; en los tres últimos, si la página no cabe entera, aparecen barras de desplazamiento y las flechas arriba/abajo
+  (o la rueda) se mueven por ella como en cualquier ventana con scroll.
+- **Lupa**: un botón la activa (oculta el cursor normal); mientras está encendida, sigue al puntero sobre la página
+  mostrando esa zona ampliada en un círculo, en cualquier ajuste.
+- **Página doble** y **modo manga** (lectura de derecha a izquierda, botón con 漫画): cambian el reparto y el sentido
+  en que avanzan las páginas y los botones de avanzar/retroceder.
+- **Pantalla completa** (F11): oculta la barra de herramientas.
+- Un botón alterna a **desplazamiento continuo** (todas las páginas apiladas, como una web de manga), con el mismo
+  ajuste de imagen elegido.
 
 ## Pestaña Ajustes
 

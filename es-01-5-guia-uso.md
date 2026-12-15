@@ -41,9 +41,32 @@ Las órdenes de esta sección y de las dos siguientes están en el menú **Catal
 
 ## Organizar la colección
 
-En la pestaña **Mi colección**, añade carpetas e indexa (se recorren subcarpetas; las siguientes veces solo se
-procesan archivos nuevos o modificados). Debajo aparece la lista de series con los números que tienes y los que
-faltan (necesita el «Total de números» en los metadatos para saber cuántos faltan al final).
+En la pestaña **Colección**, añade carpetas e indexa (se recorren subcarpetas; las siguientes veces solo se
+procesan archivos nuevos o modificados). El selector **Lista** / **Mapa** o **Estantería** cambia la vista: la
+lista de series con los números que tienes y los que faltan (necesita el «Total de números» en los metadatos para
+saber cuántos faltan al final), o la estantería visual.
+
+## Explorar la estantería visual
+
+1. En **Colección**, pulsa **Mapa** (o **Estantería**, si ya bajaste de nivel antes).
+2. En el mapa, elige una zona (Tipo y, si aplica, Franquicia o País); sin el paquete del mapa, un aviso indica qué
+   instalar. Baja por Categoría hasta una serie.
+3. Un clic en una portada la identifica; doble clic la abre en el lector.
+4. Los botones de zoom cambian el tamaño de las portadas sin volver a leer nada; el icono de etiqueta muestra u
+   oculta el nombre o número bajo cada una.
+5. Dentro de una serie, activa **Catalogar** para tener metadatos, normalizar y **leer** bajo cada portada, y las
+   mismas órdenes para toda la carpeta en la cabecera.
+
+## Leer un cómic
+
+1. Ábrelo con **Ampliar** (doble clic en la página), desde la estantería (doble clic en una portada, o el botón
+   **Leer** en modo Catalogar) o desde «Ampliar la página» en una ficha de personaje.
+2. Navega con ← →, los botones de la barra, o Inicio/Fin; Esc o F11 cierran o alternan pantalla completa.
+3. Elige el **ajuste de imagen** (página, ancho, alto o tamaño real) y, si quieres comparar un detalle, enciende la
+   **lupa**.
+4. Para un cómic manga, activa **página doble** y el modo **漫画** (derecha a izquierda); para leerlo todo seguido,
+   cambia a **desplazamiento continuo**.
+5. Las miniaturas (botón en la barra) llevan directamente a cualquier página.
 
 ## Buscar fuera
 

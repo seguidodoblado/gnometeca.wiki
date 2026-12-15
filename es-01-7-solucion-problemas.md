@@ -95,7 +95,7 @@ páginas y usa **Editar**.
   portadas reales.
 - La lectura de código de barras depende de `zbarimg` y de que el código sea legible en la imagen.
 - ComicVine limita las peticiones por clave; cada identificación consume unas pocas.
-- La lista de series de Mi colección supone que una carpeta es una serie: en carpetas con varias series mezcladas
+- La lista de series de Colección supone que una carpeta es una serie: en carpetas con varias series mezcladas
   no se calculan huecos correctamente.
 
 Ver también: [Especificaciones técnicas](es-01-3-especificaciones-tecnicas), [Glosario](es-01-8-glosario).

@@ -17,7 +17,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 - **0.29.0** — Translation/Edition credits into the GCstar comment; `BlackAndWhite` → "Color"/"B&W" tags in
   GCstar.
 - **0.30.0** — **Tebeosfera** as a source for every publisher (index built from its public sitemaps); new result
-  ordering (My Collection, Tebeosfera, Universo Marvel, GCD).
+  ordering (Collection, Tebeosfera, Universo Marvel, GCD).
 - **0.31.0** — Universo Marvel expanded to its full 31 publishers (previously only Forum/Planeta, Panini and
   Vértice).
 - **0.32.0** — Universo Marvel and Tebeosfera credits in Settings/About.

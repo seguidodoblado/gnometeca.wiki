@@ -41,9 +41,31 @@ The commands in this section and the next two are in the **Catalog** menu.
 
 ## Organizing the collection
 
-In the **My Collection** tab, add folders and index them (recursively; on later runs only new or modified files
-are processed). Below it, the list of series with the issues you have and the ones missing (needs "Total issues"
-in the metadata to know how many are missing at the end).
+In the **Collection** tab, add folders and index them (recursively; on later runs only new or modified files
+are processed). The **List** / **Map** or **Shelf** switch changes the view: the list of series with the issues
+you have and the ones missing (needs "Total issues" in the metadata to know how many are missing at the end), or
+the visual shelf.
+
+## Browsing the visual shelf
+
+1. In **Collection**, click **Map** (or **Shelf**, if you already went down a level before).
+2. On the map, pick a zone (Type and, if it applies, Franchise or Country); without the map package, a notice
+   tells you what to install. Drill down through Category to a series.
+3. Clicking a cover identifies it; double-clicking opens it in the reader.
+4. The zoom buttons resize the covers without re-reading anything; the tag icon shows or hides the name or number
+   under each one.
+5. Inside a series, turn on **Catalog** to get metadata, rename and **read** buttons under each cover, and the
+   same commands for the whole folder in the header.
+
+## Reading a comic
+
+1. Open it with **Zoom** (double-click the page), from the shelf (double-click a cover, or the **Read** button in
+   Catalog mode), or from "Enlarge the page" on a character record.
+2. Navigate with ← →, the toolbar buttons, or Home/End; Esc or F11 close it or toggle fullscreen.
+3. Pick an **image fit** (page, width, height or actual size) and, to compare a detail, turn on the **magnifier**.
+4. For a manga comic, turn on **double page** and 漫画 mode (right to left); to read it all in one go, switch to
+   **continuous scroll**.
+5. The thumbnails (toolbar button) jump straight to any page.
 
 ## Search elsewhere
 

@@ -4,8 +4,9 @@
 
 - **Open…**, paste (Ctrl+V) or drag a CBR/CBZ/CB7 or a loose image. The file's first image is used as the cover.
 - **Pages**: under the cover, a discreet line to go to the previous or next page (e.g. the back cover).
-- **Zoom**: double-clicking the visible page opens a large window, navigable with the keyboard (← → Home End Esc)
-  and with "Actual size".
+- **Zoom**: double-clicking the visible page opens the comic reader (see "Comic reader" below). For a loose image
+  with no pages, a simple window opens instead, navigable with the keyboard (← → Home End Esc) and with "Actual
+  size".
 - **ComicInfo.xml**: a table-like record, with summary and notes in their own tab. The trash icon ("Delete data")
   asks for confirmation.
 - Title + issue number field; publisher and year unfold with **Filters**. **Clear** is in the top bar.
@@ -26,7 +27,7 @@ Clicking a suggestion opens a panel on the right:
   picking one previews it and **Use this record** confirms it.
 - **"✓ Record in use"**: marks the record "Catalog" will use; **Complete metadata…** opens the metadata window from
   it, so you can fill it in by switching between sources. Nothing is written without confirmation.
-- **My Collection**: "Your series" (a grid with the issues you have, the missing and the repeated ones, as of the
+- **Collection**: "Your series" (a grid with the issues you have, the missing and the repeated ones, as of the
   last indexing) and "This file" (format, pages, size, fields missing from `ComicInfo.xml`), with buttons to open the folder or that comic.
 
 **Open in browser** is an icon in the header and shows the source's website. If reading a record fails, you can retry
@@ -140,10 +141,43 @@ The conversation with OpenCode, inside the window, which **greets you in charact
 for, **Stop**, follow-up questions and a model picker. You can go back to the record without closing the
 conversation.
 
-## My Collection tab
+## Collection tab
 
-Add folders, index them (recursively) and list series with the issues you have and the ones missing. Flags
-isolated files that seem to belong to a different series.
+Add folders, index them (recursively) and it flags isolated files that seem to belong to a different series. A
+switch ("List" / "Map" or "Shelf") toggles between two views of the same data:
+
+- **List**: the series with the issues you have and the ones missing, as text rows.
+- **Visual shelf**: browse the collection by covers, in levels — Type (American, European, Japanese…) → Franchise
+  (American) or Country (European) → Category → Series → issues. Everything comes from whatever tags the metadata
+  already has (the `ComicInfo.xml` `Tags`); a comic with no Type set goes straight to "Unplaced". The Type level
+  first shows as a real OpenStreetMap map (needs `gir1.2-shumate-1.0`; without it, it just tells you to install it),
+  with one zone per franchise or country; going down a level switches to a grid of covers ("Shelf"). Each card shows
+  its logo (yours, or a symbolic fallback) and a missing issue is marked with a dashed border and its number where
+  the cover would be.
+- In series and issues: **zoom** buttons (four sizes, without re-reading anything: it only rescales the cover
+  already cached; Shift + mouse wheel does the same) and an icon to show or hide the name/number under each cover
+  (remembered separately per level). Inside a series, the **Catalog** switch adds round buttons under each cover to
+  edit metadata, normalise the name and **read** that comic, plus, in the header, normalising or writing metadata
+  for the whole series folder at once.
+- Clicking a cover identifies it (same as in the main panel); double-clicking opens the reader.
+
+## Comic reader
+
+Opens from **Zoom** (double-clicking a page), from the shelf, or with **Read** in Catalog mode: a separate,
+maximisable window with its own page carousel (← → or the toolbar arrows move forward or back; Home, End and Esc
+also work). It remembers, per file, which page you were on.
+
+- **Thumbnails**: a button unfolds them on the side to jump straight to a page.
+- **Image fit**: four icon-only buttons — fit to page, to width, to height, or actual size; in the last three, if
+  the page doesn't fit whole, scrollbars appear and the up/down arrow keys (or the wheel) move through it like any
+  scrollable window.
+- **Magnifier**: a button turns it on (hiding the normal cursor); while on, it follows the pointer over the page,
+  showing that area magnified inside a circle, in any fit mode.
+- **Double page** and **manga mode** (right-to-left reading, button labelled 漫画): change how pages are paired and
+  the direction the forward/back buttons and keys move.
+- **Fullscreen** (F11): hides the toolbar.
+- A button switches to **continuous scroll** (every page stacked, like a webtoon site), keeping the chosen image
+  fit.
 
 ## Settings tab
 

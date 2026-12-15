@@ -90,7 +90,7 @@ Compare with the pages and use **Edit**.
 - The cover-matching threshold is calibrated using synthetic covers; it may need adjusting with real ones.
 - Barcode reading depends on `zbarimg` and on the barcode being legible in the image.
 - ComicVine rate-limits requests per key; each identification uses a few.
-- The My Collection series list assumes one folder equals one series: folders with several series mixed together
+- The Collection series list assumes one folder equals one series: folders with several series mixed together
   won't compute gaps correctly.
 
 See also: [Technical Specifications](en-01-3-technical-specifications), [Glossary](en-01-8-glossary).

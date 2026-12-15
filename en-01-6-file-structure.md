@@ -10,7 +10,7 @@ The first time it starts after the application's previous name, it moves the `~/
 | `~/.local/share/gnometeca/gcd_es.db` | Local GCD index (Spanish-language editions) |
 | `~/.local/share/gnometeca/universomarvel.db` | Universo Marvel index and saved records |
 | `~/.local/share/gnometeca/tebeosfera.db` | Tebeosfera index and saved records |
-| `~/.local/share/gnometeca/library.db` | Your collection's index (My Collection) |
+| `~/.local/share/gnometeca/library.db` | Your collection's index (Collection) |
 | `~/.local/share/gnometeca/handbook.json` | Index of your Official Handbook and chosen entries |
 | `~/.local/share/gnometeca/handbook-es.json` | Translations, corrections, English corrections and Spanish names of those entries |
 | `~/.local/share/gnometeca/rpg.json` | Index of your role-playing books, with the entries corrected in the workshop |
@@ -73,6 +73,7 @@ src/gnometeca/
 ├── hashing.py         # Perceptual cover hashing and comparison
 ├── library.py         # Local index of the collection's covers
 ├── collection.py      # Collection series and their gaps
+├── shelf.py           # The visual shelf: Type → Franchise/Country → Category → Series → issues
 │
 │   # ── Data sources
 ├── gcd.py             # Grand Comics Database index and access
@@ -141,7 +142,8 @@ src/gnometeca/
 │   # ── Resources
 ├── assets/
 │   ├── gnometeca.svg   # Application icon
-│   └── icons/               # Own symbolic icons (GCstar, Handbook, role-playing, Uatu, translate)
+│   └── icons/               # Own symbolic icons (Handbook, role-playing, Uatu, translate, shelf categories,
+│                             #   reader fit-width/height)
 │
 │   # ── Language (i18n/ package)
 ├── i18n/
@@ -158,12 +160,13 @@ src/gnometeca/
     ├── identify.py    # "Identify" tab: cover, search and candidates
     ├── results.py     # Result rows and publisher logos
     ├── preview.py     # Right panel: web or native record of the chosen source
-    ├── viewer.py      # Viewer for the pages of the open comic
+    ├── viewer.py      # Opens the reader when enlarging a page or from the shelf
+    ├── comic_reader.py # Comic reader: carousel, thumbnails, image fit, magnifier and manga mode
     ├── metadata.py    # Metadata (ComicInfo.xml) dialog for files and folders
     ├── normalizers.py # Normalise file and folder names
     ├── assistant.py   # AI assistant (conversation with OpenCode)
     ├── catalog.py     # Native panel for Universo Marvel, Tebeosfera and GCD
-    ├── localpanel.py  # "My Collection" panel: your series and that file
+    ├── localpanel.py  # "Collection" panel: your series and that file
     ├── charpanel.py   # Character search
     ├── handbook.py    # Your Official Handbook: Settings and its tab
     ├── rpgpanel.py    # TSR books: Settings and "Role-playing game" tab
@@ -188,7 +191,9 @@ src/gnometeca/
     ├── wrapline.py    # A two-group line that wraps when they do not fit
     ├── uatu.py        # Conversation panel with the assistant
     ├── chatapps.py    # "Ask in chat" menu and copy bar
-    ├── library.py     # "My collection" tab
+    ├── library.py     # "Collection" tab: series list and visual shelf
+    ├── shelfview.py   # Visual shelf: cover grid by levels, zoom and "Catalog"
+    ├── shelfmap.py    # Type map of the shelf (OpenStreetMap via libshumate)
     ├── settings.py    # "Settings" tab: keys, sources, theme, language, "About"
     ├── backup.py      # Backups and restore (dialogs)
     ├── theming.py     # Light/dark theme and per-mode icons

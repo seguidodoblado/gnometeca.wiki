@@ -17,6 +17,7 @@ If you had the application installed under its previous name, the new package re
 - `gir1.2-webkit-6.0` — seeing the sources' websites in the panel.
 - `tesseract-ocr` — reading your Official Handbook and role-playing books.
 - `poppler-utils` — opening the role-playing books (PDF).
+- `gir1.2-shumate-1.0` — seeing the Type map in the visual shelf (without it, it just tells you to install it).
 - (suggested) `rar` — writing metadata into RAR archives (non-free software, not installed automatically).
 
 The application is placed in `/usr/share/gnometeca`, with the `gnometeca` command and a manual page in
@@ -29,7 +30,7 @@ running the old version, and new launches only signal it instead of opening anot
 System dependencies (Debian/Ubuntu/Mint):
 
 ```bash
-sudo apt install python3-gi gir1.2-gtk-4.0 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 python3-gi-cairo python3-cairo tesseract-ocr poppler-utils
+sudo apt install python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 python3-pil python3-numpy zbar-tools unrar p7zip-full gir1.2-webkit-6.0 python3-gi-cairo python3-cairo tesseract-ocr poppler-utils gir1.2-shumate-1.0
 ```
 
 Virtual environment and install:

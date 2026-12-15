@@ -16,7 +16,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   campo `BlackAndWhite`.
 - **0.29.0** — Traducción/Edición al comentario de GCstar; `BlackAndWhite` → etiquetas «Color»/«B&N» en GCstar.
 - **0.30.0** — **Tebeosfera** como fuente para todas las editoriales (índice desde sus sitemaps públicos); nuevo
-  orden de resultados (Mi colección, Tebeosfera, Universo Marvel, GCD).
+  orden de resultados (Colección, Tebeosfera, Universo Marvel, GCD).
 - **0.31.0** — Universo Marvel ampliado a sus 31 editoriales (antes solo Forum/Planeta, Panini y Vértice).
 - **0.32.0** — Créditos de Universo Marvel y Tebeosfera en Ajustes/Acerca de.
 - **0.33.0** — Fichas de Tebeosfera más ligeras (bloqueo de terceros y anuncios propios).

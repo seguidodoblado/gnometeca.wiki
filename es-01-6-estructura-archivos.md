@@ -10,7 +10,7 @@ La primera vez que arranca viniendo del nombre anterior de la aplicación, mueve
 | `~/.local/share/gnometeca/gcd_es.db` | Índice local de GCD (ediciones en español) |
 | `~/.local/share/gnometeca/universomarvel.db` | Índice y fichas guardadas de Universo Marvel |
 | `~/.local/share/gnometeca/tebeosfera.db` | Índice y fichas guardadas de Tebeosfera |
-| `~/.local/share/gnometeca/library.db` | Índice de tu colección (Mi colección) |
+| `~/.local/share/gnometeca/library.db` | Índice de tu colección (pestaña Colección: lista y estantería visual) |
 | `~/.local/share/gnometeca/handbook.json` | Índice de tu Official Handbook y fichas elegidas |
 | `~/.local/share/gnometeca/handbook-es.json` | Traducciones, correcciones, correcciones del inglés y nombres en español de esas fichas |
 | `~/.local/share/gnometeca/rpg.json` | Índice de tus libros del juego de rol, con las fichas corregidas en el taller |
@@ -74,6 +74,7 @@ src/gnometeca/
 ├── hashing.py         # Hash perceptual de portadas y comparación
 ├── library.py         # Índice local de portadas de la colección
 ├── collection.py      # Series de la colección y sus huecos
+├── shelf.py           # La estantería visual: Tipo → Franquicia/País → Categoría → Serie → números
 │
 │   # ── Fuentes de datos
 ├── gcd.py             # Índice y acceso a Grand Comics Database
@@ -142,7 +143,8 @@ src/gnometeca/
 │   # ── Recursos
 ├── assets/
 │   ├── gnometeca.svg   # Icono de la aplicación
-│   └── icons/               # Iconos simbólicos propios (GCstar, Handbook, juego de rol, Uatu, traducir)
+│   └── icons/               # Iconos simbólicos propios (Handbook, juego de rol, Uatu, traducir, categorías de la
+│                             #   estantería, ajustar al ancho/alto del lector)
 │
 │   # ── Idioma (paquete i18n/)
 ├── i18n/
@@ -159,12 +161,13 @@ src/gnometeca/
     ├── identify.py    # Pestaña «Identificar»: portada, búsqueda y candidatos
     ├── results.py     # Filas de resultados y logotipos de editorial
     ├── preview.py     # Panel derecho: ficha web o nativa de la fuente elegida
-    ├── viewer.py      # Visor de páginas del cómic abierto
+    ├── viewer.py      # Abre el lector al ampliar una página o desde la estantería
+    ├── comic_reader.py # Lector de cómics: carrusel, miniaturas, ajustes de imagen, lupa y modo manga
     ├── metadata.py    # Diálogo de metadatos (ComicInfo.xml) de archivos y carpetas
     ├── normalizers.py # Normalizar nombres de archivos y carpetas
     ├── assistant.py   # Asistente de IA (conversación con OpenCode)
     ├── catalog.py     # Panel propio de Universo Marvel, Tebeosfera y GCD
-    ├── localpanel.py  # Panel de «Mi colección»: tu serie y ese archivo
+    ├── localpanel.py  # Panel de «Colección»: tu serie y ese archivo
     ├── charpanel.py   # Buscador de personajes
     ├── handbook.py    # Tu Official Handbook: Ajustes y su pestaña
     ├── rpgpanel.py    # Libros de TSR: Ajustes y pestaña «Juego de rol»
@@ -189,7 +192,9 @@ src/gnometeca/
     ├── wrapline.py    # Línea de dos grupos que pasa a dos si no caben
     ├── uatu.py        # Panel de conversación con el asistente
     ├── chatapps.py    # Menú «Preguntar en el chat» y barra de copia
-    ├── library.py     # Pestaña «Mi colección»
+    ├── library.py     # Pestaña «Colección»: lista de series y estantería visual
+    ├── shelfview.py   # Estantería visual: rejilla de portadas por niveles, zoom y «Catalogar»
+    ├── shelfmap.py    # Mapa de Tipo de la estantería (OpenStreetMap vía libshumate)
     ├── settings.py    # Pestaña «Ajustes»: claves, fuentes, tema, idioma, «Acerca de»
     ├── backup.py      # Copias de seguridad y restauración (diálogos)
     ├── theming.py     # Tema claro/oscuro e iconos de cada modo

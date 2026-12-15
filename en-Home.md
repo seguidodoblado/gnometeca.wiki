@@ -24,7 +24,9 @@ no account: everything lives on the user's machine.
 - **Verified backups** (SHA-256) of indexes and settings, with restore.
 - **Search and buy**: shortcuts to comic websites and stores.
 - **Native panels**: Universo Marvel, Tebeosfera and GCD collections and records, plus your series and file for
-  "My Collection" results.
+  "Collection" results.
+- **Own reader and visual shelf**: reads your comics (carousel, image fit, magnifier, manga mode) and browses the
+  collection by covers, by type, franchise or country, and series.
 - **Characters**: pages from Universo Marvel, Wikipedia, your *Official Handbook* and your TSR role-playing books,
   with search.
 - **Optional AI assistant** (OpenCode) for comics no source recognizes.
@@ -83,4 +85,4 @@ See [Version History](en-01-9-version-history) or the full `CHANGELOG.md` in the
 
 Gnometeca is an independent project: it is not affiliated with or endorsed by the GNOME Project or the GNOME Foundation.
 
-**Last updated**: 2026-12-03
+**Last updated**: 2026-12-15
