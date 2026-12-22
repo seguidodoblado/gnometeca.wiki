@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 1.8.0 (2026-12-14)
+## Current version: 2.0.1 (2026-12-22)
 
 ## Main milestones
 
@@ -82,5 +82,8 @@ This is a summary of the main milestones. Full, version-by-version detail is in
   scales of each rank and the Null and Beyond ranks; image search and fill-from-text are removed.
 - **1.8.0** — ComicVine with full credits, series index, pictures in biographies and a comics gallery for each
   character; the GCstar transfer and "Extract cover" are removed.
+- **2.0.0** — Visual shelf to browse the collection by covers (with a map), own comic reader replacing Comix, and
+  improvements to ComicVine and the Metadata window.
+- **2.0.1** — The reader's magnifier also works in vertical scroll mode.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 1.8.0 (2026-12-14)
+## Versión actual: 2.0.1 (2026-12-22)
 
 ## Hitos principales
 
@@ -81,5 +81,8 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
   escalas de cada nivel y rangos Nulo y Más allá; se retiran el buscador de imágenes y el relleno desde el texto.
 - **1.8.0** — ComicVine con créditos completos, índice de serie, imágenes en las biografías y galería de cómics de cada
   personaje; se retiran la transferencia a GCstar y «Extraer portada».
+- **2.0.0** — Estantería visual para recorrer la colección por portadas (con mapa), lector de cómics propio que
+  sustituye a Comix, y mejoras de ComicVine y de la ventana de Metadatos.
+- **2.0.1** — La lupa del lector funciona también en el modo de scroll vertical.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).
