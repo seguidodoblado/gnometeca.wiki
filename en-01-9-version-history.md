@@ -3,7 +3,7 @@
 This is a summary of the main milestones. Full, version-by-version detail is in
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) in the repository.
 
-## Current version: 2.0.1 (2026-12-22)
+## Current version: 2.1.0 (2026-12-24)
 
 ## Main milestones
 
@@ -85,5 +85,7 @@ This is a summary of the main milestones. Full, version-by-version detail is in
 - **2.0.0** — Visual shelf to browse the collection by covers (with a map), own comic reader replacing Comix, and
   improvements to ComicVine and the Metadata window.
 - **2.0.1** — The reader's magnifier also works in vertical scroll mode.
+- **2.1.0** — "Collection metadata" to tag a whole series at once, "Delete folder metadata", write progress, maximisable
+  Catalog windows and file names without content years.
 
 See also: [Troubleshooting](en-01-7-troubleshooting).

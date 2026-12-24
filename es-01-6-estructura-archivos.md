@@ -74,6 +74,7 @@ src/gnometeca/
 ├── hashing.py         # Hash perceptual de portadas y comparación
 ├── library.py         # Índice local de portadas de la colección
 ├── collection.py      # Series de la colección y sus huecos
+├── collectionfill.py  # «Metadatos colección»: busca el resto de números de una serie y empareja los archivos
 ├── shelf.py           # La estantería visual: Tipo → Franquicia/País → Categoría → Serie → números
 │
 │   # ── Fuentes de datos
@@ -84,7 +85,6 @@ src/gnometeca/
 ├── tebeosfera.py      # Cliente e índice de Tebeosfera
 ├── tbficha.py         # Parser de fichas de Tebeosfera
 ├── comicvine.py       # Cliente mínimo de la API de ComicVine
-├── originals.py       # Años del material original (vía ComicVine o una serie de Universo Marvel)
 ├── wikipedia.py       # Personajes en la Wikipedia en español (su API oficial)
 ├── wikiarticle.py     # Partes de un artículo de Wikipedia que enseña el panel
 ├── personajes.py      # Fichas de personajes de Universo Marvel: índice y enlaces
@@ -164,6 +164,7 @@ src/gnometeca/
     ├── viewer.py      # Abre el lector al ampliar una página o desde la estantería
     ├── comic_reader.py # Lector de cómics: carrusel, miniaturas, ajustes de imagen, lupa y modo manga
     ├── metadata.py    # Diálogo de metadatos (ComicInfo.xml) de archivos y carpetas
+    ├── fillcollection.py # Ventana de «Metadatos colección»: parejas por número y portada, y asistente de pendientes
     ├── normalizers.py # Normalizar nombres de archivos y carpetas
     ├── assistant.py   # Asistente de IA (conversación con OpenCode)
     ├── catalog.py     # Panel propio de Universo Marvel, Tebeosfera y GCD

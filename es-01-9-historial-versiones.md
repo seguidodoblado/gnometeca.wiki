@@ -3,7 +3,7 @@
 Este es un resumen de los hitos principales. El detalle completo, versión a versión, está en
 [`CHANGELOG.md`](https://github.com/seguidodoblado/gnometeca/blob/main/CHANGELOG.md) del repositorio.
 
-## Versión actual: 2.0.1 (2026-12-22)
+## Versión actual: 2.1.0 (2026-12-24)
 
 ## Hitos principales
 
@@ -84,5 +84,7 @@ Este es un resumen de los hitos principales. El detalle completo, versión a ver
 - **2.0.0** — Estantería visual para recorrer la colección por portadas (con mapa), lector de cómics propio que
   sustituye a Comix, y mejoras de ComicVine y de la ventana de Metadatos.
 - **2.0.1** — La lupa del lector funciona también en el modo de scroll vertical.
+- **2.1.0** — «Metadatos colección» para etiquetar de una vez una serie entera, «Borrar metadatos carpeta», progreso al
+  escribir, ventanas de Catalogar maximizables y el nombre sin años del contenido.
 
 Ver también: [Solución de problemas](es-01-7-solucion-problemas).

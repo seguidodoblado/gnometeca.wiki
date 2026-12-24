@@ -28,15 +28,19 @@ The commands in this section and the next two are in the **Catalog** menu.
 ## Normalizing names
 
 - **Normalize name…**: renames the open comic following the configurable pattern (`{name}`, `{volume}`, `{flag}`,
-  `{content}`, `{edition}`, `{imprint}`, `{publisher}`, `{number}`), with values proposed from the chosen
+  `{edition}`, `{imprint}`, `{publisher}`, `{number}`), with values proposed from the chosen
   suggestion.
 - **Normalize folder…**: pick a GCD series first, press the button and choose the folder; it proposes the folder
   name and renames the files inside using the number they already carry (never inventing missing ones). Full
   preview before applying, all-or-nothing.
-- Two buttons next to the **content years** help find them. The **ComicVine** one works from the original title and
-  numbers. The **Universo Marvel** one lists what makes up the Spanish series (annuals and specials included; dates
-  show for records already saved), you mark **First** and **Last**, and the years come from the originals of those two
-  issues, the only records looked up.
+- **Collection metadata…**: from an already chosen record (Universo Marvel, Tebeosfera or ComicVine), finds the other
+  numbers of the series and matches the rest of the files in the folder to them by the number in their name,
+  comparing covers. You review the pairs in a grid, untick any that are wrong and write the metadata of the whole
+  batch at once; those that cannot be matched on their own are resolved by hand in a separate assistant, with
+  **Skip** to leave them out.
+- **Delete folder metadata**: removes the whole `ComicInfo.xml` from every comic in a folder, to start from scratch.
+  It is a single batch that **Undo** in Settings reverts.
+- File names no longer carry the content years: the pattern uses only the edition year (`{edition}`).
 - Every rename is logged and can be undone from **Settings**.
 
 ## Organizing the collection

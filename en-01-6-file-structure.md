@@ -73,6 +73,7 @@ src/gnometeca/
 ├── hashing.py         # Perceptual cover hashing and comparison
 ├── library.py         # Local index of the collection's covers
 ├── collection.py      # Collection series and their gaps
+├── collectionfill.py  # "Collection metadata": finds the other numbers of a series and matches the files
 ├── shelf.py           # The visual shelf: Type → Franchise/Country → Category → Series → issues
 │
 │   # ── Data sources
@@ -83,7 +84,6 @@ src/gnometeca/
 ├── tebeosfera.py      # Tebeosfera client and index
 ├── tbficha.py         # Tebeosfera record parser
 ├── comicvine.py       # Minimal ComicVine API client
-├── originals.py       # Years of the original material (via ComicVine or a Universo Marvel series)
 ├── wikipedia.py       # Characters on Spanish Wikipedia (its official API)
 ├── wikiarticle.py     # Parts of a Wikipedia article shown in the panel
 ├── personajes.py      # Universo Marvel character pages: index and links
@@ -163,6 +163,7 @@ src/gnometeca/
     ├── viewer.py      # Opens the reader when enlarging a page or from the shelf
     ├── comic_reader.py # Comic reader: carousel, thumbnails, image fit, magnifier and manga mode
     ├── metadata.py    # Metadata (ComicInfo.xml) dialog for files and folders
+    ├── fillcollection.py # "Collection metadata" window: pairs by number and cover, and a pending-items assistant
     ├── normalizers.py # Normalise file and folder names
     ├── assistant.py   # AI assistant (conversation with OpenCode)
     ├── catalog.py     # Native panel for Universo Marvel, Tebeosfera and GCD

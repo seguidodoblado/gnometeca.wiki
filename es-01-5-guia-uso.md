@@ -28,15 +28,19 @@ Las órdenes de esta sección y de las dos siguientes están en el menú **Catal
 ## Normalizar nombres
 
 - **Normalizar nombre…**: renombra el cómic abierto según el patrón configurable (`{nombre}`, `{volumen}`,
-  `{bandera}`, `{contenido}`, `{edicion}`, `{sello}`, `{editorial}`, `{numero}`), con los valores propuestos desde
+  `{bandera}`, `{edicion}`, `{sello}`, `{editorial}`, `{numero}`), con los valores propuestos desde
   la sugerencia elegida.
 - **Normalizar carpeta…**: elige antes una serie de GCD, pulsa el botón y elige la carpeta; propone el nombre de
   carpeta y renombra los archivos de dentro con el número que ya traen (sin inventar los que faltan). Vista previa
   completa antes de aplicar, todo o nada.
-- Para los **años del contenido**, junto a su casilla hay dos botones. El de **ComicVine** los calcula a partir del
-  título original y sus números. El de **Universo Marvel** enseña lo que compone la serie española (anuales y
-  especiales incluidos; la fecha sale en las fichas ya guardadas), marcas **Primero** y **Último** y toma los años de
-  los originales de esos dos números, que son las únicas fichas que se consultan.
+- **Metadatos colección…**: a partir de una ficha ya elegida (Universo Marvel, Tebeosfera o ComicVine), busca el resto
+  de números de la serie y empareja con ellos los demás archivos de la carpeta por el número de su nombre,
+  comparando portadas. Revisas las parejas en cuadrícula, desmarcas las que no sean correctas y escribes los
+  metadatos de todo el lote a la vez; los que no se emparejan solos se resuelven a mano en un asistente aparte, con
+  **Saltar** para dejarlos.
+- **Borrar metadatos carpeta**: quita el `ComicInfo.xml` entero de todos los cómics de una carpeta, para empezar de
+  cero. Es un único lote que se deshace con **Deshacer** en Ajustes.
+- El nombre ya no lleva los años del contenido: el patrón usa solo el año de la edición (`{edicion}`).
 - Cada renombrado se registra y se deshace desde **Ajustes**.
 
 ## Organizar la colección
